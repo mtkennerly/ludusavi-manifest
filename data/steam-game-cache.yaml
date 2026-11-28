@@ -29349,11 +29349,35 @@
       description: Launch
       executable: RainBlood_Mirage.app
 240720:
+  cloud:
+    saves:
+      - path: "Bennett Foddy/Getting Over It/SaveSystem/Cloud/{64BitSteamID}"
+        pattern: profile.xml
+        root: WinAppDataLocalLow
+      - path: "Bennett Foddy/Getting Over It/SaveSystem/Cloud/{64BitSteamID}"
+        pattern: profile.xml.bak
+        root: WinAppDataLocalLow
+    overrides:
+      - os: MacOS
+        osCompare: "="
+        pathTransforms:
+          - find: "Bennett Foddy/Getting Over It/SaveSystem/Cloud/{64BitSteamID}"
+            replace: "Bennett Foddy/Getting Over It/SaveSystem/Cloud/{64BitSteamID}"
+        root: WinAppDataLocalLow
+        useInstead: MacAppSupport
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: "Bennett Foddy/Getting Over It/SaveSystem/Cloud/{64BitSteamID}"
+            replace: ".config/unity3d/Bennett Foddy/Getting Over It/SaveSystem/Cloud/{64BitSteamID}"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
   installDir: Getting Over It
   launch:
     - config:
         osarch: "64"
         oslist: windows
+      description: Choose best graphics API (Better for Windows)
       executable: GettingOverIt.exe
       type: default
     - config:
@@ -29366,6 +29390,12 @@
         oslist: linux
       executable: GettingOverIt.x86_64
       type: default
+    - arguments: "-force-d3d11"
+      config:
+        osarch: "64"
+        oslist: windows
+      description: Force Direct3D 11 (For running Windows build on Proton)
+      executable: GettingOverIt.exe
 240760:
   cloud:
     saves:
@@ -526819,7 +526849,7 @@
     - executable: Launcher.exe
       type: default
     - config:
-        betakey: artistocratstest sony dynamicmusic artistocratsintermediate publicdemotest pressdemotest beta
+        betakey: "artistocratstest,sony,dynamicmusic,artistocratsintermediate,beta,beta_staging,closedbeta,closedbeta_staging,closedalpha,closedalpha_staging,master"
       description: Starship Troopers (w/o launcher)
       executable: Starship Troopers.exe
       type: option1
@@ -556077,6 +556107,23 @@
       description: Launch Configuration Tool
       executable: ConfigurationTool.exe
       type: config
+1420310:
+  cloud:
+    saves:
+      - path: qr/save
+        pattern: "*.*"
+        root: gameinstall
+  installDir: Quiet Rehabilitation
+  launch:
+    - arguments: "-steam -game qr"
+      config:
+        oslist: windows
+      executable: hl2.exe
+      type: default
+    - arguments: "-steam -game qr"
+      config:
+        oslist: linux
+      executable: hl2.sh
 1420350:
   cloud:
     saves:
@@ -623203,7 +623250,21 @@
   nameLocalized:
     japanese: サバイバー - キャストアウェイ・アイランド
     schinese: 幸存者：遗弃之岛 (Survivor - Castaway Island)
-2396130: {}
+2396130:
+  cloud:
+    saves:
+      - path: Team Australia/Australia did it/Saves
+        pattern: "*.json"
+        root: WinAppDataLocalLow
+      - path: Team Australia/Australia did it/Saves
+        pattern: "*.json.bak"
+        root: WinAppDataLocal
+  installDir: Australia did it
+  launch:
+    - config:
+        oslist: windows
+      executable: Australia did it.exe
+      type: default
 2396240:
   cloud:
     saves:

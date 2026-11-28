@@ -2358,8 +2358,9 @@ $1 Ride:
   steam: 2784470
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\SadSocket\\9Kings}}"
+    - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Packages\\HoodedHorse.9Kings_znaey1dw2bdpr\\Settings}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\SadSocket\\9Kings}}"
-    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\HoodedHorse.9Kings_znaey1dw2bdpr\\SystemAppData\\wgs}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\HoodedHorse.9Kings_znaey1dw2bdpr\\SystemAppData\\wgs\\{{P|uid}}}}"
 9 Monkeys of Shaolin:
   cloud:
     steam: true
@@ -35691,6 +35692,8 @@ Budget Cuts:
   renamedFrom:
     - "Budo War Girl: maid of desire"
   steam: 1212600
+"Budokan: The Martial Spirit":
+  pageId: 223662
 Buff Knight Advanced:
   cloud:
     steam: true
@@ -188324,6 +188327,11 @@ Quickshot:
 Quiet Godo:
   pageId: 164828
   steam: 1455380
+Quiet Rehabilitation:
+  cloud:
+    steam: true
+  pageId: 223660
+  steam: 1420310
 Quiet Sleep:
   pageId: 134446
   steam: 1061240
@@ -189281,7 +189289,6 @@ Race Arcade:
 "Race Driver: Grid":
   gog: 1207659233
   lutris: grid
-  malformed: true
   pageId: 657
   steam: 12750
   templates:
@@ -225842,6 +225849,7 @@ Starship Troopers:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Empire Interactive\\SST\\Settings}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Empire Interactive\\SST\\Saves}}"
 "Starship Troopers: Extermination":
+  lutris: starship-troopers-extermination
   pageId: 187240
   steam: 1268750
   steamSide:
@@ -225865,6 +225873,7 @@ Starship Troopers:
     - 1418607390
     - 1649592488
     - 1762634820
+  lutris: starship-troopers-terran-command
   pageId: 152633
   renamedFrom:
     - Starship Troopers - Terran Command
@@ -225882,6 +225891,7 @@ Starship Troopers:
     gog: true
     steam: true
   gog: 1766747976
+  lutris: starship-troopers-ultimate-bug-war
   pageId: 211691
   steam: 2321780
   templates:
@@ -232830,6 +232840,10 @@ Supercharged Robot VULKAISER:
   steam: 349680
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\*.dat}}"
+Supercross Kings:
+  pageId: 223657
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\SOFTWARE\\The Dawn Interactive\\Supercross Kings\\1.00}}"
 Superdimension Neptune VS Sega Hard Girls:
   cloud:
     steam: true

@@ -7446,7 +7446,13 @@ $1 Ride:
         - save
       when:
         - os: windows
-    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs":
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/Settings":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<storeUserId>":
       tags:
         - save
       when:
@@ -59735,6 +59741,20 @@ Austin Powers Pinball:
       tags:
         - save
 Australia Did It:
+  files:
+    "<home>/AppData/LocalLow/Team Australia/Australia did it/Saves/*.json":
+      when:
+        - store: steam
+    "<winLocalAppData>/Team Australia/Australia did it/Saves/*.json.bak":
+      when:
+        - store: steam
+  installDir:
+    Australia did it: {}
+  launch:
+    "<base>/Australia did it.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2396130
 Australian Football Coach:
@@ -304395,6 +304415,11 @@ Getting Over It with Bennett Foddy:
             store: steam
     "<base>/GettingOverIt.exe":
       - when:
+          - bit: 64
+            os: windows
+            store: steam
+      - arguments: "-force-d3d11"
+        when:
           - bit: 64
             os: windows
             store: steam
@@ -574266,6 +574291,28 @@ Quiet Godo:
             store: steam
   steam:
     id: 1455380
+Quiet Rehabilitation:
+  cloud:
+    steam: true
+  files:
+    "<base>/qr/save/*.*":
+      when:
+        - store: steam
+  installDir:
+    Quiet Rehabilitation: {}
+  launch:
+    "<base>/hl2.exe":
+      - arguments: "-steam -game qr"
+        when:
+          - os: windows
+            store: steam
+    "<base>/hl2.sh":
+      - arguments: "-steam -game qr"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1420310
 Quiet Sleep:
   installDir:
     Quiet Sleep: {}
@@ -689004,6 +689051,7 @@ Starship Troopers - Terran Command:
       when:
         - os: windows
   id:
+    lutris: starship-troopers-extermination
     steamExtra:
       - 3205210
       - 3205220
@@ -689048,6 +689096,7 @@ Starship Troopers - Terran Command:
       - 1418607390
       - 1649592488
       - 1762634820
+    lutris: starship-troopers-terran-command
     steamExtra:
       - 1753940
       - 2139990
@@ -689083,6 +689132,8 @@ Starship Troopers - Terran Command:
         - os: windows
   gog:
     id: 1766747976
+  id:
+    lutris: starship-troopers-ultimate-bug-war
   installDir:
     StarshipTroopers_UltimateBugWar: {}
   launch:
@@ -710758,6 +710809,11 @@ Supercharged Robot VULKAISER:
             store: steam
   steam:
     id: 349680
+Supercross Kings:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Supercross Kings/1.00:
+      tags:
+        - config
 Superdimension Neptune VS Sega Hard Girls:
   cloud:
     steam: true
