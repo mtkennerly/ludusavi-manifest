@@ -38050,6 +38050,7 @@ Call of Duty 2:
 "Call of Duty: Modern Warfare Remastered":
   cloud:
     steam: true
+  lutris: call-of-duty-modern-warfare-remastered
   pageId: 32600
   steam: 393080
   steamSide:
@@ -76123,6 +76124,8 @@ Echelon:
   pageId: 170269
   templates:
     - "{{Game data/saves|DOS|A:\\G*.BIN|{{p|game}}\\DISK2\\G*.BIN}}"
+Echelon (1998):
+  pageId: 223684
 Echelon (2001):
   lutris: echelon
   pageId: 18215
@@ -83407,6 +83410,8 @@ Extreme Tactics:
   pageId: 211024
 Extreme Tennis:
   pageId: 220044
+Extreme Trial Motocross:
+  pageId: 223686
 Extreme Truck Simulator:
   pageId: 127781
   steam: 1020600
@@ -195121,6 +195126,7 @@ Restaurant Empire:
     - "{{Game data/saves|Windows|{{p|game}}\\Save}}"
 Restaurant Empire II:
   gog: 1489865307
+  lutris: restaurant-empire-ii
   pageId: 41291
   steam: 32900
   templates:
@@ -212688,6 +212694,8 @@ Silkbulb test:
   steam: 2468250
 Silkolene Honda Motocross GP:
   pageId: 213328
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\SOFTWARE\\The Dawn Interactive\\Sikolene Honda Motocross GP\\1.00}}"
 Silkroad Online:
   pageId: 221497
 Silly Polly Beast:
@@ -234041,6 +234049,8 @@ Swapperoo:
 Swaps and Traps:
   pageId: 73005
   steam: 670610
+Swarm:
+  pageId: 223698
 Swarm Arena:
   pageId: 41102
   steam: 46600
@@ -245399,8 +245409,12 @@ The Golf Club VR:
   lutris: the-golf-club-vr
   pageId: 51447
   steam: 489600
-"The Golf Pro 2: Wentworth Edition":
+The Golf Pro:
+  pageId: 223694
+The Golf Pro 2:
   pageId: 101739
+  renamedFrom:
+    - "The Golf Pro 2: Wentworth Edition"
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\saved\\}}"
 The Good Life:

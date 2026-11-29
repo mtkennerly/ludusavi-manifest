@@ -72189,6 +72189,40 @@
       description: Launch
       executable: iO_Linux_Full.x86
 324080:
+  cloud:
+    saves:
+      - path: Worlds
+        pattern: "*.db"
+        recursive: true
+        root: gameinstall
+      - path: Blueprints
+        pattern: "*.blueprint"
+        recursive: true
+        root: gameinstall
+      - path: ""
+        pattern: building.json
+        root: gameinstall
+      - path: ""
+        pattern: colors.json
+        root: gameinstall
+      - path: ""
+        pattern: journal.json
+        root: gameinstall
+      - path: ""
+        pattern: servers.json
+        root: gameinstall
+      - path: Worlds
+        pattern: "*.db-shm"
+        recursive: true
+        root: gameinstall
+      - path: Worlds
+        pattern: "*.db-wal"
+        recursive: true
+        root: gameinstall
+      - path: Worlds
+        pattern: "*.cimg"
+        recursive: true
+        root: gameinstall
   installDir: RisingWorld
   launch:
     - arguments: "-platform=steam"
@@ -200580,6 +200614,7 @@
   installDir: Ancestors The Humankind Odyssey
   launch:
     - config:
+        betakey: "pew_development,pew_development2,pew_braeden_test"
         osarch: "64"
         oslist: windows
       executable: "Ancestors\\Binaries\\Win64\\Ancestors-Win64-Shipping.exe"
@@ -200591,6 +200626,11 @@
       description: Ancestors The Humankind Odyssey (Dev)
       executable: "Ancestors\\Binaries\\Win64\\Ancestors.exe"
       type: option1
+    - config:
+        betakey: "pew_development3,trailerbuild,ultrawidetest"
+        osarch: "64"
+        oslist: windows
+      executable: "Ancestors\\Binaries\\Win64\\Ancestors.exe"
 536280:
   installDir: Disintegration
   launch:
@@ -651827,6 +651867,8 @@
       description: Bootloader
       executable: BootLoader.Win64.ReleaseSymRtDbg.DX12.exe
       type: option3
+  nameLocalized:
+    schinese: 死亡搁浅2
 3281130:
   installDir: World of Outlaws 24
   launch:

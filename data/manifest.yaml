@@ -38617,12 +38617,6 @@ Ancestors Legacy:
       - 1470650389
   installDir:
     Ancestors The Humankind Odyssey: {}
-  launch:
-    "<base>/Ancestors/Binaries/Win64/Ancestors-Win64-Shipping.exe":
-      - when:
-          - bit: 64
-            os: windows
-            store: steam
   steam:
     id: 536270
 Ancestory:
@@ -116467,6 +116461,7 @@ Call of Duty Black Ops Cold War:
       when:
         - store: steam
   id:
+    lutris: call-of-duty-modern-warfare-remastered
     steamExtra:
       - 393100
   installDir:
@@ -594496,6 +594491,8 @@ Restaurant Empire II:
         - os: windows
   gog:
     id: 1489865307
+  id:
+    lutris: restaurant-empire-ii
   installDir:
     Restaurant Empire 2: {}
   launch:
@@ -648483,6 +648480,11 @@ Silkbulb test:
     lutris: silkbulb-test
   steam:
     id: 2468250
+Silkolene Honda Motocross GP:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Sikolene Honda Motocross GP/1.00:
+      tags:
+        - config
 Silly Polly Beast:
   cloud:
     steam: true
@@ -749407,13 +749409,15 @@ The Golf Club VR:
     The Golf Club VR: {}
   steam:
     id: 489600
-"The Golf Pro 2: Wentworth Edition":
+The Golf Pro 2:
   files:
     "<base>/saved":
       tags:
         - save
       when:
         - os: windows
+"The Golf Pro 2: Wentworth Edition":
+  alias: The Golf Pro 2
 The Good Life:
   installDir:
     The Good Life: {}
