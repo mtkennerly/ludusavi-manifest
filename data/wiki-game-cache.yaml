@@ -19415,6 +19415,7 @@ Austin Cooper S Racing:
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\SaveGame\\}}"
 Austin Powers Pinball:
+  lutris: austin-powers-pinball
   pageId: 175673
   templates:
     - "{{Game data/config|Windows|{{p|hklm}}\\SOFTWARE\\Wildfire Studios\\Austin Powers Pinball|{{p|hklm}}\\SOFTWARE\\Wildfire Studios\\Austin Powers Pinball\\Display profile}}"
@@ -48419,15 +48420,14 @@ Command & Conquer Remastered Collection:
     - "{{Game data/saves|Windows|{{p|game}}\\*.sav}}"
 "Command & Conquer: Red Alert 3":
   cloud:
+    origin: true
     steam: true
   lutris: command-and-conquer-red-alert-3
   pageId: 3140
   steam: 17480
   templates:
-    - "{{Game data/config|Windows|{{P|appdata}}\\Red Alert 3\\Profiles\\{{P|uid}}\\}}"
-    - "{{Game data/config|Steam|{{P|appdata}}\\Red Alert 3\\Profiles\\{{P|uid}}\\}}"
-    - "{{Game data/saves|Windows|{{p|userprofile\\documents}}\\Red Alert 3\\Profiles\\{{p|uid}}\\||{{p|userprofile}}\\Saved Games\\Red Alert 3\\{{p|uid}}}}"
-    - "{{Game data/saves|Steam|{{p|userprofile\\documents}}\\Red Alert 3\\Profiles\\{{p|uid}}\\||{{p|userprofile}}\\Saved Games\\Red Alert 3\\{{p|uid}}}}"
+    - "{{Game data/config|Windows|{{p|appdata}}\\Red Alert 3\\Profiles\\{{p|uid}}\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\documents}}\\Red Alert 3\\Profiles\\{{p|uid}}\\|{{p|userprofile}}\\Saved Games\\Red Alert 3\\}}"
 "Command & Conquer: Red Alert 3 - Uprising":
   cloud:
     steam: true
@@ -50712,6 +50712,11 @@ Cosmic Star Heroine:
 Cosmic Sugar VR:
   pageId: 53844
   steam: 559010
+Cosmic Supremacy:
+  pageId: 223666
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\CosmicSupremacy\\}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\data\\saves\\|{{p|localappdata}}\\CosmicSupremacyResurgence\\}}"
 Cosmic Top Secret:
   cloud:
     steam: true
@@ -90583,6 +90588,7 @@ Flashback 2:
   pageId: 190856
   steam: 2008420
   templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Microids\\Flashback 2}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Microids\\Flashback 2\\*.es3}}"
 "Flashback: The Quest for Identity":
   pageId: 157945
@@ -184508,16 +184514,22 @@ Pro Office Calculator:
   pageId: 109746
   steam: 914430
 Pro Pinball Ultra:
+  lutris: pro-pinball-ultra
   pageId: 38426
   steam: 287900
 "Pro Pinball: Big Race USA":
   gog: 1207658735
+  lutris: pro-pinball-big-race-usa
   pageId: 131761
 "Pro Pinball: Fantastic Journey":
   gog: 1207658736
+  lutris: pro-pinball-fantastic-journey
   pageId: 131763
+"Pro Pinball: The Web":
+  pageId: 223664
 "Pro Pinball: Timeshock!":
   gog: 1207658737
+  lutris: pro-pinball-timeshock
   pageId: 131759
 Pro Rally 2001:
   pageId: 173624
@@ -201033,6 +201045,11 @@ Ruine:
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Airship Syndicate\\Ruined King\\{{P|uid}}}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Airship Syndicate\\Ruined King\\{{P|uid}}\\Profile01}}"
+Ruined Nurse:
+  cloud:
+    steam: true
+  pageId: 223667
+  steam: 2785280
 Ruiner:
   cloud:
     epic: true

@@ -638819,6 +638819,16 @@
       executable: "EnglishUS\\ScummVM\\scummvm.exe"
       type: option1
       workingdir: "EnglishUS\\"
+2785280:
+  installDir: Ruined Nurse
+  launch:
+    - config:
+        oslist: windows
+      executable: RuinedNurse.exe
+  nameLocalized:
+    japanese: ルインドナース
+    koreana: 루인드 너스
+    schinese: 毁了的护士
 2786660:
   cloud:
     saves:

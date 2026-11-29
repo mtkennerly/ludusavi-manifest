@@ -59730,6 +59730,8 @@ Austin Cooper S Racing:
       when:
         - os: windows
 Austin Powers Pinball:
+  id:
+    lutris: austin-powers-pinball
   registry:
     HKEY_LOCAL_MACHINE/SOFTWARE/Wildfire Studios/Austin Powers Pinball:
       tags:
@@ -149191,29 +149193,24 @@ Command & Conquer Remastered Collection:
     id: 2229850
 "Command & Conquer: Red Alert 3":
   cloud:
+    origin: true
     steam: true
   files:
-    "<home>/Saved Games/Red Alert 3/<storeUserId>":
+    "<home>/Saved Games/Red Alert 3":
       tags:
         - save
       when:
         - os: windows
-        - os: windows
-          store: steam
     "<winAppData>/Red Alert 3/Profiles/<storeUserId>":
       tags:
         - config
       when:
         - os: windows
-        - os: windows
-          store: steam
     "<winDocuments>/Red Alert 3/Profiles/<storeUserId>":
       tags:
         - save
       when:
         - os: windows
-        - os: windows
-          store: steam
   id:
     lutris: command-and-conquer-red-alert-3
   installDir:
@@ -156128,6 +156125,22 @@ Cosmic Sugar VR:
     Cosmic Sugar VR: {}
   steam:
     id: 559010
+Cosmic Supremacy:
+  files:
+    "<base>/data/saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/CosmicSupremacyResurgence":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/CosmicSupremacy:
+      tags:
+        - config
 Cosmic Top Secret:
   cloud:
     steam: true
@@ -276758,6 +276771,10 @@ Flashback 2:
     "<base>/FB2.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Microids/Flashback 2:
+      tags:
+        - config
   steam:
     id: 2008420
 Flashing Lights - Police Fire EMS:
@@ -562005,6 +562022,8 @@ Pro Office Calculator:
   steam:
     id: 914430
 Pro Pinball Ultra:
+  id:
+    lutris: pro-pinball-ultra
   installDir:
     Pro Pinball Ultra: {}
   launch:
@@ -562033,12 +562052,18 @@ Pro Pinball Ultra:
 "Pro Pinball: Big Race USA":
   gog:
     id: 1207658735
+  id:
+    lutris: pro-pinball-big-race-usa
 "Pro Pinball: Fantastic Journey":
   gog:
     id: 1207658736
+  id:
+    lutris: pro-pinball-fantastic-journey
 "Pro Pinball: Timeshock!":
   gog:
     id: 1207658737
+  id:
+    lutris: pro-pinball-timeshock
 Pro Rally 2001:
   files:
     "<base>/Data/Save":
@@ -612382,6 +612407,18 @@ Ruine:
             store: steam
   steam:
     id: 1276790
+Ruined Nurse:
+  cloud:
+    steam: true
+  installDir:
+    Ruined Nurse: {}
+  launch:
+    "<base>/RuinedNurse.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2785280
 Ruiner:
   cloud:
     epic: true
