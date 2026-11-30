@@ -168900,6 +168900,8 @@ Cue Club:
       when:
         - os: windows
 Cue Club 2:
+  id:
+    lutris: cue-club-2
   installDir:
     Cue Club 2: {}
   launch:
@@ -386109,6 +386111,12 @@ Joggernauts:
   cloud:
     steam: true
   files:
+    "<winLocalAppData>/Packages/FocusHomeInteractiveSA.BloodRunner_4hny5m903y3g0/SystemAppData/wgs/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Saber/Toxic Commando/storage/EOS/user/<storeUserId>/Main/config":
       tags:
         - save
@@ -617411,6 +617419,8 @@ SHATTER (2019):
   steam:
     id: 1181340
 SHE (Seraphim Helix Experiment):
+  alias: "SHE: Seraphim Helix Experiment"
+"SHE: Seraphim Helix Experiment":
   steam:
     id: 4686060
 SHEEP SLING:

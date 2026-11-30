@@ -63,6 +63,8 @@ $1 Ride:
 "'Member the Alamo?":
   pageId: 164909
   steam: 1364510
+"'Nam 1965-1975":
+  pageId: 223723
 "'n Verlore Verstand":
   pageId: 43728
   steam: 439550
@@ -8037,6 +8039,10 @@ Age of Pixels:
 Age of Rivals:
   pageId: 58368
   steam: 597970
+Age of Sail:
+  pageId: 223709
+Age of Sail II:
+  pageId: 223713
 Age of Seas:
   pageId: 77375
   steam: 725870
@@ -44735,6 +44741,8 @@ Cirque du Soleil:
 Cirrata:
   pageId: 157501
   steam: 1183270
+Cisco Heat:
+  pageId: 223717
 Citadale - The Ancestral Strain:
   pageId: 121381
   steam: 963170
@@ -54815,6 +54823,7 @@ Cue Club:
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\save}}"
 Cue Club 2:
+  lutris: cue-club-2
   pageId: 44241
   steam: 366690
 Cuisineer:
@@ -122656,6 +122665,8 @@ International Basketball Manager:
     steam: true
   pageId: 104953
   steam: 854890
+International Cue Club:
+  pageId: 223703
 International Golf Pro:
   pageId: 218731
 International Karate:
@@ -126139,6 +126150,7 @@ Joggernauts:
     - "{{Game data/config|Windows|{{P|localappdata}}\\Saber\\Toxic Commando\\storage\\platform\\config\\}}"
     - "{{Game data/saves|Epic Games Launcher|{{P|localappdata}}\\Saber\\Toxic Commando\\storage\\EOS\\user\\{{p|uid}}\\Main\\config\\}}"
     - "{{Game data/saves|Steam|{{P|localappdata}}\\Saber\\Toxic Commando\\storage\\steam\\user\\{{p|uid}}\\Main\\config\\}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\FocusHomeInteractiveSA.BloodRunner_4hny5m903y3g0\\SystemAppData\\wgs\\{{P|uid}}\\}}"
 "John Daly's ProStroke Golf":
   pageId: 208024
   templates:
@@ -134727,6 +134739,8 @@ Le Maître des Âmes:
 "Leaden Sky: Nightmares":
   pageId: 192579
   steam: 2766220
+Leaderboard Golf:
+  pageId: 223701
 "Leadfoot: Stadium Off-Road Racing":
   pageId: 211763
 Leaf:
@@ -202635,8 +202649,10 @@ SHATTER (2019):
   renamedFrom:
     - SHATTER
   steam: 1181340
-SHE (Seraphim Helix Experiment):
+"SHE: Seraphim Helix Experiment":
   pageId: 217537
+  renamedFrom:
+    - SHE (Seraphim Helix Experiment)
   steam: 4686060
 SHEEP SLING:
   pageId: 112212
@@ -275931,6 +275947,8 @@ WWF Raw:
 WWF in Your House:
   lutris: wwf-in-your-house
   pageId: 187431
+"WWI: Aces of the Sky":
+  pageId: 223699
 WWII - TD:
   pageId: 104483
   steam: 913960

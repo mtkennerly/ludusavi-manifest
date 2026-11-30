@@ -71456,21 +71456,22 @@
       executable: SUPERHOT.x86_64
       type: none
     - config:
-        betakey: internal-test2
-        oslist: macos
-      executable: SUPERHOTLAUNCHER.app
-      type: none
+        betakey: " internal-test,release"
+        oslist: windows
+      executable: SH.exe
+      type: default
     - config:
-        betakey: internal-test2
-        oslist: linux
-      description: Launcher
-      executable: superhot
-      type: none
-    - config:
-        betakey: "internal-test-godmode\t"
+        betakey: " internal-test,release"
         oslist: macos
-      executable: SUPERHOTLAUNCHER.app
-      type: none
+      description: Launch - Metal
+      executable: SUPERHOT.app
+      type: default
+    - arguments: "-force-glcore"
+      config:
+        betakey: " internal-test,release"
+        oslist: macos
+      description: Launch - OpenGL
+      executable: SUPERHOT.app
     - config:
         betakey: "internal-test-godmode\t"
         oslist: linux
