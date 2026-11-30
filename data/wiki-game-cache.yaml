@@ -145818,6 +145818,7 @@ Maquette:
 Marathon:
   cloud:
     steam: true
+  lutris: marathon
   pageId: 6941
   steam: 2398450
   templates:
@@ -145833,6 +145834,7 @@ Marathon (2026):
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\Bungie\\Marathon\\prefs\\}}"
 "Marathon 2: Durandal":
+  lutris: marathon-2-durandal
   pageId: 6955
   steam: 2398490
   templates:
@@ -145840,6 +145842,7 @@ Marathon (2026):
     - "{{Game data/saves|Windows|{{p|userprofile}}\\Documents\\Aleph One\\Quick Saves|{{p|userprofile}}\\Documents\\Aleph One\\Recordings|{{p|userprofile}}\\Documents\\Aleph One\\Saved Games}}"
     - "{{Game data/saves|OS X|{{P|osxhome}}/Library/Application Support/AlephOne/Quick Saves/Marathon 2}}"
 Marathon Infinity:
+  lutris: marathon-infinity
   pageId: 6963
   steam: 2398520
   templates:
@@ -152927,6 +152930,8 @@ Minotaur Arcade Volume 1:
 "Minotaur's Maze":
   pageId: 61102
   steam: 531080
+"Minotaur: The Labyrinths of Crete":
+  pageId: 223727
 "Minskies: The Abduction":
   pageId: 129659
   steam: 1028480
@@ -176746,6 +176751,18 @@ Pendula Swing Episode 1 - Tired and Retired:
 Pengame:
   pageId: 39671
   steam: 494240
+Penguin Colony:
+  cloud:
+    steam: true
+  gog: 1793716431
+  pageId: 223746
+  steam: 3695930
+  steamSide:
+    - 5252670
+    - 5289930
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\ORIGAME DIGITAL\\Penguin Colony\\PenguinColonySettings.es3}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\ORIGAME DIGITAL\\Penguin Colony}}"
 Penguin Kelvin:
   pageId: 164381
   templates:
@@ -187649,6 +187666,9 @@ Quadrilateral Cowboy:
     - "{{Game data/saves|Windows|{{P|game}}\\base\\savegames\\|{{P|appdata}}\\BlendoGames\\Quadrilateral Cowboy\\base\\savegames\\}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/BlendoGames/QuadrilateralCowboy/base/savegames/}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.local/share/BlendoGames/QuadrilateralCowboy/base/savegames/}}"
+Quadrillion Carrots:
+  pageId: 223725
+  steam: 5152560
 Quake:
   cloud:
     steam: true
@@ -236577,6 +236597,16 @@ Take the Dream IX:
     steam: true
   pageId: 43823
   steam: 428870
+Take-Out Weight Curling 2:
+  pageId: 223736
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\Data\\options.twc}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Data\\*.sav}}"
+Take-out Weight Curling:
+  pageId: 223732
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\Data\\index.twc|{{p|game}}\\Data\\options.twc}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Data\\*.sav}}"
 Takeda:
   pageId: 177301
 "Takedown: Red Sabre":
@@ -272103,6 +272133,11 @@ Valortha:
     steam: true
   pageId: 105119
   steam: 785850
+"Valthirian Arc: Hero School Story 2":
+  cloud:
+    steam: true
+  pageId: 223730
+  steam: 1453640
 Valzar:
   cloud:
     steam: true

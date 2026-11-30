@@ -560062,6 +560062,20 @@
         oslist: windows
       executable: Deduction.exe
       type: default
+1453640:
+  installDir: Valthirian Arc Hero School Story 2
+  launch:
+    - config:
+        oslist: windows
+      executable: VAHSS4.exe
+      type: default
+    - config:
+        betakey: "6563702"
+      description: combat prototype
+      executable: VA4_BattlePrototype.exe
+      type: option1
+  nameLocalized:
+    japanese: ヴァルシリア アーク　ヒーロースクールストーリー２
 1453790:
   cloud:
     saves:
@@ -617341,7 +617355,39 @@
         oslist: windows
       executable: FMF2.exe
       type: default
-2272360: {}
+2272360:
+  installDir: DawnOfWar4
+  launch:
+    - config:
+        oslist: windows
+      description: Release Mode
+      executable: DawnOfWar4/DawnOfWar4.exe
+      type: default
+    - arguments: "-debug"
+      config:
+        betakey: "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+        oslist: windows
+      description: (Singleplayer Debugging)
+      executable: DawnofWar4/DawnOfWar4.exe
+      type: option1
+    - arguments: "-debug -asyncdebug"
+      config:
+        betakey: "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+      description: (Multiplayer Debugging)
+      executable: DawnofWar4/DawnOfWar4.exe
+      type: option2
+    - arguments: "-debug -asyncdebug aggressive"
+      config:
+        betakey: "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+      description: (Aggressive MP Debug)
+      executable: DawnofWar4/DawnOfWar4.exe
+      type: option3
+    - arguments: "-presentationmode"
+      config:
+        betakey: "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+      description: Presentation Mode (Gamescom)
+      executable: DawnofWar4/DawnOfWar4.exe
+      type: option3
 2272400:
   cloud:
     saves:
@@ -659773,6 +659819,23 @@
     koreana: 우리동네 중고상회
     schinese: 淘淘旧货铺
     tchinese: 小小二手鋪
+3695930:
+  cloud:
+    saves:
+      - path: ORIGAME DIGITAL/Penguin Colony
+        pattern: "*.es3"
+        platforms:
+          - Windows
+        root: WinAppDataLocalLow
+  installDir: PenguinColony
+  launch:
+    - config:
+        oslist: windows
+      executable: Penguin Colony.exe
+      type: default
+  nameLocalized:
+    japanese: ペンギン・コロニー
+    schinese: 企鹅异闻录
 3696410:
   cloud:
     saves:
@@ -668678,6 +668741,7 @@
     ukrainian: "DPS: Сумеречный отряд"
 5138990: {}
 5141030: {}
+5152560: {}
 5178570:
   nameLocalized:
     japanese: 『Winds of Viridia ～ヴィリディアの風～』

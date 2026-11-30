@@ -445627,6 +445627,8 @@ Marathon:
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon
   installDir:
     Classic Marathon: {}
   launch:
@@ -445692,6 +445694,8 @@ Marathon (2026):
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon-2-durandal
   installDir:
     Classic Marathon 2: {}
   launch:
@@ -445732,6 +445736,8 @@ Marathon Infinity:
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon-infinity
   installDir:
     Classic Marathon Infinity: {}
   launch:
@@ -538007,6 +538013,35 @@ Pendula Swing Episode 1 - Tired and Retired:
 Pengame:
   steam:
     id: 494240
+Penguin Colony:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony/PenguinColonySettings.es3":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1793716431
+  id:
+    steamExtra:
+      - 5252670
+      - 5289930
+  installDir:
+    PenguinColony: {}
+  launch:
+    "<base>/Penguin Colony.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 3695930
 Penguin Kelvin:
   files:
     "<base>/current.sav":
@@ -572079,6 +572114,9 @@ Quadrilateral Cowboy:
             store: steam
   steam:
     id: 240440
+Quadrillion Carrots:
+  steam:
+    id: 5152560
 Quake:
   cloud:
     steam: true
@@ -721973,6 +722011,35 @@ Take the Dream IX:
             store: steam
   steam:
     id: 428870
+Take-Out Weight Curling 2:
+  files:
+    "<base>/Data/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Data/options.twc":
+      tags:
+        - config
+      when:
+        - os: windows
+Take-out Weight Curling:
+  files:
+    "<base>/Data/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Data/index.twc":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Data/options.twc":
+      tags:
+        - config
+      when:
+        - os: windows
 "Takedown: Red Sabre":
   files:
     "<winDocuments>/My Games/UnrealEngine3/TakedownGame/Config":
@@ -827129,6 +827196,18 @@ Valortha:
             store: steam
   steam:
     id: 785850
+"Valthirian Arc: Hero School Story 2":
+  cloud:
+    steam: true
+  installDir:
+    Valthirian Arc Hero School Story 2: {}
+  launch:
+    "<base>/VAHSS4.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 1453640
 Valzar:
   cloud:
     steam: true
@@ -843448,6 +843527,13 @@ Warhalla:
   id:
     steamExtra:
       - 4759250
+  installDir:
+    DawnOfWar4: {}
+  launch:
+    "<base>/DawnOfWar4/DawnOfWar4.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2272360
 "Warhammer 40,000: Dawn of War: Dark Crusade":
