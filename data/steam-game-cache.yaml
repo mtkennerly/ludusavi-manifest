@@ -617356,6 +617356,24 @@
       executable: FMF2.exe
       type: default
 2272360:
+  cloud:
+    saves:
+      - path: DawnOfWar4/Savegames
+        pattern: "*.bytes"
+        recursive: true
+        root: WinMyDocuments
+      - path: DawnOfWar4/Schemes
+        pattern: "*.scheme"
+        root: WinMyDocuments
+      - path: DawnOfWar4/Schemes
+        pattern: "*.png"
+        root: WinMyDocuments
+      - path: DawnOfWar4
+        pattern: "*.bytes"
+        root: WinMyDocuments
+      - path: DawnOfWar4
+        pattern: "*.json"
+        root: WinMyDocuments
   installDir: DawnOfWar4
   launch:
     - config:
@@ -652350,7 +652368,16 @@
   nameLocalized:
     schinese: 天之少女
     tchinese: 天之少女
-3296990: {}
+3296990:
+  installDir: Fearwoods
+  launch:
+    - executable: "Fearwoods\\Binaries\\Win64\\Fearwoods-Win64-Shipping.exe"
+      type: default
+  nameLocalized:
+    japanese: 呪われた森：脱出サバイバル
+    koreana: 검은 숲의 생존자들
+    schinese: 黑森林密室：逃脱小队
+    tchinese: 黑森林密室：逃脫小隊
 3299300: {}
 3299820: {}
 3299920: {}
@@ -668779,7 +668806,15 @@
         oslist: windows
       executable: A Place for Every Potion.exe
       type: default
-5189950: {}
+5189950:
+  cloud:
+    saves:
+      - path: Balio Studio SRL/Winx Club - Moonlight Quest
+        pattern: "*_steam.sav"
+        root: WinAppDataLocalLow
+  installDir: Winx Club - Moonlight Quest
+  launch:
+    - executable: WCMQ.exe
 5195880: {}
 5204830:
   installDir: Deleted Wiki Clean Up the Lost Files

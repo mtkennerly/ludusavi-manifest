@@ -268422,6 +268422,12 @@ Fearwoods:
     lutris: fearwoods
     steamExtra:
       - 4025550
+  installDir:
+    Fearwoods: {}
+  launch:
+    "<base>/Fearwoods/Binaries/Win64/Fearwoods-Win64-Shipping.exe":
+      - when:
+          - store: steam
   steam:
     id: 3296990
 "Feast Your Eyes: Little Marshmallow":
@@ -480126,6 +480132,8 @@ MudRunner:
   steam:
     id: 675010
 "Mudang: Two Hearts":
+  id:
+    lutris: mudang-two-hearts
   steam:
     id: 2889030
 Mudborne:
@@ -678504,6 +678512,12 @@ Spirited Drive:
         - save
       when:
         - os: windows
+    "<xdgData>/Spirited Drive":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
 Spirited Heart Deluxe:
   cloud:
     steam: true
@@ -691164,17 +691178,17 @@ SteamWorld Dig 2:
         - save
       when:
         - os: mac
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.cfg":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.cfg":
       tags:
         - config
       when:
         - os: windows
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.dat":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.dat":
       tags:
         - save
       when:
         - os: windows
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.xml":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.xml":
       tags:
         - config
       when:
@@ -789464,6 +789478,8 @@ Titanic VR:
           store: steam
   gog:
     id: 1792718486
+  id:
+    lutris: titanic-adventure-out-of-time
   installDir:
     Titanic - Adventure Out Of Time: {}
   steam:
@@ -843524,6 +843540,27 @@ Warhalla:
   steam:
     id: 285190
 "Warhammer 40,000: Dawn of War IV":
+  files:
+    "<winDocuments>/DawnOfWar4/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/Schemes":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/UserProfile.bytes":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/game_settings.json":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     steamExtra:
       - 4759250
@@ -858670,6 +858707,19 @@ Winx Club:
       when:
         - os: windows
 "Winx Club: Moonlight Quest":
+  files:
+    "<home>/AppData/LocalLow/Balio Studio SRL/Winx Club - Moonlight Quest/*_steam.sav":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5534070
+  installDir:
+    Winx Club - Moonlight Quest: {}
+  launch:
+    "<base>/WCMQ.exe":
+      - when:
+          - store: steam
   steam:
     id: 5189950
 Wipe Out VR:

@@ -57439,6 +57439,10 @@ Dark Deity 2:
 "Dark Descent: The Blue Rose":
   pageId: 66025
   steam: 676800
+"Dark Designs I: Grelminar's Staff":
+  pageId: 223751
+"Dark Designs II: Closing the Gate":
+  pageId: 223753
 Dark Devotion:
   gog: 1487359513
   pageId: 72425
@@ -157373,6 +157377,7 @@ MudRunner:
     - "{{Game data/saves|Windows|{{p|appdata}}\\SpinTires MudRunner\\}}"
     - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\FocusHomeInteractiveSA.29415A83FE0AA_4hny5m903y3g0\\LocalCache\\Roaming\\MudRunnerWinStore}}"
 "Mudang: Two Hearts":
+  lutris: mudang-two-hearts
   pageId: 205662
   steam: 2889030
 Mudborne:
@@ -222437,8 +222442,10 @@ Spirited Drive:
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\Spirited Drive\\}}"
     - "{{Game data/config|OS X|{{p|osxhome}}/Library/Application Support/Spirited Drive/}}"
+    - "{{Game data/config|Linux|{{p|xdgdatahome}}/Spirited Drive/}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\Spirited Drive\\}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Spirited Drive/}}"
+    - "{{Game data/saves|Linux|{{p|xdgdatahome}}/Spirited Drive/}}"
 Spirited Heart Deluxe:
   cloud:
     steam: true
@@ -226550,9 +226557,9 @@ SteamWorld Dig 2:
   pageId: 64634
   steam: 571310
   templates:
-    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\My Games\\SteamWorld Dig 2\\*.cfg|{{p|userprofile\\Documents}}\\My Games\\SteamWorld Dig 2\\*.xml}}"
+    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\My Games\\SteamWorld Dig 2\\{{P|uid}}\\*.cfg|{{p|userprofile\\Documents}}\\My Games\\SteamWorld Dig 2\\{{P|uid}}\\*.xml}}"
     - "{{Game data/config|Linux|{{P|xdgdatahome}}/SteamWorld Dig 2/*.cfg|{{P|xdgdatahome}}/SteamWorld Dig 2/*.xml}}"
-    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\SteamWorld Dig 2\\*.dat}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\SteamWorld Dig 2\\{{P|uid}}\\*.dat}}"
     - "{{Game data/saves|OS X|{{P|osxhome}}/Library/Application Support/SteamWorld Dig 2/{{P|uid}}/*.dat|}}"
     - "{{Game data/saves|Linux|{{P|xdgdatahome}}/SteamWorld Dig 2/*.dat}}"
 SteamWorld Heist:
@@ -258786,6 +258793,7 @@ Titanic VR:
     - "{{Game data/config|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Immersive VR Education Ltd\\Titanic VR\\}}"
 "Titanic: Adventure Out of Time":
   gog: 1792718486
+  lutris: titanic-adventure-out-of-time
   pageId: 93568
   steam: 785480
 "Titanic: The Lost Mission":
@@ -277671,6 +277679,9 @@ Warhalla:
   steam: 2272360
   steamSide:
     - 4759250
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\Documents\\DawnOfWar4\\UserProfile.bytes|{{p|userprofile}}\\Documents\\DawnOfWar4\\game_settings.json}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\Documents\\DawnOfWar4\\Savegames\\|{{p|userprofile}}\\Documents\\DawnOfWar4\\Schemes\\<ref>Army Painter Schemes</ref>}}"
 "Warhammer 40,000: Dawn of War: Dark Crusade":
   cloud:
     gog: true
@@ -282693,6 +282704,8 @@ Winx Club:
 "Winx Club: Moonlight Quest":
   pageId: 223227
   steam: 5189950
+  steamSide:
+    - 5534070
 WipEout Omega Collection:
   pageId: 222435
 Wipe Out VR:
