@@ -30038,6 +30038,28 @@ Ale & Tale Tavern:
           - store: steam
   steam:
     id: 2683150
+Ale Abbey:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/HammerAndRavens/AleAbbey":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Ale Abbey: {}
+  launch:
+    "<base>/AleAbbey.exe":
+      - when:
+          - os: windows
+            store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/HammerAndRavens/AleAbbey:
+      tags:
+        - config
+  steam:
+    id: 2789460
 Alea:
   installDir:
     Alea: {}
@@ -47695,6 +47717,28 @@ Arclight Cascade:
             store: steam
   steam:
     id: 391210
+Arco:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/arco/save":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Arco: {}
+  launch:
+    "<base>/Arco.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/arco.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2366970
 Arcomage:
   files:
     "<base>/Data/Arcomage":
@@ -95510,6 +95554,29 @@ Blooming Nightshade:
             store: steam
   steam:
     id: 1148400
+"Bloomtown: A Different Story":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Different Sense/Bloomtown a Different Story":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Different Sense/Bloomtown a Different Story/settings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  installDir:
+    Bloomtown: {}
+  launch:
+    "<base>/Bloomtown a Different Story.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2445990
 Bloons Adventure Time TD:
   files:
     "<root>/userdata/<storeUserId>/979060":
@@ -109315,6 +109382,31 @@ Budget Cuts:
     Budget Cuts 2 Mission Insolvency: {}
   steam:
     id: 1092430
+"Budgie's Bug Shop":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Moon Lagoon/Budgie's Bug Shop":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: budgies-bug-shop
+  installDir:
+    "Budgie's Bug Shop": {}
+  launch:
+    "<base>/Budgie's Bug Shop.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Budgie's Bug Shop.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 4279120
 "Budo War Girl: Maid of Desire":
   installDir:
     maid of desire: {}
@@ -219982,17 +220074,16 @@ Dreams in the Witch House:
     gog: true
     steam: true
   files:
-    "<home>/.local/share/ags/Dreams in the Witch House":
-      when:
-        - os: linux
-          store: steam
-    "<home>/Library/Application Support/Dreams in the Witch House":
-      when:
-        - os: mac
-          store: steam
     "<home>/Saved Games/Dreams in the Witch House":
+      tags:
+        - config
       when:
-        - store: steam
+        - os: windows
+    "<home>/Saved Games/Dreams in the Witch House/agssave.*":
+      tags:
+        - save
+      when:
+        - os: windows
   gog:
     id: 1123332294
   id:
@@ -337263,8 +337354,41 @@ Hela:
 "Hela: Of Mice & Magic":
   cloud:
     steam: true
+  files:
+    "<winLocalAppData>/Hela/Saved/Config/WinGDK":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
+    "<winLocalAppData>/Hela/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/Hela/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/Packages/My.comNetherlands.Hela_s4dj5qbx037em/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
   id:
     lutris: hela-of-mice-and-magic
+  installDir:
+    Hela: {}
+  launch:
+    "<base>/Hela.exe":
+      - arguments: "-epicdeploymentid=5036f6e8a63f4f3383c3e3e22b32ce71 -epicsandboxid=594da186bb284333bf24478a4af5caa1"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 3161310
 Heldric - The legend of the shoemaker:
@@ -362612,6 +362736,11 @@ I Was a Teenage Exocolonist:
     "<winDocuments>/Exocolonist":
       tags:
         - save
+      when:
+        - os: windows
+    "<winDocuments>/Exocolonist/Settings.json":
+      tags:
+        - config
       when:
         - os: windows
   gog:
@@ -396047,6 +396176,118 @@ Killbox:
             store: steam
   steam:
     id: 652480
+Killdozer Simulator:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/KILLDOZER SIMULATOR/*.cfg*":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/camera.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/daily":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/environment.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/history":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/map.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/replays":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/sandbox":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/settings.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<xdgData>/KILLDOZER SIMULATOR/*.cfg*":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/camera.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/daily":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/environment.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/history":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/map.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/replays":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/sandbox":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/settings.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+  id:
+    steamExtra:
+      - 5421980
+  installDir:
+    KILLDOZER SIMULATOR: {}
+  launch:
+    "<base>/killdozer_simulator.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/killdozer_simulator.sh":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
+  steam:
+    id: 2849750
 Killer Backflip 5:
   steam:
     id: 831480
@@ -421370,6 +421611,27 @@ Lil Tanks:
             store: steam
   steam:
     id: 658450
+"Lil' Guardsman":
+  cloud:
+    steam: true
+  installDir:
+    "Lil' Guardsman": {}
+  launch:
+    "<base>/LilGuardsman.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/LilGuardsman.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Hilltop Games/LilGuardsman:
+      tags:
+        - config
+  steam:
+    id: 1924360
 "Lil' Sherman":
   installDir:
     "lil' Sherman": {}
@@ -464607,6 +464869,24 @@ Mindball Play:
             store: steam
   steam:
     id: 446850
+Mindcop:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/Mindcop2_3/mc_save.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/Mindcop2_3/mc_settings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  installDir:
+    Mindcop: {}
+  steam:
+    id: 1517180
 Mindless Running:
   installDir:
     Mindless Running: {}
@@ -528298,6 +528578,18 @@ PCSX2:
         - save
       when:
         - os: linux
+PDC World Championship Darts:
+  files:
+    "<base>/Configure":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/game.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 PEG:
   cloud:
     steam: true
@@ -540544,6 +540836,11 @@ Peter World:
             store: steam
   steam:
     id: 730460
+Petit Planet:
+  registry:
+    HKEY_CURRENT_USER/Software/miHoYo/PetitPlanet:
+      tags:
+        - config
 Petoons Party:
   cloud:
     steam: true
@@ -603909,6 +604206,11 @@ Roadwarden:
     "<winAppData>/RenPy/Roadwarden-Saves":
       tags:
         - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/Roadwarden-Saves/persistent":
+      tags:
+        - config
       when:
         - os: windows
   gog:
@@ -740381,6 +740683,9 @@ The Coin Game:
   steam:
     id: 598980
 The Coin Goblin:
+  id:
+    steamExtra:
+      - 5549330
   steam:
     id: 5254020
 The Cold War Era:
@@ -747161,6 +747466,8 @@ The Fifth Disciple:
         - save
       when:
         - os: windows
+  gog:
+    id: 1821328564
   installDir:
     bs2: {}
   launch:
@@ -774333,20 +774640,16 @@ The Séance of Blake Manor:
   cloud:
     steam: true
   files:
-    "<home>/.config/unity3d/Spooky Doorway/The Seance of Blake Manor/*.savj":
-      when:
-        - os: linux
-          store: steam
-    "<home>/.config/unity3d/Spooky Doorway/The Seance of Blake Manor/SOBMOptions":
-      when:
-        - os: linux
-          store: steam
-    "<home>/AppData/LocalLow/Spooky Doorway/The Seance of Blake Manor/**/*.savj":
-      when:
-        - store: steam
     "<home>/AppData/LocalLow/Spooky Doorway/The Seance of Blake Manor/SOBMOptions":
+      tags:
+        - config
       when:
-        - store: steam
+        - os: windows
+    "<home>/AppData/LocalLow/Spooky Doorway/The Seance of Blake Manor/SOBM_*.savj":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: the-seance-of-blake-manor
     steamExtra:
@@ -839736,6 +840039,15 @@ Wally and the FANTASTIC PREDATORS:
         - config
       when:
         - os: windows
+Waltz and Jam:
+  id:
+    lutris: waltz-and-jam
+    steamExtra:
+      - 2943400
+      - 5521250
+      - 5521610
+  steam:
+    id: 2686570
 Waltz of the Wizard:
   alias: Waltz of the Wizard (Legacy demo)
 Waltz of the Wizard (Legacy demo):

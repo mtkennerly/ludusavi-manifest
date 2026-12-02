@@ -564771,6 +564771,35 @@
         oslist: windows
       executable: CompactO.exe
       type: default
+1517180:
+  cloud:
+    saves:
+      - path: "\\Mindcop2_3"
+        pattern: "*.dat"
+        root: WinAppDataRoaming
+  installDir: Mindcop
+  launch:
+    - config:
+        betakey: default
+        oslist: windows
+      executable: MindCop.exe
+    - config:
+        betakey: presse
+        oslist: windows
+      description: Mindcop Press Build
+      executable: MindCopDemo.exe
+      type: option1
+    - config:
+        betakey: external
+        oslist: windows
+      description: Mindcop External Build
+      executable: MindCopDemo.exe
+      type: option1
+  nameLocalized:
+    japanese: マインコップ
+    koreana: 마인드캅
+    schinese: 心灵警探
+    tchinese: 心靈警探
 1517290:
   installDir: Battlefield 2042
   launch:
@@ -587035,6 +587064,9 @@
       description: DirectX 12 Mode (Try if crashing on launch or if having bad performance)
       executable: QueensDomain.exe
       type: option1
+  nameLocalized:
+    japanese: Queen’s Domain |クイーンズ ドメイン
+    schinese: Queen’s Domain | 女王魔域
 1799850:
   installDir: Transformation Tycoon
   launch:
@@ -595997,6 +596029,31 @@
         oslist: windows
       executable: TT3.exe
       type: default
+1924360:
+  cloud:
+    saves:
+      - path: LilGuardsman_Data/SaveData
+        pattern: "*.lg"
+        root: gameinstall
+    overrides:
+      - os: MacOS
+        osCompare: "="
+        pathTransforms:
+          - find: "LilGuardsman_Data\\SaveData"
+            replace: LilGuardsman.app/Contents/SaveData
+        root: gameinstall
+        useInstead: gameinstall
+  installDir: "Lil' Guardsman"
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: LilGuardsman.exe
+    - config:
+        oslist: macos
+      executable: LilGuardsman.app
+  nameLocalized:
+    schinese: "小小卫兵 (Lil' Guardsman)"
 1924400:
   installDir: Hand of Doom
   launch:
@@ -622092,6 +622149,35 @@
     - executable: Flint.exe
       type: default
 2366590: {}
+2366970:
+  cloud:
+    saves:
+      - path: arco
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataRoaming
+      - path: arco
+        pattern: "*.sav"
+        platforms:
+          - MacOS
+        recursive: true
+        root: MacAppSupport
+      - path: ".local/share/arco"
+        pattern: "*.sav"
+        platforms:
+          - Linux
+        recursive: true
+        root: LinuxHome
+  installDir: Arco
+  launch:
+    - config:
+        oslist: windows
+      executable: arco.exe
+    - config:
+        oslist: macos
+      executable: Arco.app
 2366980:
   cloud:
     saves:
@@ -626145,6 +626231,19 @@
     japanese: 魅のアプリ
     schinese: 魅App
     tchinese: 魅App
+2445990:
+  cloud:
+    saves:
+      - path: "Different Sense\\Bloomtown a Different Story"
+        pattern: "*.dat"
+        platforms:
+          - Windows
+        root: WinAppDataLocalLow
+  installDir: Bloomtown
+  launch:
+    - config:
+        oslist: windows
+      executable: Bloomtown a Different Story.exe
 2446540:
   installDir: SLEEP AWAKE
   launch:
@@ -635681,6 +635780,12 @@
     - config:
         oslist: macos
       executable: mindovermagnet.app
+2686570:
+  nameLocalized:
+    japanese: ワルツとジャム
+    koreana: 왈츠앤잼
+    schinese: 磕磕绊绊圆舞曲
+    tchinese: 磕磕絆絆圓舞曲
 2686630:
   installDir: Voyagers of Nera
   launch:
@@ -638994,6 +639099,19 @@
   installDir: CULT_VS_GAL
   launch:
     - executable: CULT_VS_GAL.exe
+2789460:
+  cloud:
+    saves:
+      - path: HammerAndRavens/AleAbbey/
+        pattern: "*.sav"
+        recursive: true
+        root: WinAppDataLocalLow
+  installDir: Ale Abbey
+  launch:
+    - config:
+        oslist: windows
+      executable: AleAbbey.exe
+      type: default
 2789680: {}
 2789810:
   cloud:
@@ -640846,6 +640964,66 @@
         oslist: windows
       executable: Utopia Must Fall.exe
       type: default
+2849750:
+  cloud:
+    saves:
+      - path: KILLDOZER SIMULATOR
+        pattern: records.cfg
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR
+        pattern: garage.cfg
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR
+        pattern: target_names.cfg
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/sandbox
+        pattern: migrated
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/sandbox
+        pattern: ws_hidden.json
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/history
+        pattern: runs.jsonl
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/history
+        pattern: "*.jpg"
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/history
+        pattern: "*.krp"
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/daily
+        pattern: daily.cfg
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/daily
+        pattern: runs.jsonl
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/endless
+        pattern: endless.cfg
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/endless
+        pattern: setups.cfg
+        root: WinAppDataRoaming
+      - path: KILLDOZER SIMULATOR/sandbox/maps
+        pattern: "*.json"
+        root: WinAppDataRoaming
+    overrides:
+      - addPath: ""
+        os: Linux
+        osCompare: "="
+        root: WinAppDataRoaming
+        useInstead: LinuxXdgDataHome
+  installDir: KILLDOZER SIMULATOR
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: killdozer_simulator.exe
+      type: none
+    - config:
+        osarch: "64"
+        oslist: linux
+      executable: killdozer_simulator.sh
+      type: none
 2850150:
   cloud:
     saves:
@@ -649171,6 +649349,26 @@
       executable: CTT.app
       type: default
 3161310:
+  cloud:
+    saves:
+      - path: Hela/Saved/SaveGames
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        root: gameinstall
+      - path: Hela/Saved/SaveGames
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        root: WinAppDataLocal
+  installDir: Hela
+  launch:
+    - arguments: "-epicdeploymentid=5036f6e8a63f4f3383c3e3e22b32ce71 -epicsandboxid=594da186bb284333bf24478a4af5caa1"
+      config:
+        osarch: "64"
+        oslist: windows
+      executable: Hela.exe
+      type: default
   nameLocalized:
     japanese: Hela：ちいさなねずみと魔法の森
     schinese: Hela：鼠鼠奇旅
@@ -665903,6 +666101,37 @@
 4271620: {}
 4277630: {}
 4278970: {}
+4279120:
+  cloud:
+    saves:
+      - path: "Moon Lagoon/Budgie's Bug Shop"
+        pattern: "*.dat"
+        root: WinAppDataLocalLow
+    overrides:
+      - os: MacOS
+        osCompare: "="
+        pathTransforms:
+          - find: "Moon Lagoon/Budgie's Bug Shop"
+            replace: unity.MoonLagoon.BudgiesBugShop
+        root: WinAppDataLocalLow
+        useInstead: MacAppSupport
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: "Moon Lagoon/Budgie's Bug Shop"
+            replace: ".config/unity3d/Moon Lagoon/Budgie's Bug Shop"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+  installDir: "Budgie's Bug Shop"
+  launch:
+    - config:
+        oslist: windows
+      executable: "Budgie's Bug Shop.exe"
+      type: default
+    - config:
+        oslist: macos
+      executable: "Budgie's Bug Shop.app"
+      type: default
 4280420:
   installDir: Toilet Paper Idle
   launch:

@@ -9596,6 +9596,14 @@ Ale & Tale Tavern:
     - 3199160
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\Ale and Tale Tavern_Data\\saves\\*.sav|{{p|game}}\\Ale and Tale Tavern_Data\\saves\\*.bk}}"
+Ale Abbey:
+  cloud:
+    steam: true
+  pageId: 223759
+  steam: 2789460
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\HammerAndRavens\\AleAbbey\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\HammerAndRavens\\AleAbbey\\}}"
 Alea:
   pageId: 82688
   steam: 799770
@@ -15405,6 +15413,13 @@ Archvale:
 Arclight Cascade:
   pageId: 46721
   steam: 391210
+Arco:
+  cloud:
+    steam: true
+  pageId: 223760
+  steam: 2366970
+  templates:
+    - "{{Game data/saves|Windows|{{p|appdata}}\\arco\\save\\}}"
 Arcomage:
   pageId: 88616
   templates:
@@ -31277,6 +31292,14 @@ Bloom (Cyberdei):
 Blooming Nightshade:
   pageId: 144775
   steam: 1148400
+"Bloomtown: A Different Story":
+  cloud:
+    steam: true
+  pageId: 223761
+  steam: 2445990
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Different Sense\\Bloomtown a Different Story\\settings.dat}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Different Sense\\Bloomtown a Different Story\\}}"
 Bloons Adventure Time TD:
   lutris: bloons-adventure-time-td
   pageId: 127627
@@ -35694,6 +35717,15 @@ Budget Cuts:
     steam: true
   pageId: 139552
   steam: 1092430
+"Budgie's Bug Shop":
+  cloud:
+    steam: true
+  lutris: budgies-bug-shop
+  pageId: 223805
+  steam: 4279120
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Moon Lagoon\\Budgie's Bug Shop}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Moon Lagoon\\Budgie's Bug Shop}}"
 "Budo War Girl: Maid of Desire":
   pageId: 156324
   renamedFrom:
@@ -71655,6 +71687,9 @@ Dreams in the Witch House:
   steam: 1902850
   steamSide:
     - 1990640
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile}}\\Saved Games\\Dreams in the Witch House\\}}"
+    - "{{Game data/saves|Windows|{{P|userprofile}}\\Saved Games\\Dreams in the Witch House\\agssave.*}}"
 Dreams of Aether:
   pageId: 203094
   steam: 3463050
@@ -110280,6 +110315,11 @@ Hektor:
   renamedFrom:
     - Hela
   steam: 3161310
+  templates:
+    - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Hela\\Saved\\Config\\WinGDK}}"
+    - "{{Game data/config|Steam|{{P|localappdata}}\\Hela\\Saved\\Config\\Windows}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\My.comNetherlands.Hela_s4dj5qbx037em\\SystemAppData\\wgs}}"
+    - "{{Game data/saves|Windows|{{P|localappdata}}\\Hela\\Saved\\SaveGames}}"
 Heldric - The legend of the shoemaker:
   pageId: 50420
   steam: 293420
@@ -118557,6 +118597,7 @@ I Was a Teenage Exocolonist:
     - 1326480
     - 2120490
   templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\Documents}}\\Exocolonist\\Settings.json}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\Documents}}\\Exocolonist\\*}}"
 I Was an Atomic Mutant!:
   pageId: 179584
@@ -122692,6 +122733,8 @@ International Snooker:
 International Space Station Tour VR:
   pageId: 90008
   steam: 797200
+International Super Karts:
+  pageId: 223776
 International Tennis Pro:
   malformed: true
   pageId: 202258
@@ -129466,6 +129509,18 @@ Killbot:
 Killbox:
   pageId: 68815
   steam: 652480
+Killdozer Simulator:
+  cloud:
+    steam: true
+  pageId: 223800
+  steam: 2849750
+  steamSide:
+    - 5421980
+  templates:
+    - "{{Game data/config|Windows|{{P|appdata}}\\KILLDOZER SIMULATOR\\settings.cfg*<ref>settings.cfg holds audio, graphics, gameplay, aim, accessibility and controller options plus the keyboard and controller bindings; the game writes a .bak copy next to it. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\camera.cfg*<ref>camera.cfg holds the camera shake, look-ahead and follow settings. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\environment.cfg*<ref>environment.cfg and map.cfg hold the sandbox environment and town generator settings. The full game copies these four files from the demo's folder ({{P|appdata}}\\Godot\\app_userdata\\killdozer_demo) on its first launch and records this in carried_over.txt. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\map.cfg*}}"
+    - "{{Game data/config|Linux|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/settings.cfg*<ref>Verified on the native Linux build on a Steam Deck, December 1, 2026: the same files as on Windows, in ~/.local/share/KILLDOZER SIMULATOR (XDG_DATA_HOME unset). A custom XDG_DATA_HOME was not tested.</ref>|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/camera.cfg*|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/environment.cfg*|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/map.cfg*}}"
+    - "{{Game data/saves|Windows|{{P|appdata}}\\KILLDOZER SIMULATOR\\*.cfg*<ref>Progress is kept in several .cfg files in the root folder, each with a .bak copy: garage.cfg (upgrades, cards, loadout and jobs), records.cfg (best runs), achievements.cfg (achievement progress), world.cfg (lifetime stats), grudge_recent.cfg and first_tips.cfg. The same folder also holds the settings files above and two downloaded caches (leaderboards.cfg, news.cfg). The shader_cache, steam_avatars, logs and bug_reports subfolders are caches and logs, not save data. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\history\\<ref>Recent runs: a replay (.krp) and thumbnail (.jpg) per run, plus runs.jsonl. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\daily\\<ref>Daily Challenge streak, best scores, replays and run log. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\replays\\<ref>Best-run replays and their score cards. Verified on the Steam version, December 1, 2026.</ref>|{{P|appdata}}\\KILLDOZER SIMULATOR\\sandbox\\<ref>Sandbox and player-made maps (sandbox\\maps); empty on the test machine apart from its Steam Cloud marker. The endless folder (empty apart from its Steam Cloud marker when checked) is not listed because the template allows at most five paths per row; add it if it starts holding data. Verified on the Steam version, December 1, 2026.</ref>}}"
+    - "{{Game data/saves|Linux|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/*.cfg*<ref>Verified on the native Linux build on a Steam Deck, December 1, 2026: the same files as on Windows, in ~/.local/share/KILLDOZER SIMULATOR (XDG_DATA_HOME unset). A custom XDG_DATA_HOME was not tested.</ref>|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/history/|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/daily/|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/replays/|{{P|xdgdatahome}}/KILLDOZER SIMULATOR/sandbox/}}"
 Killer Backflip 5:
   pageId: 90967
   steam: 831480
@@ -137880,6 +137935,13 @@ Lil Tanks:
 "Lil' Blue Buddy":
   pageId: 64466
   steam: 658450
+"Lil' Guardsman":
+  cloud:
+    steam: true
+  pageId: 223762
+  steam: 1924360
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Hilltop Games\\LilGuardsman\\}}"
 "Lil' Sherman":
   pageId: 156791
   steam: 1210620
@@ -152226,6 +152288,14 @@ Minda:
 Mindball Play:
   pageId: 54285
   steam: 446850
+Mindcop:
+  cloud:
+    steam: true
+  pageId: 223763
+  steam: 1517180
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\Mindcop2_3\\mc_settings.dat}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\Mindcop2_3\\mc_save.dat}}"
 Mindless Running:
   pageId: 44543
   steam: 444260
@@ -173390,6 +173460,8 @@ PCSX2:
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/memcards/{{Note|For Memory Cards}}|{{p|xdgconfighome}}/sstates/{{Note|for Save States}}}}"
 PDC World Championship Darts:
   pageId: 200550
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\game.ini|{{p|game}}\\Configure}}"
 PDC World Championship Darts 2008:
   pageId: 200553
 PEG:
@@ -177565,6 +177637,8 @@ Peter World:
   steam: 730460
 Petit Planet:
   pageId: 208901
+  templates:
+    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\miHoYo\\PetitPlanet}}"
 Petoons Party:
   cloud:
     steam: true
@@ -198275,6 +198349,7 @@ Roadwarden:
   steamSide:
     - 1205280
   templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\RenPy\\Roadwarden-Saves\\persistent}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\RenPy\\Roadwarden-Saves}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/RenPy/roadwarden}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.renpy/roadwarden}}"
@@ -223052,6 +223127,8 @@ Spring of Decadence:
   lutris: springs-eternal
   pageId: 220003
   steam: 3677850
+Sprint Car Challenge:
+  pageId: 223779
 "Sprint Cars: Road to Knoxville":
   lutris: sprint-cars-road-to-knoxville
   pageId: 41351
@@ -242445,6 +242522,8 @@ The Coin Game:
 The Coin Goblin:
   pageId: 222214
   steam: 5254020
+  steamSide:
+    - 5549330
 The Cold War Era:
   pageId: 38835
   steam: 504280
@@ -244740,6 +244819,7 @@ The Fifth Day:
 The Fifth Disciple:
   cloud:
     steam: true
+  gog: 1821328564
   pageId: 204058
   steam: 3487390
   templates:
@@ -253818,6 +253898,9 @@ The Séance of Blake Manor:
     - 3547180
     - 4159420
     - 4159440
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Spooky Doorway\\The Seance of Blake Manor\\SOBMOptions}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Spooky Doorway\\The Seance of Blake Manor\\SOBM_*.savj}}"
 The Table at War:
   pageId: 54361
   steam: 555230
@@ -270625,6 +270708,8 @@ UpMove:
     steam: true
   pageId: 150509
   steam: 1175650
+UpSoccer:
+  pageId: 223792
 "Upaon: A Snake's Journey":
   pageId: 177143
   steam: 1660040
@@ -276310,6 +276395,14 @@ Walnuts:
   templates:
     - "{{Game data/config|Windows|{{p|windir}}\\disney.ini}}"
     - "{{Game data/saves|Windows|{{P|game}}\\WDWRacing.dat}}"
+Waltz and Jam:
+  lutris: waltz-and-jam
+  pageId: 223775
+  steam: 2686570
+  steamSide:
+    - 2943400
+    - 5521250
+    - 5521610
 Waltz of the Wizard (Legacy demo):
   pageId: 37187
   renamedFrom:
