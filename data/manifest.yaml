@@ -8069,6 +8069,10 @@ A Bird Story:
   installDir:
     A Bird Story: {}
   launch:
+    "<base>/A Bird Story (SerenityForge)/A Bird Story.exe":
+      - when:
+          - os: windows
+            store: steam
     "<base>/A Bird Story.app/Contents/MacOS/steamshim_parent":
       - arguments: "A\\ Bird\\ Story.app/Contents/MacOS/mkxp --enableReset=false"
         when:
@@ -16770,7 +16774,7 @@ About Fishing:
   id:
     lutris: about-fishing
     steamExtra:
-      - 3940070
+      - 4362430
   steam:
     id: 3856530
 "About Love, Hate and the other ones":
@@ -113910,6 +113914,8 @@ CICADS 3301:
   steam:
     id: 953180
 CID the Dummy:
+  id:
+    lutris: cid-the-dummy
   installDir:
     CID The Dummy: {}
   launch:
@@ -159015,6 +159021,8 @@ Crash Dummy:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: crash-dummy
   installDir:
     Crash Dummy: {}
   launch:
@@ -235591,7 +235599,18 @@ Edge of Memories:
   id:
     lutris: edge-of-memories
     steamExtra:
+      - 3896590
+      - 3896600
+      - 3896610
       - 4019510
+      - 5667340
+      - 5667350
+  installDir:
+    EdgeOfMemories: {}
+  launch:
+    "<base>/Game.exe":
+      - when:
+          - store: steam
   steam:
     id: 2738170
 Edge of Nowhere:
@@ -314976,6 +314995,16 @@ Gothic 3:
     gog: true
     steam: true
   files:
+    "<winDocuments>/Adanos":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/Adanos/Settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
     "<winDocuments>/gothic3":
       tags:
         - save
@@ -314984,6 +315013,12 @@ Gothic 3:
     "<winDocuments>/gothic3/UserOptions.ini":
       tags:
         - config
+      when:
+        - os: windows
+    Adanos Engine only.:
+      tags:
+        - config
+        - save
       when:
         - os: windows
   gog:
@@ -350473,6 +350508,18 @@ Holiday Escape:
             store: steam
   steam:
     id: 911050
+Holiday Island:
+  files:
+    "<base>/MAPS/*.map":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/MAPS/Last.map":
+      tags:
+        - config
+      when:
+        - os: windows
 "Holiday Simulator: Wacky Sleigh Ride":
   installDir:
     Holiday Simulator  Wacky Sleigh Ride: {}
@@ -528590,6 +528637,13 @@ PDC World Championship Darts:
         - config
       when:
         - os: windows
+PDC World Championship Darts 2008:
+  files:
+    "<winDocuments>/My Games/PDC World Championship Darts 2008/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
 PEG:
   cloud:
     steam: true
@@ -583240,6 +583294,23 @@ Rayman Legends:
   steam:
     id: 242550
 Rayman Legends Retold:
+  cloud:
+    uplay: true
+  files:
+    "<root>/savegames/<storeUserId>/5731":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+          store: uplay
+  installDir:
+    Rayman Legends Retold: {}
+  launch:
+    "<base>/RaymanLegendsRetold_steam.exe":
+      - arguments: "-dx12 -uplay_steam_mode -upc_ucs_mode "
+        when:
+          - store: steam
   steam:
     id: 4084710
 Rayman M:
@@ -583310,6 +583381,25 @@ Rayman Origins:
         - config
   steam:
     id: 207490
+"Rayman Origins: Enhanced Edition":
+  cloud:
+    uplay: true
+  files:
+    "<winLocalAppData>/Ubisoft/Rayman Origins Enhanced Edition/<storeUserId>":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  installDir:
+    Rayman Origins Enhanced Edition: {}
+  launch:
+    "<base>/Rayman_Origins_Enhanced_Edition.exe":
+      - arguments: "-uplay_steam_mode -upc_ucs_mode -Alternative_ID=1"
+        when:
+          - store: steam
+  steam:
+    id: 4315530
 Rayman Premiers Clics:
   id:
     lutris: my-first-rayman
@@ -661462,6 +661552,7 @@ Snuffles and Co.:
     id: 733560
 "Snufkin: Melody of Moominvalley":
   cloud:
+    gog: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Hyper Games/Snufkin - Melody of Moominvalley/Saves/GlobalData.json":
@@ -661489,7 +661580,14 @@ Snuffles and Co.:
         - config
       when:
         - os: mac
+  gog:
+    id: 1771531696
   id:
+    gogExtra:
+      - 1081621854
+      - 1152615113
+      - 1622235131
+      - 2015225319
     lutris: snufkin-melody-of-moominvalley
     steamExtra:
       - 2583450
@@ -815428,6 +815526,8 @@ Ultima Defesa:
         - os: windows
   gog:
     id: 1207659093
+  id:
+    lutris: ultima-9-ascension
   installDir:
     Ultima IX: {}
   launch:
@@ -840040,12 +840140,22 @@ Wally and the FANTASTIC PREDATORS:
       when:
         - os: windows
 Waltz and Jam:
+  files:
+    "<home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>/**/*.*":
+      when:
+        - store: steam
   id:
     lutris: waltz-and-jam
     steamExtra:
       - 2943400
       - 5521250
       - 5521610
+  installDir:
+    WaltzAndJam: {}
+  launch:
+    "<base>/WaltzAndJam.exe":
+      - when:
+          - store: steam
   steam:
     id: 2686570
 Waltz of the Wizard:
@@ -844997,6 +845107,8 @@ Warhammer Survivors:
         - os: windows
   gog:
     id: 1609408156
+  id:
+    lutris: warhammer-mark-of-chaos-gold-edition
   installDir:
     Warhammer Mark of Chaos - Gold Edition: {}
   launch:

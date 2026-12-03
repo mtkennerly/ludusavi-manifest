@@ -74210,13 +74210,13 @@
         platforms:
           - Windows
         root: WinAppDataRoaming
+      - path: Serenity Forge/A Bird Story
+        pattern: s*.dat
+        platforms:
+          - Windows
+        root: WinAppDataLocalLow
   installDir: A Bird Story
   launch:
-    - config:
-        oslist: windows
-      description: Launch
-      executable: "A Bird Story\\A Bird Story.exe"
-      workingdir: A Bird Story
     - arguments: "--enableReset=false"
       config:
         osarch: "32"
@@ -74235,6 +74235,15 @@
       description: Launch
       executable: A Bird Story.app/Contents/MacOS/steamshim_parent
       type: none
+    - config:
+        oslist: windows
+      description: Play A Bird Story
+      executable: "A Bird Story (SerenityForge)\\A Bird Story.exe"
+    - config:
+        oslist: windows
+      description: Play A Bird Story (Classic)
+      executable: "A Bird Story\\A Bird Story.exe"
+      workingdir: A Bird Story
 327440:
   installDir: Hail to the King Deathbat
   launch:
@@ -564123,8 +564132,12 @@
   nameLocalized:
     brazilian: Enigma do Medo
     english: Enigma of Fear
+    japanese: 冒涜の夜 Enigma of Fear
+    koreana: 신모독의 밤 Enigma of Fear
     latam: Enigma del Miedo
+    schinese: 渎神之夜 Enigma of Fear
     spanish: Enigma del Miedo
+    tchinese: 瀆神之夜 Enigma of Fear
 1507780:
   cloud:
     saves:
@@ -635781,6 +635794,15 @@
         oslist: macos
       executable: mindovermagnet.app
 2686570:
+  cloud:
+    saves:
+      - path: "Flyway Games/WaltzAndJam/Save/RELEASE/{64BitSteamID}"
+        pattern: "*.*"
+        recursive: true
+        root: WinAppDataLocalLow
+  installDir: WaltzAndJam
+  launch:
+    - executable: WaltzAndJam.exe
   nameLocalized:
     japanese: ワルツとジャム
     koreana: 왈츠앤잼
@@ -637692,7 +637714,11 @@
       executable: "linux\\garagerally.x86_64"
       type: option2
       workingdir: "linux\\"
-2738170: {}
+2738170:
+  installDir: EdgeOfMemories
+  launch:
+    - executable: Game.exe
+      type: default
 2738230:
   cloud:
     saves:
@@ -664558,6 +664584,11 @@
     - executable: Barbie Rewind.exe
       type: default
 4084710:
+  installDir: Rayman Legends Retold
+  launch:
+    - arguments: "-dx12 -uplay_steam_mode -upc_ucs_mode "
+      executable: RaymanLegendsRetold_steam.exe
+      type: default
   nameLocalized:
     schinese: 雷曼：传奇再叙
 4090260:
@@ -666393,6 +666424,12 @@
   nameLocalized:
     schinese: 破壳行动 (CRACK)
     tchinese: 破殼行動 (CRACK)
+4315530:
+  installDir: Rayman Origins Enhanced Edition
+  launch:
+    - arguments: "-uplay_steam_mode -upc_ucs_mode -Alternative_ID=1"
+      executable: Rayman_Origins_Enhanced_Edition.exe
+      type: default
 4316480: {}
 4317460: {}
 4317690:
@@ -668404,6 +668441,8 @@
         oslist: windows
       executable: A Dark Cave.exe
       type: default
+  nameLocalized:
+    schinese: A Dark Cave 黑暗洞穴
 4886450:
   installDir: Hexzen
   launch:

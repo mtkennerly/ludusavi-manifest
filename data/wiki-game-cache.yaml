@@ -5249,7 +5249,7 @@ About Fishing:
   pageId: 216115
   steam: 3856530
   steamSide:
-    - 3940070
+    - 4362430
 "About Love, Hate and the other ones":
   cloud:
     steam: true
@@ -21624,6 +21624,8 @@ Bad Sector HDD:
 Bad Shooter 2:
   pageId: 68647
   steam: 692180
+Bad Street Brawler:
+  pageId: 223831
 Bad Thoughts:
   pageId: 72023
   steam: 661260
@@ -37150,6 +37152,7 @@ CICADS 3301:
   pageId: 121541
   steam: 953180
 CID the Dummy:
+  lutris: cid-the-dummy
   pageId: 208217
   steam: 45900
 CINEVEO - VR Cinema:
@@ -51619,6 +51622,7 @@ Crash Drive 3:
   pageId: 169853
   steam: 346820
 Crash Dummy:
+  lutris: crash-dummy
   pageId: 46478
   steam: 345690
 Crash Force:
@@ -76711,7 +76715,12 @@ Edge of Memories:
   pageId: 214028
   steam: 2738170
   steamSide:
+    - 3896590
+    - 3896600
+    - 3896610
     - 4019510
+    - 5667340
+    - 5667350
 Edge of Nowhere:
   lutris: edge-of-nowhere
   pageId: 35790
@@ -102877,7 +102886,9 @@ Gothic 3:
   steam: 39500
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\gothic3\\UserOptions.ini}}"
+    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Adanos\\Settings.ini|Adanos Engine only.}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\gothic3\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Adanos\\|Adanos Engine only.}}"
 "Gothic 3: Forsaken Gods":
   cloud:
     gog: true
@@ -104246,6 +104257,8 @@ Greetings:
 Greetings From Krampus:
   pageId: 153456
   steam: 1116200
+"Greg Norman's Shark Attack! The Ultimate Golf Simulator":
+  pageId: 223833
 Gregor Hills Haunted Hospital:
   pageId: 136818
   steam: 1084770
@@ -114498,6 +114511,9 @@ Holiday Escape:
   steam: 911050
 Holiday Island:
   pageId: 221869
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\MAPS\\Last.map}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\MAPS\\*.map}}"
 Holiday Lemmings (1994):
   pageId: 176264
 Holiday Racer:
@@ -173464,6 +173480,8 @@ PDC World Championship Darts:
     - "{{Game data/config|Windows|{{p|game}}\\game.ini|{{p|game}}\\Configure}}"
 PDC World Championship Darts 2008:
   pageId: 200553
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\PDC World Championship Darts 2008\\*.sav}}"
 PEG:
   cloud:
     steam: true
@@ -191246,8 +191264,13 @@ Rayman Legends:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Ubisoft\\Rayman Legends\\Settings\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Rayman Legends\\}}"
 Rayman Legends Retold:
+  cloud:
+    uplay: true
   pageId: 217177
   steam: 4084710
+  templates:
+    - "{{Game data/config|Windows|{{p|ubisoftconnect}}\\savegames\\{{p|uid}}\\5731\\}}"
+    - "{{Game data/saves|Windows|{{p|ubisoftconnect}}\\savegames\\{{p|uid}}\\5731\\}}"
 Rayman M:
   lutris: rayman-arena
   pageId: 17882
@@ -191276,6 +191299,14 @@ Rayman Origins:
     - "{{Game data/config|OS X|{{p|osxhome}}/Application Support/Feral Interactive/Rayman Origins/}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\Rayman Origins\\Savegame\\}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Application Support/Feral Interactive/Rayman Origins/Savegame}}"
+"Rayman Origins: Enhanced Edition":
+  cloud:
+    uplay: true
+  pageId: 223829
+  steam: 4315530
+  templates:
+    - "{{Game data/config|Windows|{{p|localappdata}}\\Ubisoft\\Rayman Origins Enhanced Edition\\{{p|uid}}\\}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Ubisoft\\Rayman Origins Enhanced Edition\\{{p|uid}}\\}}"
 Rayman Premiers Clics:
   lutris: my-first-rayman
   pageId: 208141
@@ -216825,7 +216856,14 @@ Snuffles and Co.:
   steam: 733560
 "Snufkin: Melody of Moominvalley":
   cloud:
+    gog: true
     steam: true
+  gog: 1771531696
+  gogSide:
+    - 1081621854
+    - 1152615113
+    - 1622235131
+    - 2015225319
   lutris: snufkin-melody-of-moominvalley
   pageId: 193527
   steam: 1808680
@@ -268095,6 +268133,7 @@ Ultima Defesa:
     origin: true
     steam: true
   gog: 1207659093
+  lutris: ultima-9-ascension
   pageId: 14110
   steam: 3067560
   templates:
@@ -278251,6 +278290,7 @@ Warhammer Survivors:
     gog: true
     steam: true
   gog: 1609408156
+  lutris: warhammer-mark-of-chaos-gold-edition
   pageId: 13156
   steam: 4280940
   templates:
