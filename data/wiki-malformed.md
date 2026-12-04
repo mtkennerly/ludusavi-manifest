@@ -10,6 +10,7 @@
 * [EFootball](https://www.pcgamingwiki.com/wiki/?curid=170186)
 * [Football Manager 2010](https://www.pcgamingwiki.com/wiki/?curid=92556)
 * [Frostpunk 2](https://www.pcgamingwiki.com/wiki/?curid=170738)
+* [G String](https://www.pcgamingwiki.com/wiki/?curid=164417)
 * [Gift](https://www.pcgamingwiki.com/wiki/?curid=35760)
 * [Heroes of Hammerwatch II](https://www.pcgamingwiki.com/wiki/?curid=218830)
 * [International Tennis Pro](https://www.pcgamingwiki.com/wiki/?curid=202258)
@@ -33,3 +34,4 @@
 * [Shift 2 Unleashed](https://www.pcgamingwiki.com/wiki/?curid=5949)
 * [Silent Hunter II](https://www.pcgamingwiki.com/wiki/?curid=21224)
 * [Tom Clancy's Rainbow Six 3: Raven Shield](https://www.pcgamingwiki.com/wiki/?curid=6307)
+* [Valor MMO](https://www.pcgamingwiki.com/wiki/?curid=223863)

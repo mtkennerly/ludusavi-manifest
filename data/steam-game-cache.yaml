@@ -209653,17 +209653,20 @@
         platforms:
           - MacOS
         root: MacHome
+      - path: "SteamCloud/{64BitSteamID}"
+        pattern: "*.rps"
+        root: gameinstall
   installDir: Realpolitiks
   launch:
     - config:
         osarch: "64"
         oslist: windows
-      executable: launcher-x64.exe
+      executable: SalientLauncher.exe
       type: default
     - config:
         osarch: "32"
         oslist: windows
-      executable: launcher-ia32.exe
+      executable: Realpolitiks.exe
       type: default
     - config:
         osarch: "32"
@@ -641583,6 +641586,21 @@
   launch:
     - executable: Pipistrello.exe
       type: default
+2870790:
+  cloud:
+    saves:
+      - path: "RaccoonGame/Saved/SaveGames/{64BitSteamID}"
+        pattern: "*.sav"
+        root: WinAppDataLocal
+  installDir: Dumpster Gang
+  launch:
+    - executable: "RaccoonGame\\Binaries\\Win64\\RaccoonGame-Win64-Shipping.exe"
+    - config:
+        betakey: testing
+      description: Testing
+      executable: "Windows\\RaccoonGame\\Binaries\\Win64\\RaccoonGame-Win64-Shipping.exe"
+  nameLocalized:
+    schinese: 浣熊模拟器 / Dumpster Gang
 2870920:
   cloud:
     saves:
@@ -653391,6 +653409,26 @@
     koreana: 왕의 새 카드
     schinese: 国王的新牌
     tchinese: 國王的新牌
+3333850:
+  installDir: Arkheron
+  launch:
+    - arguments: "-platform=steam"
+      config:
+        osarch: "64"
+        oslist: windows
+      executable: arkheron-launcher.exe
+      type: default
+    - arguments: "-platform=steam arcade.deployment=production-staging"
+      config:
+        betakey: latest
+        osarch: "64"
+        oslist: windows
+      description: Connect to Production Staging
+      executable: arkheron-launcher.exe
+      type: default
+  nameLocalized:
+    japanese: Arkheron (アーケロン)
+    koreana: 알케론 (Arkheron)
 3333990: {}
 3334710:
   cloud:
@@ -664038,6 +664076,22 @@
     japanese: マイ・ヘルパーズ
     schinese: 我的小助手
 4004630: {}
+4004820:
+  installDir: Freestyle Football 2
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: fsf2.exe
+  nameLocalized:
+    brazilian: Futebol Freestyle 2
+    french: Football Freestyle 2
+    german: Freestyle-Fußball 2
+    japanese: フリースタイルフットボール2
+    koreana: 프리스타일 풋볼 2
+    schinese: 自由足球2
+    spanish: Fútbol Freestyle 2
+    tchinese: 自由足球2
 4005370:
   cloud:
     saves:
@@ -664214,6 +664268,26 @@
     koreana: 아노말리스／ANOMALITH
     schinese: 异界揭踪／ANOMALITH
     tchinese: 異界揭蹤／ANOMALITH
+4018610:
+  cloud:
+    saves:
+      - path: A Game About Digging A Hole Together/Saved/SaveGames
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        root: WinAppDataLocal
+      - path: A Game About Digging A Hole Together/Saved/SaveGames
+        pattern: "*.sav"
+        platforms:
+          - Linux
+        root: WinAppDataLocal
+  installDir: GRB
+  launch:
+    - executable: GRB.exe
+  nameLocalized:
+    koreana: "어 게임 어바웃 디깅 어 홀: 투게더"
+    schinese: 掘地求财：铲友齐上阵
+    tchinese: 掘地求財：土給得
 4019220:
   cloud:
     saves:
@@ -669419,7 +669493,42 @@
         osarch: "64"
         oslist: windows
       executable: PotatoPlease.exe
-5275590: {}
+5275590:
+  cloud:
+    saves:
+      - path: "Dirt Town/{Steam3AccountID}/saves"
+        pattern: "*.save"
+        root: MacAppSupport
+      - path: "Dirt Town/{Steam3AccountID}/sites"
+        pattern: "*.toml"
+        recursive: true
+        root: MacAppSupport
+      - path: "Dirt Town/{Steam3AccountID}/workshop"
+        pattern: "*.toml"
+        recursive: true
+        root: MacAppSupport
+      - path: "Dirt Town/{Steam3AccountID}/player"
+        pattern: "*.toml"
+        recursive: true
+        root: MacAppSupport
+    overrides:
+      - addPath: ""
+        os: Windows
+        osCompare: "="
+        root: MacAppSupport
+        useInstead: WinAppDataRoaming
+  installDir: Dirt Town
+  launch:
+    - config:
+        osarch: "64"
+        oslist: macos
+      executable: Dirt Town
+      type: default
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: dirttown.exe
+      type: default
 5289710:
   installDir: AltspaceVR
   launch:
@@ -669525,5 +669634,6 @@
 5527800: {}
 5528520: {}
 5582480: {}
+5685410: {}
 34004563: {}
 3221903386: {}

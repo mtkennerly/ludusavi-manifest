@@ -2883,6 +2883,12 @@ A Game About Digging A Hole:
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\DiggingGame\\Saved\\Config\\Windows\\}}"
     - "{{Game data/saves|Windows|{{p|game}}\\DiggingGame\\Saved\\SaveGames\\}}"
+A Game About Digging A Hole™ Together:
+  cloud:
+    steam: true
+    xbox: true
+  pageId: 223859
+  steam: 4018610
 "A Game For You, Josh":
   pageId: 132304
   steam: 1035260
@@ -15844,6 +15850,11 @@ Arkham Nightmares:
 Arkhelom 3D:
   pageId: 47713
   steam: 373670
+Arkheron:
+  cloud:
+    xbox: true
+  pageId: 223857
+  steam: 3333850
 Arknights:
   pageId: 218538
 "Arknights: Endfield":
@@ -34288,6 +34299,11 @@ Breathedge 2:
 Breathing Fear:
   pageId: 51308
   steam: 535400
+Breathless:
+  cloud:
+    steam: true
+  pageId: 223873
+  steam: 5685410
 Breed:
   pageId: 165885
   templates:
@@ -73036,6 +73052,12 @@ Dummy Life:
 Dummy!:
   pageId: 124157
   steam: 754480
+Dumpster Gang:
+  cloud:
+    steam: true
+    xbox: true
+  pageId: 223860
+  steam: 2870790
 Dumpy & Bumpy:
   pageId: 173503
   steam: 1631500
@@ -94271,6 +94293,11 @@ FreeStyle Football:
   steam: 568810
   steamSide:
     - 583110
+FreeStyle Football 2:
+  cloud:
+    xbox: true
+  pageId: 223858
+  steam: 4004820
 Freebie:
   pageId: 33707
   steam: 487220
@@ -96194,6 +96221,7 @@ G Prime:
   pageId: 36125
   steam: 497430
 G String:
+  malformed: true
   pageId: 164417
   steam: 1224600
   steamSide:
@@ -272291,6 +272319,9 @@ Valor & Victory:
   steamSide:
     - 1830800
     - 2008180
+Valor MMO:
+  malformed: true
+  pageId: 223863
 Valor Mortis:
   cloud:
     steam: true
@@ -276491,6 +276522,8 @@ Walnuts:
     - "{{Game data/config|Windows|{{p|windir}}\\disney.ini}}"
     - "{{Game data/saves|Windows|{{P|game}}\\WDWRacing.dat}}"
 Waltz and Jam:
+  cloud:
+    steam: true
   lutris: waltz-and-jam
   pageId: 223775
   steam: 2686570
@@ -276498,6 +276531,9 @@ Waltz and Jam:
     - 2943400
     - 5521250
     - 5521610
+  templates:
+    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\Flyway Games\\WaltzAndJam}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Flyway Games\\WaltzAndJam\\Save\\RELEASE\\{{P|uid}}}}"
 Waltz of the Wizard (Legacy demo):
   pageId: 37187
   renamedFrom:

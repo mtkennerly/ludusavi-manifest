@@ -9171,6 +9171,24 @@ A Game About Digging A Hole:
     A Game About Digging A Hole: {}
   steam:
     id: 3244220
+A Game About Digging A Hole™ Together:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/A Game About Digging A Hole Together/Saved/SaveGames/*.sav":
+      when:
+        - os: windows
+          store: steam
+        - os: linux
+          store: steam
+  installDir:
+    GRB: {}
+  launch:
+    "<base>/GRB.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 4018610
 "A Game For You, Josh":
   installDir:
     A Game For You Josh: {}
@@ -48998,6 +49016,18 @@ Arkhelom 3D:
             store: steam
   steam:
     id: 373670
+Arkheron:
+  installDir:
+    Arkheron: {}
+  launch:
+    "<base>/arkheron-launcher.exe":
+      - arguments: "-platform=steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 3333850
 "Arknights: Endfield":
   installDir:
     Arknights Endfield: {}
@@ -105143,6 +105173,11 @@ Breathedge 2:
 Breathing Fear:
   steam:
     id: 535400
+Breathless:
+  cloud:
+    steam: true
+  steam:
+    id: 5685410
 Breed:
   files:
     "<base>/Breed.Cfg":
@@ -204276,6 +204311,48 @@ Dirt Bike Insanity:
   steam:
     id: 851940
 Dirt Town:
+  files:
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/player/**/*.toml":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/saves/*.save":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.toml":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/workshop/**/*.toml":
+      when:
+        - store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/player/**/*.toml":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/saves/*.save":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.toml":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/workshop/**/*.toml":
+      when:
+        - os: windows
+          store: steam
+  installDir:
+    Dirt Town: {}
+  launch:
+    "<base>/Dirt Town":
+      - when:
+          - bit: 64
+            os: mac
+            store: steam
+    "<base>/dirttown.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 5275590
 Dirty Bomb:
@@ -224712,6 +224789,21 @@ Dummy!:
             store: steam
   steam:
     id: 754480
+Dumpster Gang:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/RaccoonGame/Saved/SaveGames/<storeUserId>/*.sav":
+      when:
+        - store: steam
+  installDir:
+    Dumpster Gang: {}
+  launch:
+    "<base>/RaccoonGame/Binaries/Win64/RaccoonGame-Win64-Shipping.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 2870790
 Dumpy & Bumpy:
   files:
     "<home>/AppData/Local/DumpyAndBumpy":
@@ -288843,6 +288935,17 @@ FreeStyle Football:
             store: steam
   steam:
     id: 568810
+FreeStyle Football 2:
+  installDir:
+    Freestyle Football 2: {}
+  launch:
+    "<base>/fsf2.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 4004820
 Freebie:
   files:
     "<winLocalAppData>/Project_Freebie/settings.ini":
@@ -586137,12 +586240,12 @@ Realpolitiks:
   installDir:
     Realpolitiks: {}
   launch:
-    "<base>/launcher-ia32.exe":
+    "<base>/Realpolitiks.exe":
       - when:
           - bit: 32
             os: windows
             store: steam
-    "<base>/launcher-x64.exe":
+    "<base>/SalientLauncher.exe":
       - when:
           - bit: 64
             os: windows
@@ -840347,10 +840450,14 @@ Wally and the FANTASTIC PREDATORS:
       when:
         - os: windows
 Waltz and Jam:
+  cloud:
+    steam: true
   files:
-    "<home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>/**/*.*":
+    "<home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   id:
     lutris: waltz-and-jam
     steamExtra:
@@ -840363,6 +840470,10 @@ Waltz and Jam:
     "<base>/WaltzAndJam.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Flyway Games/WaltzAndJam:
+      tags:
+        - config
   steam:
     id: 2686570
 Waltz of the Wizard:
