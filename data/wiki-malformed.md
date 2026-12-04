@@ -7,6 +7,7 @@
 * [Darkest Dungeon](https://www.pcgamingwiki.com/wiki/?curid=22744)
 * [Demolition Racer](https://www.pcgamingwiki.com/wiki/?curid=101761)
 * [Doom: The Dark Ages](https://www.pcgamingwiki.com/wiki/?curid=195569)
+* [EFootball](https://www.pcgamingwiki.com/wiki/?curid=170186)
 * [Football Manager 2010](https://www.pcgamingwiki.com/wiki/?curid=92556)
 * [Frostpunk 2](https://www.pcgamingwiki.com/wiki/?curid=170738)
 * [Gift](https://www.pcgamingwiki.com/wiki/?curid=35760)

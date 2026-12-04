@@ -56372,8 +56372,9 @@
   launch:
     - config:
         oslist: windows
-      description: Launch
-      executable: joan.exe
+      description: Launch game
+      executable: JoanofArc.exe
+      type: default
 294650:
   cloud:
     saves:
@@ -537781,7 +537782,9 @@
         oslist: windows
       executable: game.exe
       type: default
-1257610: {}
+1257610:
+  nameLocalized:
+    schinese: Prison Architect 2 监狱建筑师2
 1257810:
   installDir: "I'm on Observation Duty 2 Timothy's Revenge"
   launch:
@@ -583919,7 +583922,17 @@
       executable: FireAndAshes.exe
       type: default
 1751820: {}
-1752080: {}
+1752080:
+  installDir: Hunger
+  launch:
+    - executable: Hunger.exe
+      type: default
+    - arguments: "-anticheat_settings=Settings-dev.json"
+      config:
+        ownsdlc: "3555770"
+      description: Development Build
+      executable: Hunger.exe
+      type: option1
 1752220:
   installDir: Relumine
   launch:
@@ -630801,6 +630814,7 @@
         oslist: windows
       executable: ROI2.exe
       type: default
+2532920: {}
 2533600:
   cloud:
     saves:
@@ -642801,6 +642815,58 @@
   launch:
     - executable: Fast Food Simulator.exe
 2916700:
+  cloud:
+    saves:
+      - path: "KoeiTecmo/AOT3/{64BitSteamID}/AUTOSAVE"
+        pattern: "*.bin"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocal
+      - path: "KoeiTecmo/AOT3/{64BitSteamID}/COMMONSAVE"
+        pattern: "*.bin"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocal
+      - path: "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA1"
+        pattern: "*.bin"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocal
+      - path: "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA2"
+        pattern: "*.bin"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocal
+      - path: "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA3"
+        pattern: "*.bin"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocal
+      - path: "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA4"
+        pattern: "*.bin"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocal
+  installDir: AOT3
+  launch:
+    - config:
+        betakey: "for_pcverification,for_verification,for_verification_a,for_verification_i,for_verification_n,mr_debug,mr_debug_test,mr_profile,mr_profile_test,debug,develop,sanitize,distribution,profile,temporary"
+        osarch: "64"
+        oslist: windows
+      description: Debug Mode
+      executable: AOT3D.exe
+      type: option1
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: AOT3.exe
+      type: default
   nameLocalized:
     japanese: 進撃の巨人３
     koreana: 진격의거인３
@@ -642938,7 +643004,9 @@
 2923300:
   installDir: Banana
   launch:
-    - executable: Banana.exe
+    - config:
+        oslist: windows
+      executable: Banana.exe
     - config:
         oslist: linux
       description: Linux & SteamOS Launch Option
@@ -651252,6 +651320,9 @@
         pattern: "*.es3"
         recursive: true
         root: WinAppDataLocalLow
+      - path: semiwork/Repo/Cache/Icons/CosmeticsPresets
+        pattern: "*.png"
+        root: WinAppDataLocalLow
   installDir: REPO
   launch:
     - executable: REPO.exe
@@ -658046,6 +658117,7 @@
         oslist: linux
       executable: The Dark Queen of Mortholme Linux/The Dark Queen of Mortholme.x86_64
       type: default
+3589410: {}
 3590290:
   cloud:
     saves:
@@ -659832,6 +659904,86 @@
     schinese: 仁王３
     tchinese: 仁王３
 3681610:
+  cloud:
+    saves:
+      - path: "SquareEnix/DRAGON QUEST MONSTERS ４/Steam/{64BitSteamID}"
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        root: WinAppDataLocal
+  installDir: DRAGON QUEST MONSTERS ４
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      description: DragonQuestMonsters4.exeを起動する
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: csdp_check
+      executable: Blossom.exe
+    - config:
+        betakey: tqa_check
+      executable: Blossom.exe
+    - config:
+        betakey: score_check
+      executable: Blossom.exe
+    - config:
+        betakey: kr_check
+      executable: Blossom.exe
+    - config:
+        betakey: koho_check
+      executable: Blossom.exe
+    - config:
+        betakey: shipping_check
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: nintendo_check
+      executable: Blossom.exe
+    - config:
+        betakey: denuvo_check
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: digitalSignature
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: bugfix_shipping
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: development
+        osarch: "64"
+        oslist: windows
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: bugfix_development
+      executable: Blossom.exe
+    - config:
+        betakey: apptest
+        osarch: "64"
+        oslist: windows
+      description: Blossom.exeを起動する
+      executable: Blossom.exe
+    - config:
+        betakey: updatecheck
+      executable: Blossom.exe
+    - config:
+        betakey: updateshipping
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: apptest
+        osarch: "64"
+        oslist: windows
+      description: Blossom.exeを起動する
+      executable: Blossom.exe
+    - config:
+        betakey: apptest2
+      description: DragonQuestMonsters4.exeを起動する
+      executable: DragonQuestMonsters4.exe
+    - config:
+        betakey: qa_check
+      executable: Blossom.exe
+    - config:
+        betakey: apptest3
+      executable: Blossom.exe
   nameLocalized:
     english: "DRAGON QUEST MONSTERS: The Withered World"
     french: "DRAGON QUEST MONSTERS : Le royaume de Boisflétri"
@@ -661259,7 +661411,12 @@
   nameLocalized:
     japanese: 桜御前
     schinese: 樱御前
-3802140: {}
+3802140:
+  nameLocalized:
+    japanese: Cassette Beasts 2002 カセット ビースト 2002
+    koreana: Cassette Beasts 2002 카세트 비스트2002
+    schinese: Cassette Beasts 2002 磁带妖怪 2002
+    tchinese: Cassette Beasts 2002 磁帶怪獸2002
 3802620:
   installDir: "Chud Logic's Gockbound"
   launch:
@@ -665656,7 +665813,42 @@
     - config:
         oslist: macos
       executable: Reclaim! Azhe-Giiwewining.app
-4200960: {}
+4200960:
+  cloud:
+    saves:
+      - path: Nightdive Studios/Thief Remastered/saves/
+        pattern: "*.json"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinSavedGames
+      - path: Nightdive Studios/Thief Remastered/saves/
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinSavedGames
+  installDir: Thief The Dark Project Remastered
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Thief1Remastered.exe
+      type: default
+    - config:
+        betakey: quantic
+        osarch: "64"
+        oslist: windows
+      description: Thief Remastered - Development Build
+      executable: apophis_Develop_Steam_x64.exe
+      type: option1
+    - config:
+        betakey: quantic
+        osarch: "64"
+        oslist: windows
+      description: Thief Remastered - Shipping Build
+      executable: apophis_Shipping_Steam_x64.exe
+      type: option2
 4201590:
   nameLocalized:
     english: "KochiKame: Ryo-san's Billion-yen Beat"
@@ -668074,6 +668266,7 @@
         oslist: windows
       executable: Bubbly.exe
       type: default
+4708820: {}
 4712350:
   cloud:
     saves:
@@ -668464,6 +668657,7 @@
     russian: Hexzen Хексзен
     schinese: Hexzen 六角禅
     tchinese: Hexzen 六角禪
+4886790: {}
 4894750: {}
 4899790:
   installDir: Neuro Hunter
@@ -668695,6 +668889,7 @@
   launch:
     - description: Play BOB LOGISTICS
       executable: BOBLOGISTICS.exe
+5023310: {}
 5028390:
   installDir: Too Many Toys!
   launch:
@@ -668926,7 +669121,21 @@
       executable: ThankYouBusDriver.exe
       type: default
 5068970: {}
-5071780: {}
+5071780:
+  installDir: Click Bait
+  launch:
+    - config:
+        oslist: windows
+      executable: click-bait.exe
+      type: default
+    - config:
+        oslist: linux
+      executable: click-bait
+      type: default
+    - config:
+        oslist: macos
+      executable: click-bait.app/Contents/MacOS/click-bait
+      type: default
 5074790:
   installDir: Starcalibur
   launch:
@@ -669036,7 +669245,53 @@
     ukrainian: "DPS: Сумеречный отряд"
 5138990: {}
 5141030: {}
-5152560: {}
+5152560:
+  cloud:
+    saves:
+      - path: OWN IT SOLUTIONS/Quadrillion Carrots/Game/
+        pattern: Global.ns.json
+        root: WinAppDataLocalLow
+      - path: OWN IT SOLUTIONS/Quadrillion Carrots/Game/
+        pattern: World.bin
+        root: WinAppDataLocalLow
+      - path: OWN IT SOLUTIONS/Quadrillion Carrots/Platform/
+        pattern: Achievements.u.json
+        root: WinAppDataLocalLow
+      - path: OWN IT SOLUTIONS/Quadrillion Carrots/Game/
+        pattern: NewGamePlus.bin
+        root: WinAppDataLocalLow
+    overrides:
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: OWN IT SOLUTIONS/Quadrillion Carrots/Game/
+            replace: ".config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: OWN IT SOLUTIONS/Quadrillion Carrots/Game/
+            replace: ".config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: OWN IT SOLUTIONS/Quadrillion Carrots/Game/
+            replace: ".config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+  installDir: Quadrillion Carrots
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Quadrillion_Carrots.exe
+    - config:
+        osarch: "64"
+        oslist: linux
+      executable: Quadrillion_Carrots.x86_64
 5178570:
   nameLocalized:
     japanese: 『Winds of Viridia ～ヴィリディアの風～』

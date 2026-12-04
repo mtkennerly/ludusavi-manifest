@@ -10266,6 +10266,9 @@ Alien Trilogy:
   templates:
     - "{{Game data/config|DOS|{{p|game}}\\TRILOGY.CFG}}"
     - "{{Game data/saves|DOS|{{p|game}}\\TRIL.SG*}}"
+"Alien Trilogy: Definitive Edition":
+  pageId: 223837
+  steam: 5023310
 Alien Virus:
   pageId: 213783
 Alien Weapon Test Grounds:
@@ -35038,6 +35041,7 @@ Broken Spell 2:
   cloud:
     steam: true
   gog: 1863760835
+  lutris: broken-sword-the-smoking-mirror-reforged
   pageId: 209457
   steam: 3335460
 "Broken Sword 2.5: The Return of the Templars":
@@ -53168,6 +53172,11 @@ Crongdor the Barbarian:
   lutris: cronos-the-new-dawn
   pageId: 198508
   steam: 2101960
+  steamSide:
+    - 3748510
+    - 3748540
+    - 3870690
+    - 4768180
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}/Cronos/Saved/Config/Windows/}}"
     - "{{Game data/config|Linux|{{p|xdgconfighome}}/Epic/Cronos/Saved/Config/Linux/}}"
@@ -58551,6 +58560,9 @@ Darksburg:
   templates:
     - "{{Game data/config|Windows|{{P|steam}}\\steamapps\\common\\Darksburg\\options.ini}}"
     - "{{Game data/saves|Windows|{{P|steam}}\\steamapps\\common\\Darksburg\\playerprofile.json}}"
+"Darkshaper: Caesar":
+  pageId: 223854
+  steam: 2532920
 Darksiders:
   cloud:
     steam: true
@@ -70476,6 +70488,13 @@ Dragon Quest III HD-2D Remake:
     steam: true
   pageId: 217689
   steam: 3681610
+  steamSide:
+    - 4445050
+    - 4445080
+    - 4445090
+    - 4445100
+    - 4445890
+    - 4863980
 Dragon Quest Rivals Ace:
   pageId: 167922
   steam: 1223840
@@ -75066,6 +75085,9 @@ E3.14CENTER:
 EA Sports College Football 27:
   pageId: 217265
   steam: 4032350
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\Documents\\EA SPORTS College Football 27\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\Documents\\EA SPORTS College Football 27\\saves\\}}"
 EA Sports FC 24:
   cloud:
     origin: true
@@ -75207,6 +75229,9 @@ EFMB:
     - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Game Maker\\Scores\\526381001\\}}"
     - "{{Game data/saves|Linux|{{P|linuxhome}}/.config/EFMB/config.ini}}"
 EFootball:
+  cloud:
+    steam: true
+  malformed: true
   pageId: 170186
   renamedFrom:
     - EFootball
@@ -75214,7 +75239,6 @@ EFootball:
     - EFootball 2023
     - EFootball 2024
     - EFootball 2025
-  steam: 1665460
   templates:
     - "{{Game data/config|Microsoft Store|{{P|userprofile\\Documents}}\\KONAMI\\eFootball\\MS}}"
     - "{{Game data/config|Steam|{{P|userprofile\\Documents}}\\KONAMI\\eFootball\\ST}}"
@@ -76721,6 +76745,9 @@ Edge of Memories:
     - 4019510
     - 5667340
     - 5667350
+  templates:
+    - "{{Game data/config|Windows|{{P|steam}}\\userdata\\{{P|uid}}\\2738170\\remote\\|{{P|localappdata}}\\Game\\Saved\\Config\\Windows\\}}"
+    - "{{Game data/saves|Windows|{{P|steam}}\\userdata\\{{P|uid}}\\2738170\\remote\\}}"
 Edge of Nowhere:
   lutris: edge-of-nowhere
   pageId: 35790
@@ -79432,10 +79459,11 @@ Enigma Prison:
 Enigma of Fear:
   cloud:
     steam: true
+  lutris: enigma-of-fear
   pageId: 199670
   steam: 1507580
   templates:
-    - "{{Game data/saves|Windows|{{p|userprofile}}/AppData/LocalLow/Dumativa/Enigma/}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Dumativa\\Enigma\\}}"
 "Enigma: An Illusion Named Family":
   pageId: 48431
   steam: 355570
@@ -105445,6 +105473,7 @@ Guild Wars:
     - 29710
     - 4103450
     - 4103460
+    - 5149500
 Guild Wars 2:
   lutris: guild-wars-2
   pageId: 1681
@@ -106442,6 +106471,13 @@ Gyromancer:
 Géants disparus VR:
   pageId: 123629
   steam: 956880
+Gökbörü:
+  cloud:
+    steam: true
+  pageId: 223848
+  steam: 4886790
+  steamSide:
+    - 5534770
 "H Chan: Girl":
   pageId: 136580
   steam: 1081090
@@ -126660,6 +126696,8 @@ Judgment:
   steamSide:
     - 1089940
     - 2416090
+"Juggernaut Corps: First Assault":
+  pageId: 223852
 Juggernauts:
   pageId: 127289
   steam: 999330
@@ -146798,6 +146836,8 @@ Marvel Trading Card Game:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Telltale Games\\Guardians of the Galaxy\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Telltale Games\\Guardians of the Galaxy\\}}"
+"Marvel's Iron Man":
+  pageId: 223841
 "Marvel's Midnight Suns":
   cloud:
     epic: true
@@ -177234,6 +177274,11 @@ Perfect Fit - Totemland:
 Perfect Heist:
   pageId: 96063
   steam: 787040
+Perfect Hosts:
+  cloud:
+    steam: true
+  pageId: 223850
+  steam: 3589410
 Perfect Life VR:
   pageId: 121843
   steam: 968380
@@ -214740,6 +214785,8 @@ Skyreach:
 Skyrift:
   pageId: 149555
   steam: 1149070
+Skyscraper:
+  pageId: 223856
 Skyscraper Climb VR:
   pageId: 89377
   steam: 812470
@@ -256541,6 +256588,11 @@ Thief Town:
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\save\\SaveGames\\User Options\\options.ini|{{p|game}}\\System\\Default.ini}}"
     - "{{Game data/saves|Windows|{{p|game}}\\save\\SaveGames\\}}"
+"Thief: Reign of Ash":
+  cloud:
+    steam: true
+  pageId: 223840
+  steam: 4708820
 "Thief: The Dark Project":
   cloud:
     gog: true
@@ -256553,6 +256605,7 @@ Thief Town:
     - "{{Game data/saves|Windows|{{p|game}}\\SAVES\\game*.sav}}"
 "Thief: The Dark Project Remastered":
   cloud:
+    gog: true
     steam: true
     xbox: true
   gog: 1477689565
@@ -256566,6 +256619,9 @@ Thief Town:
   steamSide:
     - 5407730
     - 5497820
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\Saved Games\\Nightdive Studios\\Thief Remastered\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\Nightdive Studios\\Thief Remastered\\saves\\|{{p|userprofile}}\\Saved Games\\Nightdive Studios\\Thief Remastered\\*.sav}}"
 Thievery:
   pageId: 99978
   steam: 882700
@@ -277807,6 +277863,8 @@ Warhalla:
     - "{{Game data/saves|Windows|{{p|game}}\\Profiles}}"
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/feral-interactive/Dawn of War III/VFS/User/AppData/Roaming/My Games/Dawn of War III/Savegames}}"
 "Warhammer 40,000: Dawn of War IV":
+  cloud:
+    steam: true
   pageId: 207248
   steam: 2272360
   steamSide:

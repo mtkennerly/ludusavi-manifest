@@ -32099,6 +32099,9 @@ Alien Trilogy:
         - config
       when:
         - os: dos
+"Alien Trilogy: Definitive Edition":
+  steam:
+    id: 5023310
 Alien Weapon Test Grounds:
   installDir:
     Alien Weapon Test Grounds: {}
@@ -59004,8 +59007,41 @@ Attack on Titan 2:
   steam:
     id: 601050
 Attack on Titan 3:
+  files:
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/AUTOSAVE/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/COMMONSAVE/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA1/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA2/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA3/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA4/**/*.bin":
+      when:
+        - os: windows
+          store: steam
   id:
     lutris: attack-on-titan-3
+  installDir:
+    AOT3: {}
+  launch:
+    "<base>/AOT3.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 2916700
 Attack on Toys:
@@ -68987,7 +69023,8 @@ Banana:
   launch:
     "<base>/Banana.exe":
       - when:
-          - store: steam
+          - os: windows
+            store: steam
     "<base>/Banana.x86_64":
       - when:
           - os: linux
@@ -107464,6 +107501,8 @@ Broken Spell 2:
     steam: true
   gog:
     id: 1863760835
+  id:
+    lutris: broken-sword-the-smoking-mirror-reforged
   steam:
     id: 3335460
 "Broken Sword 2.5: The Return of the Templars":
@@ -141158,6 +141197,21 @@ Click & Click:
   steam:
     id: 1085380
 Click Bait:
+  installDir:
+    Click Bait: {}
+  launch:
+    "<base>/click-bait":
+      - when:
+          - os: linux
+            store: steam
+    "<base>/click-bait.app/Contents/MacOS/click-bait":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/click-bait.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 5071780
 Click Commander:
@@ -163600,6 +163654,11 @@ Crongdor the Barbarian:
     id: 1546068368
   id:
     lutris: cronos-the-new-dawn
+    steamExtra:
+      - 3748510
+      - 3748540
+      - 3870690
+      - 4768180
   installDir:
     Cronos. The New Dawn: {}
   launch:
@@ -179800,6 +179859,9 @@ Darksburg:
     Darksburg: {}
   steam:
     id: 939100
+"Darkshaper: Caesar":
+  steam:
+    id: 2532920
 Darksiders:
   cloud:
     steam: true
@@ -216422,6 +216484,27 @@ Dragon Quest III HD-2D Remake:
 "Dragon Quest Monsters: The Withered World":
   cloud:
     steam: true
+  files:
+    "<winLocalAppData>/SquareEnix/DRAGON QUEST MONSTERS ４/Steam/<storeUserId>/*.sav":
+      when:
+        - os: windows
+          store: steam
+  id:
+    steamExtra:
+      - 4445050
+      - 4445080
+      - 4445090
+      - 4445100
+      - 4445890
+      - 4863980
+  installDir:
+    DRAGON QUEST MONSTERS ４: {}
+  launch:
+    "<base>/DragonQuestMonsters4.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 3681610
 Dragon Quest Rivals Ace:
@@ -230714,6 +230797,17 @@ E3.14CENTER:
 EA SPORTS™ Madden NFL 27:
   alias: Madden NFL 27
 EA Sports College Football 27:
+  files:
+    "<winDocuments>/EA SPORTS College Football 27":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winDocuments>/EA SPORTS College Football 27/saves":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     College Football 27: {}
   steam:
@@ -231113,6 +231207,8 @@ EFMB:
       tags:
         - save
 EFootball:
+  cloud:
+    steam: true
   files:
     "<winDocuments>/KONAMI/eFootball/MS":
       tags:
@@ -231126,14 +231222,6 @@ EFootball:
       when:
         - os: windows
           store: steam
-  installDir:
-    eFootball: {}
-  launch:
-    "<base>/eFootball/Binaries/Win64/eFootball.exe":
-      - when:
-          - store: steam
-  steam:
-    id: 1665460
 EFootball 2022:
   alias: EFootball
 EFootball 2023:
@@ -235596,6 +235684,19 @@ Edge of Insanity:
 Edge of Memories:
   cloud:
     steam: true
+  files:
+    "<root>/userdata/<storeUserId>/2738170/remote":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/Game/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     lutris: edge-of-memories
     steamExtra:
@@ -244111,6 +244212,8 @@ Enigma of Fear:
         - save
       when:
         - os: windows
+  id:
+    lutris: enigma-of-fear
   installDir:
     Enigma of Fear: {}
   launch:
@@ -322711,6 +322814,7 @@ Guild Wars:
       - 29710
       - 4103450
       - 4103460
+      - 5149500
   installDir:
     Guild Wars: {}
   launch:
@@ -325724,6 +325828,14 @@ Géants disparus VR:
     GDVR: {}
   steam:
     id: 956880
+Gökbörü:
+  cloud:
+    steam: true
+  id:
+    steamExtra:
+      - 5534770
+  steam:
+    id: 4886790
 "H Chan: Girl":
   installDir:
     H Chan Girl: {}
@@ -358246,6 +358358,12 @@ Hunger:
 Hunger (2026):
   cloud:
     epic: true
+  installDir:
+    Hunger: {}
+  launch:
+    "<base>/Hunger.exe":
+      - when:
+          - store: steam
   steam:
     id: 1752080
 Hunger Apartment:
@@ -539591,6 +539709,11 @@ Perfect Heist:
             store: steam
   steam:
     id: 787040
+Perfect Hosts:
+  cloud:
+    steam: true
+  steam:
+    id: 3589410
 Perfect Life VR:
   installDir:
     Perfect Life VR: {}
@@ -572474,6 +572597,60 @@ Quadrilateral Cowboy:
   steam:
     id: 240440
 Quadrillion Carrots:
+  files:
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/Global.ns.json":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/NewGamePlus.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/World.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Global.ns.json":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/NewGamePlus.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/World.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/Global.ns.json":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/NewGamePlus.bin":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/World.bin":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Achievements.u.json":
+      when:
+        - store: steam
+    "<home>/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Achievements.u.json":
+      when:
+        - os: linux
+          store: steam
+  installDir:
+    Quadrillion Carrots: {}
+  launch:
+    "<base>/Quadrillion_Carrots.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/Quadrillion_Carrots.x86_64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
   steam:
     id: 5152560
 Quake:
@@ -782391,6 +782568,11 @@ Thief Town:
         workingDir: "<base>/System"
   steam:
     id: 6980
+"Thief: Reign of Ash":
+  cloud:
+    steam: true
+  steam:
+    id: 4708820
 "Thief: The Dark Project":
   cloud:
     gog: true
@@ -782430,7 +782612,24 @@ Thief Town:
     id: 211600
 "Thief: The Dark Project Remastered":
   cloud:
+    gog: true
     steam: true
+  files:
+    "<home>/Saved Games/Nightdive Studios/Thief Remastered":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/Saved Games/Nightdive Studios/Thief Remastered/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/Saved Games/Nightdive Studios/Thief Remastered/saves":
+      tags:
+        - save
+      when:
+        - os: windows
   gog:
     id: 1477689565
   id:
@@ -782442,6 +782641,14 @@ Thief Town:
     steamExtra:
       - 5407730
       - 5497820
+  installDir:
+    Thief The Dark Project Remastered: {}
+  launch:
+    "<base>/Thief1Remastered.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 4200960
 Thievery:
@@ -843962,6 +844169,8 @@ Warhalla:
   steam:
     id: 285190
 "Warhammer 40,000: Dawn of War IV":
+  cloud:
+    steam: true
   files:
     "<winDocuments>/DawnOfWar4/Savegames":
       tags:
@@ -846738,7 +846947,7 @@ Wars and Roses:
   installDir:
     Wars and Warriors - Joan of Arc: {}
   launch:
-    "<base>/joan.exe":
+    "<base>/JoanofArc.exe":
       - when:
           - os: windows
             store: steam
