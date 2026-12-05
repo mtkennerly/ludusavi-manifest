@@ -8097,6 +8097,54 @@ A Bird Story:
             store: steam
   steam:
     id: 327410
+"A Bird Story (16:9 remaster)":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Serenity Forge/A Bird Story/UserSettings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Serenity Forge/A Bird Story/s*.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 328230
+  installDir:
+    A Bird Story: {}
+  launch:
+    "<base>/A Bird Story (SerenityForge)/A Bird Story.exe":
+      - when:
+          - os: windows
+            store: steam
+    "<base>/A Bird Story.app/Contents/MacOS/steamshim_parent":
+      - arguments: "A\\ Bird\\ Story.app/Contents/MacOS/mkxp --enableReset=false"
+        when:
+          - os: mac
+            store: steam
+    "<base>/A Bird Story/A Bird Story.exe":
+      - when:
+          - os: windows
+            store: steam
+        workingDir: "<base>/A Bird Story"
+    "<base>/ABirdStory.amd64":
+      - arguments: "--enableReset=false"
+        when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/ABirdStory.x86":
+      - arguments: "--enableReset=false"
+        when:
+          - bit: 32
+            os: linux
+            store: steam
+  steam:
+    id: 327410
 A Blind Legend:
   cloud:
     steam: true
@@ -362832,10 +362880,11 @@ I Misteri di Maggia:
   cloud:
     steam: true
   files:
-    "<winDocuments>/Savegames/I Misteri di Maggia/*.sav":
+    "<winDocuments>/Savegames/I Misteri di Maggia":
+      tags:
+        - config
       when:
         - os: windows
-          store: steam
   installDir:
     I Misteri di Maggia: {}
   launch:
@@ -685670,6 +685719,8 @@ Star Trucker:
   steam:
     id: 2380050
 Star Valor:
+  cloud:
+    steam: true
   files:
     "<root>/steamapps/common/Star Valor/Save_Data":
       tags:

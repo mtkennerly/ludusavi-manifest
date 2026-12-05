@@ -2561,6 +2561,16 @@ A Bird Story:
     - "{{Game data/saves|Windows|{{p|appdata}}\\A Bird Story\\}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/freebirdgames/abirdstory}}"
     - "{{Game data/saves|Linux|{{P|xdgdatahome}}/freebirdgames/abirdstory/}}"
+"A Bird Story (16:9 remaster)":
+  cloud:
+    steam: true
+  pageId: 223883
+  steam: 327410
+  steamSide:
+    - 328230
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Serenity Forge\\A Bird Story\\UserSettings.dat}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Serenity Forge\\A Bird Story\\s*.dat}}"
 A Blind Legend:
   cloud:
     steam: true
@@ -118583,6 +118593,8 @@ I Misteri di Maggia:
     steam: true
   pageId: 81994
   steam: 796400
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Savegames\\I Misteri di Maggia\\}}"
 I Pay No Rent:
   pageId: 93740
   steam: 840860
@@ -224761,6 +224773,8 @@ Star Trucker:
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Monster And Monster\\Star Trucker}}"
     - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\RawFury.StarTrucker_9s0pnehqffj7t\\SystemAppData\\wgs}}"
 Star Valor:
+  cloud:
+    steam: true
   pageId: 94024
   steam: 833360
   templates:
@@ -289531,6 +289545,8 @@ Zniw Adventure:
   steam: 904750
   steamSide:
     - 1532220
+  templates:
+    - "{{Game data/saves|Linux|{{Code|$HOME/.local/share/ags/Zniw Adventure}}}}"
 Znkl - 177:
   pageId: 76205
   steam: 745380
