@@ -80908,6 +80908,18 @@ Berryblast Matchmaker:
   steam:
     id: 677110
 Berserk B.I.T.S:
+  files:
+    "<winLocalAppData>/Berserk_B_I_T_S":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Berserk_B_I_T_S: {}
+  launch:
+    "<base>/Berserk B.I.T.S.exe":
+      - when:
+          - store: steam
   steam:
     id: 2348540
 Berserk Boy:
@@ -570286,9 +570298,11 @@ Puzzle Bobble Everybubble!:
   cloud:
     steam: true
   files:
-    "<base>/PuzzleBobble EveryBubble_Data/SaveData":
+    "<base>/PBEB/PuzzleBobble EveryBubble_Data/SaveData":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     PBEB: {}
   launch:
@@ -583644,11 +583658,15 @@ Rayman Legends Retold:
   files:
     "<root>/savegames/<storeUserId>/5731":
       tags:
-        - config
         - save
       when:
         - os: windows
           store: uplay
+    "<winAppData>/Roaming/RaymanLegendsRetold/Persistent/graphic settings.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
   installDir:
     Rayman Legends Retold: {}
   launch:

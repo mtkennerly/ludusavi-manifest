@@ -26519,6 +26519,8 @@ Berryblast Matchmaker:
 Berserk B.I.T.S:
   pageId: 202680
   steam: 2348540
+  templates:
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Berserk_B_I_T_S\\}}"
 Berserk Boy:
   cloud:
     steam: true
@@ -187142,6 +187144,8 @@ Puzzle Bobble Everybubble!:
     steam: true
   pageId: 215704
   steam: 3990960
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}/PBEB/PuzzleBobble EveryBubble_Data/SaveData/}}"
 Puzzle Bots:
   lutris: puzzle-bots
   pageId: 22360
@@ -191346,7 +191350,7 @@ Rayman Legends Retold:
   pageId: 217177
   steam: 4084710
   templates:
-    - "{{Game data/config|Windows|{{p|ubisoftconnect}}\\savegames\\{{p|uid}}\\5731\\}}"
+    - "{{Game data/config|Windows|{{p|appdata}}\\Roaming\\RaymanLegendsRetold\\Persistent\\graphic settings.cfg}}"
     - "{{Game data/saves|Windows|{{p|ubisoftconnect}}\\savegames\\{{p|uid}}\\5731\\}}"
 Rayman M:
   lutris: rayman-arena

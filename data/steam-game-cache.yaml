@@ -272365,7 +272365,7 @@
         betakey: default
         osarch: "64"
         oslist: windows
-      executable: WW3_launcher.exe
+      executable: Launcher/WW3_launcher.exe
       type: default
     - arguments: switch -DX12
       config:
@@ -621326,6 +621326,21 @@
     japanese: "Kagura Survivors: エンドレスナイト"
     schinese: 神乐幸存者：永夜
 2348540:
+  cloud:
+    saves:
+      - path: Berserk_B_I_T_S
+        pattern: "*.bsav"
+        root: WinAppDataLocal
+      - path: Berserk_B_I_T_S
+        pattern: "*.ini"
+        root: WinAppDataLocal
+      - path: Berserk_B_I_T_S
+        pattern: "*.json"
+        root: WinAppDataLocal
+  installDir: Berserk_B_I_T_S
+  launch:
+    - executable: Berserk B.I.T.S.exe
+      type: default
   nameLocalized:
     japanese: Berserk B.I.T.S
     koreana: 마이 데스크 파이터즈
@@ -643229,11 +643244,11 @@
         osCompare: "="
         root: WinMyDocuments
         useInstead: LinuxHome
-      - addPath: ""
+      - addPath: ".config/unity3d/"
         os: Linux
         osCompare: "="
         root: WinAppDataLocalLow
-        useInstead: gameinstall
+        useInstead: LinuxHome
   installDir: over the hill
   launch:
     - config:

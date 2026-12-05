@@ -2964,7 +2964,6 @@
 * [Berry couple](https://www.pcgamingwiki.com/wiki/?curid=99676)
 * [Berry Pop Match](https://www.pcgamingwiki.com/wiki/?curid=68344)
 * [Berryblast Matchmaker](https://www.pcgamingwiki.com/wiki/?curid=66071)
-* [Berserk B.I.T.S](https://www.pcgamingwiki.com/wiki/?curid=202680)
 * [Berserk: The Cataclysm](https://www.pcgamingwiki.com/wiki/?curid=41535)
 * [Besieger](https://www.pcgamingwiki.com/wiki/?curid=222877)
 * [Best Buds vs Bad Guys](https://www.pcgamingwiki.com/wiki/?curid=39151)
