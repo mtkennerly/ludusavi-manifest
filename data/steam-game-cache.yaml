@@ -643296,7 +643296,47 @@
   installDir: NMKART
   launch:
     - executable: NMKART.exe
-2932720: {}
+2932720:
+  cloud:
+    saves:
+      - path: Specialbit Studio/Angelo and Deemon 2
+        pattern: Angelo_Deemon_2_Full_*.savj
+        root: WinAppDataLocalLow
+      - path: Specialbit Studio/Angelo and Deemon 2
+        pattern: sbscore.json
+        root: WinAppDataLocalLow
+      - path: Specialbit Studio/Angelo and Deemon 2
+        pattern: sbscore.json.bak
+        root: WinAppDataLocalLow
+      - path: Specialbit Studio/Angelo and Deemon 2
+        pattern: Angelo_Deemon_2_Full_*.savj.bak
+        root: WinAppDataLocalLow
+    overrides:
+      - addPath: ""
+        os: MacOS
+        osCompare: "="
+        root: WinAppDataLocalLow
+        useInstead: MacAppSupport
+      - addPath: unity3d/
+        os: Linux
+        osCompare: "="
+        root: WinAppDataLocalLow
+        useInstead: LinuxXdgConfigHome
+  installDir: Angelo and Deemon 2 Too Hell of a Quest
+  launch:
+    - config:
+        oslist: windows
+      executable: Angelo and Deemon 2.exe
+      type: default
+    - config:
+        oslist: macos
+      executable: Angelo and Deemon 2.app
+      type: default
+    - config:
+        osarch: "64"
+        oslist: linux
+      executable: Angelo and Deemon 2.x86_64
+      type: default
 2932910:
   cloud:
     saves:
@@ -669603,6 +669643,7 @@
       executable: "ACZero\\aczTest.exe"
       type: option1
 5396900: {}
+5406070: {}
 5442080: {}
 5450950: {}
 5459380:

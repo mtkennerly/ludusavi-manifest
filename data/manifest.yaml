@@ -39809,9 +39809,70 @@ Angelo Skate Away:
   steam:
     id: 756680
 "Angelo and Deemon 2: Too Hell of a Quest":
+  files:
+    "<home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/sbscore.json":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj":
+      when:
+        - os: mac
+          store: steam
+    "<home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak":
+      when:
+        - os: mac
+          store: steam
+    "<home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/sbscore.json":
+      when:
+        - os: mac
+          store: steam
+    "<home>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak":
+      when:
+        - os: mac
+          store: steam
+    "<xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj":
+      when:
+        - os: linux
+          store: steam
+    "<xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak":
+      when:
+        - os: linux
+          store: steam
+    "<xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/sbscore.json":
+      when:
+        - os: linux
+          store: steam
+    "<xdgConfig>/unity3d/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak":
+      when:
+        - os: linux
+          store: steam
   id:
     steamExtra:
       - 3770200
+  installDir:
+    Angelo and Deemon 2 Too Hell of a Quest: {}
+  launch:
+    "<base>/Angelo and Deemon 2.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Angelo and Deemon 2.exe":
+      - when:
+          - os: windows
+            store: steam
+    "<base>/Angelo and Deemon 2.x86_64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
   steam:
     id: 2932720
 "Angelo and Deemon: One Hell of a Quest":
@@ -338717,10 +338778,14 @@ Hellbound:
       when:
         - os: windows
 "Hellboy: Web of Wyrd":
+  cloud:
+    steam: true
   files:
-    "<home>/AppData/LocalLow/UpstreamArcade/Hellboy/<storeUserId>":
+    "<winLocalAppData>Low/UpstreamArcade/Hellboy/<storeUserId>":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     Hellboy Web of Wyrd: {}
   launch:
@@ -698587,6 +698652,9 @@ Street Warriors Online:
             store: steam
   steam:
     id: 417910
+Street Witch:
+  steam:
+    id: 5406070
 Street of Sanctuary VR:
   installDir:
     Street of Sanctuary VR: {}

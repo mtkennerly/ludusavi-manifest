@@ -110778,8 +110778,12 @@ Hellbound:
     - "{{Game data/config|Windows|{{p|game}}\\hellboy.cfg}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Save Games}}"
 "Hellboy: Web of Wyrd":
+  cloud:
+    steam: true
   pageId: 183622
   steam: 2160480
+  templates:
+    - "{{Game data/saves|Windows|{{P|localappdata}}Low\\UpstreamArcade\\Hellboy\\{{P|uid}}\\}}"
 Hellbreaker:
   pageId: 82103
   steam: 793620
@@ -229091,6 +229095,9 @@ Street Warriors Online:
     - 559860
     - 572310
     - 572311
+Street Witch:
+  pageId: 223875
+  steam: 5406070
 Street of Sanctuary VR:
   pageId: 56356
   steam: 569390
