@@ -9652,6 +9652,7 @@ Alea Jacta Est:
   cloud:
     gog: true
   gog: 1242327312
+  lutris: alekhines-gun
   pageId: 31594
   steam: 406720
   templates:
@@ -10527,6 +10528,7 @@ Alisa:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\CasperCroes\\Alisa}}"
     - "{{Game data/config|Linux|{{p|linuxhome}}/.config/unity3d/CasperCroes/Alisa}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\AppData\\LocalLow}}\\CasperCroes\\Alisa\\}}"
+    - "{{Game data/saves|Linux|{{p|linuxhome}}/.config/unity3d/CasperCroes/Alisa}}"
 "Alisa: The Parting":
   pageId: 211669
   steam: 3547910
@@ -52759,6 +52761,10 @@ Crime Killer:
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\RenPy\\COTBE-1496841820\\persistent|{{P|game}}\\Crime_Opera_1_-_The_Butterfly_Effect-1.0-all\\game\\saves\\persistent}}"
     - "{{Game data/saves|Windows|{{P|appdata}}\\RenPy\\COTBE-1496841820\\*.save|{{P|game}}\\Crime_Opera_1_-_The_Butterfly_Effect-1.0-all\\game\\saves\\*.save}}"
+Crime Patrol:
+  pageId: 223909
+"Crime Patrol 2: Drug Wars":
+  pageId: 223913
 Crime Scene Cleaner:
   cloud:
     steam: true
@@ -53215,6 +53221,15 @@ Crongdor the Barbarian:
     steam: true
     xbox: true
   gog: 1546068368
+  gogSide:
+    - 1352382661
+    - 1457121381
+    - 1584580583
+    - 1681559682
+    - 1929077231
+    - 1986041047
+    - 2069960954
+    - 2123282476
   lutris: cronos-the-new-dawn
   pageId: 198508
   steam: 2101960
@@ -186477,6 +186492,8 @@ Pummel Party:
 Pump-Action Captain:
   pageId: 46793
   steam: 378280
+Pumpdemonium:
+  pageId: 223907
 Pumped BMX +:
   pageId: 38534
   steam: 392070
@@ -220331,6 +220348,8 @@ Space Pirate Amai:
 Space Pirate Trainer:
   pageId: 34795
   steam: 418650
+Space Pirates:
+  pageId: 223915
 Space Pirates and Zombies:
   cloud:
     steam: true
@@ -247814,6 +247833,8 @@ The Last Blade 2:
   gog: 1956006479
   pageId: 76901
   steam: 702110
+The Last Bounty Hunter:
+  pageId: 223917
 The Last Bullet:
   pageId: 136928
   steam: 811500
@@ -248849,6 +248870,8 @@ The Legend of Viccess:
     - "{{Game data/saves|Linux|{{P|xdgconfighome}}/Zelda64Recompiled/saves/}}"
 "The Legend of Zelda: Ocarina of Time (Hookshot)":
   pageId: 222963
+"The Legend of Zelda: Ocarina of Time (Longshot)":
+  pageId: 223906
 "The Legend of Zelda: Ocarina of Time (Ship of Harkinian)":
   pageId: 178166
   renamedFrom:
@@ -257838,7 +257861,7 @@ Tiger Woods PGA Tour 2004:
   pageId: 183524
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\SOFTWARE\\EA SPORTS\\Tiger Woods PGA TOUR 2004\\Interface|{{p|hkcu}}\\SOFTWARE\\EA SPORTS\\Tiger Woods PGA TOUR 2004\\RenderSettings}}"
-    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Tiger Woods PGA TOUR 2004\\Save}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Tiger Woods PGA TOUR 2004}}"
 Tiger Woods PGA Tour 2005:
   pageId: 222019
 Tiger-Heli:

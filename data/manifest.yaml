@@ -30212,6 +30212,8 @@ Alea Jacta Est:
         - os: windows
   gog:
     id: 1242327312
+  id:
+    lutris: alekhines-gun
   installDir:
     "Alekhine's Gun": {}
   launch:
@@ -32777,6 +32779,7 @@ Alisa:
     "<home>/.config/unity3d/CasperCroes/Alisa":
       tags:
         - config
+        - save
       when:
         - os: linux
     "<home>/AppData/LocalLow/CasperCroes/Alisa":
@@ -163818,6 +163821,15 @@ Crongdor the Barbarian:
   gog:
     id: 1546068368
   id:
+    gogExtra:
+      - 1352382661
+      - 1457121381
+      - 1584580583
+      - 1681559682
+      - 1929077231
+      - 1986041047
+      - 2069960954
+      - 2123282476
     lutris: cronos-the-new-dawn
     steamExtra:
       - 3748510
@@ -786378,7 +786390,7 @@ Tiger Woods PGA Tour 2003:
         - config
 Tiger Woods PGA Tour 2004:
   files:
-    "<winDocuments>/Tiger Woods PGA TOUR 2004/Save":
+    "<winDocuments>/Tiger Woods PGA TOUR 2004":
       tags:
         - save
       when:

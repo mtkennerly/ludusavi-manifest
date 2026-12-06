@@ -39334,12 +39334,13 @@
       executable: _windows/Darkest.exe
       type: option3
     - config:
-        betakey: "steam_deck,ratdungeon,ratdungeon2"
         osarch: "64"
         oslist: windows
       description: Mod Manager
       executable: DD1 Mod Manager.exe
       type: option1
+  nameLocalized:
+    schinese: 暗黑地牢 Darkest Dungeon
 262080:
   installDir: BluBeeGames
   launch:
