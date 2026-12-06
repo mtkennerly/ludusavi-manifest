@@ -2405,7 +2405,6 @@
 * [Balanced Politics Simulator](https://www.pcgamingwiki.com/wiki/?curid=128525)
 * [Baldi's Basics Birthday Bash](https://www.pcgamingwiki.com/wiki/?curid=189075)
 * [Baldi's Basics in Education & Learning](https://www.pcgamingwiki.com/wiki/?curid=126630)
-* [Baldi's Basics Plus](https://www.pcgamingwiki.com/wiki/?curid=160300)
 * [Baldies](https://www.pcgamingwiki.com/wiki/?curid=210997)
 * [Baldina's Basis in Education Literary Grammar](https://www.pcgamingwiki.com/wiki/?curid=141298)
 * [Baldis Advanced 3D Math Class](https://www.pcgamingwiki.com/wiki/?curid=195137)

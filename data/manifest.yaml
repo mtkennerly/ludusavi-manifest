@@ -67683,6 +67683,12 @@ Balconing Simulator 2020:
   steam:
     id: 1712830
 "Baldi's Basics Plus":
+  files:
+    "<home>/AppData/LocalLow/Basically Games/Baldi's Basics Plus":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     "Baldi's Basics Plus": {}
   launch:
@@ -67700,6 +67706,10 @@ Balconing Simulator 2020:
           - bit: 64
             os: linux
             store: steam
+  registry:
+    "HKEY_CURRENT_USER/Software/Basically Games/Baldi's Basics Plus":
+      tags:
+        - config
   steam:
     id: 1275890
 "Baldina's Basis in Education Literary Grammar":
@@ -204460,6 +204470,12 @@ Dirt Town:
     "<home>/Library/Application Support/Dirt Town/<storeUserId>/saves/*.save":
       when:
         - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.csv":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.png":
+      when:
+        - store: steam
     "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.toml":
       when:
         - store: steam
@@ -204474,6 +204490,14 @@ Dirt Town:
       when:
         - os: windows
           store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.csv":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.png":
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.toml":
       when:
         - os: windows
@@ -204482,6 +204506,8 @@ Dirt Town:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: dirt-town
   installDir:
     Dirt Town: {}
   launch:
@@ -276047,17 +276073,18 @@ Fistful of Frags:
   installDir:
     Fistful of Frags: {}
   launch:
-    "<base>/sdk/hl2.exe":
-      - arguments: "-steam -game ../fof"
-        when:
-          - os: windows
-            store: steam
     "<base>/sdk/hl2.sh":
       - arguments: "-steam -game ../fof"
         when:
-          - os: mac
+          - bit: 64
+            os: linux
             store: steam
-          - os: linux
+        workingDir: "<base>/sdk"
+    "<base>/sdk/hl2_win64.exe":
+      - arguments: "-steam -game ../fof"
+        when:
+          - bit: 64
+            os: windows
             store: steam
   steam:
     id: 265630
@@ -685795,6 +685822,36 @@ Star Vikings Forever:
         - config
   steam:
     id: 488960
+Star Vortex:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/Players":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/RewiredSaveData*.json":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/main.profile":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 2675890
+  installDir:
+    Star Vortex: {}
+  launch:
+    "<base>/Star Vortex.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 2098160
 Star Waker:
   installDir:
     Star Waker: {}

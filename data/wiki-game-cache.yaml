@@ -21900,6 +21900,9 @@ Balconing Simulator 2020:
 "Baldi's Basics Plus":
   pageId: 160300
   steam: 1275890
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Basically Games\\Baldi's Basics Plus\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Basically Games\\Baldi's Basics Plus\\}}"
 "Baldi's Basics in Education & Learning":
   pageId: 126630
 Baldies:
@@ -66449,6 +66452,7 @@ Dirt Bike Insanity:
   pageId: 93237
   steam: 851940
 Dirt Town:
+  lutris: dirt-town
   pageId: 223176
   steam: 5275590
 Dirt Track Racing:
@@ -224830,6 +224834,16 @@ Star Vikings Forever:
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\com.RogueSnail\\StarVikings\\}}"
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\com_RogueSnail\\StarVikings\\}}"
+Star Vortex:
+  cloud:
+    steam: true
+  pageId: 223919
+  steam: 2098160
+  steamSide:
+    - 2675890
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Hunted Cow Studios Ltd\\Star Vortex\\main.profile|{{p|userprofile}}\\AppData\\LocalLow\\Hunted Cow Studios Ltd\\Star Vortex\\RewiredSaveData*.json}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Hunted Cow Studios Ltd\\Star Vortex\\Players\\}}"
 Star Waker:
   pageId: 68158
   steam: 693090
