@@ -7184,6 +7184,19 @@ Aesthetic Melody:
   steam: 618360
   steamSide:
     - 622130
+Aeterna Lucis:
+  cloud:
+    steam: true
+  lutris: aeterna-lucis
+  malformed: true
+  pageId: 223905
+  steam: 2710920
+  steamSide:
+    - 3774290
+    - 5202680
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Aeternum Game Studios\\Aeterna Lucis\\global\\}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Aeternum Game Studios\\Aeterna Lucis\\global\\}}"
 Aeterna Noctis:
   pageId: 168453
   steam: 1517970
@@ -19201,9 +19214,14 @@ Attack on Titan 2:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\KoeiTecmo\\Attack on Titan2_AOT2\\System\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA\\}}"
 Attack on Titan 3:
+  cloud:
+    steam: true
   lutris: attack-on-titan-3
   pageId: 217295
   steam: 2916700
+  templates:
+    - "{{Game data/config|Windows|{{P|localappdata}}/KoeiTecmo/AOT3/{{P|uid}}/}}"
+    - "{{Game data/saves|Windows|{{P|localappdata}}/KoeiTecmo/AOT3/{{P|uid}}/}}"
 Attack on Toys:
   cloud:
     steam: true

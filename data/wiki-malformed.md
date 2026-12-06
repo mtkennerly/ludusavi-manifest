@@ -1,5 +1,6 @@
 * [3D Body Adventure](https://www.pcgamingwiki.com/wiki/?curid=167445)
 * [70s-Style Robot Anime Geppy-X](https://www.pcgamingwiki.com/wiki/?curid=215906)
+* [Aeterna Lucis](https://www.pcgamingwiki.com/wiki/?curid=223905)
 * [Audio Trip](https://www.pcgamingwiki.com/wiki/?curid=145059)
 * [Bug Adventure](https://www.pcgamingwiki.com/wiki/?curid=167629)
 * [Catherine Classic](https://www.pcgamingwiki.com/wiki/?curid=124963)

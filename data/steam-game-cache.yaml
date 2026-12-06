@@ -636950,6 +636950,34 @@
     japanese: 隣の綺麗な奥さん
     schinese: 隔壁的美艳人妻
     tchinese: 隔壁的美豔人妻
+2710920:
+  cloud:
+    saves:
+      - path: Aeternum Game Studios/Aeterna Lucis
+        pattern: "*.save"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocalLow
+      - path: Aeternum Game Studios/Aeterna Lucis
+        pattern: "*.save.bak"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocalLow
+      - path: Aeternum Game Studios/Aeterna Lucis
+        pattern: "*.save.bak2"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocalLow
+  installDir: Aeterna Lucis
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Aeterna Lucis.exe
+      type: default
 2710970:
   installDir: DungeonVixens
   launch:

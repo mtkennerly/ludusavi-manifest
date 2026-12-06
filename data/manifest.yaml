@@ -22681,6 +22681,31 @@ Aesthetic Melody:
             store: steam
   steam:
     id: 618360
+Aeterna Lucis:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Aeternum Game Studios/Aeterna Lucis/global":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: aeterna-lucis
+    steamExtra:
+      - 3774290
+      - 5202680
+  installDir:
+    Aeterna Lucis: {}
+  launch:
+    "<base>/Aeterna Lucis.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 2710920
 Aeterna Noctis:
   files:
     "<home>/AppData/LocalLow/AeternaTheGame/Aeterna Noctis":
@@ -59146,31 +59171,15 @@ Attack on Titan 2:
   steam:
     id: 601050
 Attack on Titan 3:
+  cloud:
+    steam: true
   files:
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/AUTOSAVE/**/*.bin":
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>":
+      tags:
+        - config
+        - save
       when:
         - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/COMMONSAVE/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA1/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA2/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA3/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA4/**/*.bin":
-      when:
-        - os: windows
-          store: steam
   id:
     lutris: attack-on-titan-3
   installDir:
