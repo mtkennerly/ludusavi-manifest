@@ -8691,6 +8691,8 @@ Air Forte:
 Air Guardians:
   pageId: 48869
   steam: 342230
+Air Havoc Controller:
+  pageId: 223936
 Air Hockey:
   pageId: 77022
   steam: 750330
@@ -40238,6 +40240,8 @@ CasinoRPG:
 "Casinopia: The Blackjack":
   pageId: 72867
   steam: 692060
+"Casper: The Interactive Adventure":
+  pageId: 223929
 "Cassandra's Fabulous Foray":
   pageId: 71942
   steam: 688200
@@ -66293,13 +66297,6 @@ Dinoku:
 Dinolords:
   pageId: 197337
   steam: 2587620
-Dinosaur:
-  pageId: 88400
-  renamedFrom:
-    - "Disney's Dinosaur"
-  templates:
-    - "{{Game data/config|Windows|{{p|windir}}\\UbiSoft\\ubi.ini}}"
-    - "{{Game data/saves|Windows|{{p|game}}\\GameData\\SaveGame\\}}"
 Dinosaur Adventure:
   pageId: 177106
 Dinosaur Adventure 3-D:
@@ -67138,6 +67135,14 @@ Disney Villains Cursed Café:
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\Disney Interactive Studios\\Chicken Little 2}}"
     - "{{Game data/saves|Windows|{{P|appdata}}\\Disney Interactive Studios\\Chicken Little 2\\SaveGames}}"
+"Disney's Dinosaur":
+  pageId: 88400
+  renamedFrom:
+    - "Disney's Dinosaur"
+    - Dinosaur
+  templates:
+    - "{{Game data/config|Windows|{{p|windir}}\\UbiSoft\\ubi.ini}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\GameData\\SaveGame\\}}"
 "Disney's Dinosaur Activity Center":
   pageId: 220898
   templates:
@@ -121756,6 +121761,8 @@ Infinite Adventures:
   steam: 607820
   templates:
     - "{{Game data/saves|Windows|{{p|USERPROFILE}}\\LocalLow\\Stormseeker Games LLC\\Infinite Adventures\\savedata.dat}}"
+Infinite Air:
+  pageId: 223925
 Infinite Air with Mark McMorris:
   pageId: 50909
   steam: 488300
@@ -132435,6 +132442,18 @@ Kristala:
 Kritika Online:
   pageId: 72230
   steam: 439350
+Kritsana:
+  cloud:
+    steam: true
+  pageId: 223934
+  steam: 5089240
+  steamSide:
+    - 5129570
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\Godot\\app_userdata\\Kritsana\\}}"
+    - "{{Game data/config|OS X|~/Library/Application Support/Godot/app_userdata/Kritsana/}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\Godot\\app_userdata\\Kritsana\\}}"
+    - "{{Game data/saves|OS X|~/Library/Application Support/Godot/app_userdata/Kritsana/}}"
 Krog Wars:
   pageId: 34950
   steam: 457940
@@ -146921,6 +146940,7 @@ Marvel Trading Card Game:
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Telltale Games\\Guardians of the Galaxy\\}}"
 "Marvel's Iron Man":
   pageId: 223841
+  steam: 2494670
 "Marvel's Midnight Suns":
   cloud:
     epic: true
@@ -155673,6 +155693,15 @@ Moofa:
 "Moomintroll: Winter's Warmth":
   cloud:
     steam: true
+  gog: 1654837104
+  gogSide:
+    - 1116115944
+    - 1268987493
+    - 1341862846
+    - 1493214239
+    - 1515045328
+    - 1825637596
+    - 2053478923
   lutris: moomintroll-winters-warmth
   pageId: 216076
   steam: 3256150
@@ -157983,6 +158012,7 @@ Muri:
   steam: 3284200
   steamSide:
     - 4159740
+    - 5533790
 Murica:
   pageId: 128714
   renamedFrom:
@@ -176808,6 +176838,9 @@ Pearl Harbor Attack! Attack!:
   pageId: 192745
 "Pearl Harbor: Defend the Fleet":
   pageId: 222138
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\config.dat}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\highscores.dat}}"
 "Pearl Harbor: The Day of Infamy":
   pageId: 222221
 "Pearl Harbor: Zero Hour":
@@ -197102,9 +197135,13 @@ Rifter:
   steam: 625740
 "Rig 'n' Roll":
   cloud:
+    gog: true
     steam: true
+  gog: 1264447218
   pageId: 51084
   steam: 46370
+  steamSide:
+    - 5568300
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\Documents}}\\My Games\\RigNRoll_{{LocalizedPath|Language Code}}\\{{P|uid}}\\{{P|uid}}.ini}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\Documents}}\\My Games\\RigNRoll_{{LocalizedPath|Language Code}}\\}}"
@@ -209609,6 +209646,13 @@ Shadows of the Afterland:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile}}\\Saved Games\\Shadows Of The Damned\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\Shadows Of The Damned\\}}"
+Shadows of the Dungeon:
+  cloud:
+    steam: true
+  pageId: 223940
+  steam: 5213750
+  steamSide:
+    - 5233210
 Shadows of the Lost:
   pageId: 206282
   steam: 3107020
@@ -261028,6 +261072,8 @@ Total 15:
   steam: 895550
   steamSide:
     - 897870
+Total Adrenaline 3D Drag Racing:
+  pageId: 223927
 Total Alarm:
   cloud:
     steam: true
@@ -280427,6 +280473,8 @@ Well Dweller:
   steam: 3699590
   steamSide:
     - 4540890
+  templates:
+    - "{{Game data/saves|Windows|{{P|localappdata}}\\WellDweller\\}}"
 WellTown:
   pageId: 127587
   steam: 974150
@@ -281832,6 +281880,7 @@ Wigged Out:
 Wigmund. The Return of the Hidden Knights:
   cloud:
     gog: true
+    steam: true
   gog: 1630938840
   pageId: 151357
   steam: 1164690

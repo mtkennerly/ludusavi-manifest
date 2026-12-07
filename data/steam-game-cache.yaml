@@ -628947,6 +628947,15 @@
         oslist: windows
       executable: LaLaDui.exe
       type: default
+2494670:
+  nameLocalized:
+    brazilian: "Marvel: Homem de Ferro"
+    english: "Marvel's Iron Man"
+    japanese: マーベル・アイアンマン
+    koreana: 마블 아이언맨
+    schinese: 漫威钢铁侠
+    tchinese: 漫威鋼鐵人
+    thai: มาร์เวล ไอรอนแมน
 2494780:
   cloud:
     saves:
@@ -652464,7 +652473,35 @@
 3283240:
   nameLocalized:
     schinese: "升降梯外: 超自然修理工模拟器"
-3284200: {}
+3284200:
+  cloud:
+    saves:
+      - path: Speldosa Interactive/MuriWildwoods
+        pattern: save_*.json
+        recursive: true
+        root: WinAppDataLocalLow
+      - path: Speldosa Interactive/MuriWildwoods
+        pattern: save_*.json.bak
+        recursive: true
+        root: WinAppDataLocalLow
+    overrides:
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: Speldosa Interactive/MuriWildwoods
+            replace: ".config/unity3d/Speldosa Interactive/MuriWildwoods"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+  installDir: MuriWildwoods
+  launch:
+    - config:
+        oslist: windows
+      executable: MuriWildwoods.exe
+      type: default
+    - config:
+        oslist: linux
+      executable: MuriWildwoods.x86_64
+      type: default
 3285420:
   cloud:
     saves:
@@ -666026,6 +666063,12 @@
       executable: Thief1Remastered.exe
       type: default
     - config:
+        betakey: community
+        oslist: windows
+      description: the original Thief with NewDark applied
+      executable: "original\\Thief.exe"
+      workingdir: "original\\"
+    - config:
         betakey: quantic
         osarch: "64"
         oslist: windows
@@ -669339,6 +669382,18 @@
   installDir: Disco Ball Simulator 2000
   launch:
     - executable: Disco Ball Simulator 2000.exe
+5089240:
+  installDir: Kritsana
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: kritsana.exe
+      type: default
+    - config:
+        oslist: macos
+      executable: Kritsana.app/Contents/MacOS/Kritsana
+      type: default
 5093680: {}
 5095280:
   cloud:
@@ -669433,7 +669488,20 @@
     schinese: 桌面-DPS：黄昏远征队
     tchinese: 桌面-DPS：黃昏遠征隊
     ukrainian: "DPS: Сумеречный отряд"
-5138990: {}
+5138990:
+  cloud:
+    saves:
+      - path: SkorpionDev/Unharvest
+        pattern: save.json
+        platforms:
+          - Windows
+        root: WinAppDataLocalLow
+  installDir: Unharvest
+  launch:
+    - config:
+        oslist: windows
+      executable: Unharvest.exe
+      type: default
 5141030: {}
 5152560:
   cloud:
@@ -669555,6 +669623,7 @@
   installDir: Bunker Tidy Up
   launch:
     - executable: Bunker.exe
+5213750: {}
 5219090: {}
 5226010:
   cloud:
