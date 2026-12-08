@@ -88807,6 +88807,7 @@ Figment:
   gogSide:
     - 1195169485
     - 1435812428
+  lutris: figment-2-creed-valley
   pageId: 139520
   renamedFrom:
     - "Figment: Creed Valley"
@@ -88814,6 +88815,7 @@ Figment:
   steamSide:
     - 1308710
     - 1502260
+    - 2356900
 Figure Quest:
   pageId: 129627
   steam: 1025050
@@ -106236,6 +106238,8 @@ Guns of Eschaton:
   lutris: guns-of-eschaton
   pageId: 219044
   steam: 3734220
+  steamSide:
+    - 4876450
 Guns of Icarus Alliance:
   pageId: 59508
   steam: 608800
@@ -209653,6 +209657,9 @@ Shadows of the Dungeon:
   steam: 5213750
   steamSide:
     - 5233210
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\Config\\user_settings.ini|{{p|game}}\\shortcuts.ini|{{p|game}}\\override.cfg}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Saves\\}}"
 Shadows of the Lost:
   pageId: 206282
   steam: 3107020
@@ -216123,6 +216130,9 @@ Smashing Bottles:
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\Godot\\app_userdata\\Smashing Bottles\\settings.dat}}"
     - "{{Game data/saves|Windows|{{P|appdata}}\\Godot\\app_userdata\\Smashing Bottles\\}}"
+Smashing Toys:
+  pageId: 223951
+  steam: 26710
 Smashing the Battle:
   pageId: 43041
   steam: 467930
@@ -227140,6 +227150,10 @@ Steel Fight:
   renamedFrom:
     - Steel Fury Kharkov 1942
   steam: 1351450
+Steel Giants:
+  pageId: 223954
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\Game\\autoexec.cfg}}"
 Steel Hunters:
   pageId: 200156
   steam: 1691340
@@ -232375,6 +232389,9 @@ Super Monday Night Combat:
   steam: 104700
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\My Games\\UnrealEngine3\\MNCGame\\Config\\}}"
+Super Money Ring:
+  pageId: 223949
+  steam: 3899880
 Super Monkey:
   pageId: 149261
   steam: 1142460
@@ -253769,7 +253786,7 @@ The Stanley Parable:
   steam: 1703340
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Crows Crows Crows\\The Stanley Parable: Ultra Deluxe}}"
-    - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/perfs}}"
+    - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/prefs}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Crows Crows Crows\\The Stanley Parable_ Ultra Deluxe\\*.txt}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/*.txt}}"
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/*.txt}}"

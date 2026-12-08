@@ -7509,6 +7509,10 @@
     - config:
         oslist: linux
       executable: Cogs.x86_64
+26710:
+  installDir: SmashingToys
+  launch:
+    - executable: SmashingToys.exe
 26800:
   installDir: Braid
   launch:
@@ -27997,6 +28001,11 @@
         oslist: linux
       description: Nakama Crossplay Multiplayer
       executable: dowser
+    - config:
+        betakey: lab_testing
+        oslist: macos
+      executable: dowser.app
+      type: default
     - config:
         betakey: public atlantis_rising_beta subscription 1.29.0 1.29.6 1.30.3 1.30.4 1.30.6 1.31.0 1.31.1 1.31.2 1.31.3 1.31.4 1.31.5 1.31.6 1.32.0 1.32.1 1.32.2 1.33.2 1.33.3 1.34.2 1.34.3 1.34.4 1.34.5 1.35.0 1.35.1 1.35.2 1.35.3 1.35.4 1.35.5 1.35.6 1.36.0 1.36.1 1.36.2 1.37.0 1.37.1 1.37.2 1.37.3 1.37.4 1.37.5
         osarch: "64"
@@ -535467,8 +535476,8 @@
   launch:
     - executable: "steam2ea://launchgame/1238810?platform=steam&theme=bfv"
   nameLocalized:
-    schinese: 《战地风云 5》
-    tchinese: 《戰地風雲 5》
+    schinese: 战地风云 5
+    tchinese: 戰地風雲 5
 1238820:
   installDir: Battlefield 3
   launch:
@@ -660797,6 +660806,16 @@
       type: default
 3734010: {}
 3734220:
+  cloud:
+    saves:
+      - path: DG/Saved/SaveGames
+        pattern: "*.sav"
+        root: WinAppDataLocal
+  installDir: GunsOfEschaton
+  launch:
+    - config:
+        oslist: windows
+      executable: GunsOfEschaton.exe
   nameLocalized:
     japanese: ガンズ・オブ・エスカトン
     schinese: 末世神枪
@@ -662845,6 +662864,7 @@
         oslist: windows
       executable: CelebrityPoker.exe
       type: default
+3899880: {}
 3900950: {}
 3901910:
   cloud:
@@ -666891,7 +666911,7 @@
 4323990:
   installDir: EMPULSE
   launch:
-    - executable: launcher.exe
+    - executable: Orion/Binaries/Win64/Orion-Win64-Shipping.exe
       type: default
 4328440: {}
 4328820:

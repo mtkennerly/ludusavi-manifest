@@ -242170,7 +242170,7 @@ Empulse:
   installDir:
     EMPULSE: {}
   launch:
-    "<base>/launcher.exe":
+    "<base>/Orion/Binaries/Win64/Orion-Win64-Shipping.exe":
       - when:
           - store: steam
   steam:
@@ -271656,9 +271656,11 @@ Figment:
     gogExtra:
       - 1195169485
       - 1435812428
+    lutris: figment-2-creed-valley
     steamExtra:
       - 1308710
       - 1502260
+      - 2356900
   installDir:
     Figment 2: {}
   launch:
@@ -325025,8 +325027,21 @@ Guns and Robots:
 Guns of Eschaton:
   cloud:
     steam: true
+  files:
+    "<winLocalAppData>/DG/Saved/SaveGames/*.sav":
+      when:
+        - store: steam
   id:
     lutris: guns-of-eschaton
+    steamExtra:
+      - 4876450
+  installDir:
+    GunsOfEschaton: {}
+  launch:
+    "<base>/GunsOfEschaton.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 3734220
 Guns of Icarus Alliance:
@@ -639062,6 +639077,27 @@ Shadows of the Afterland:
 Shadows of the Dungeon:
   cloud:
     steam: true
+  files:
+    "<base>/Config/user_settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/override.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/shortcuts.ini":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     steamExtra:
       - 5233210
@@ -659373,6 +659409,15 @@ Smashing Bottles:
             store: steam
   steam:
     id: 4637870
+Smashing Toys:
+  installDir:
+    SmashingToys: {}
+  launch:
+    "<base>/SmashingToys.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 26710
 Smashing the Battle:
   installDir:
     SMASHING THE BATTLE: {}
@@ -692924,6 +692969,13 @@ Steel Fury Kharkov 1942:
             store: steam
   steam:
     id: 1351450
+Steel Giants:
+  files:
+    "<base>/Game/autoexec.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
 Steel Hunters:
   installDir:
     Steel Hunters Public Test: {}
@@ -709212,6 +709264,9 @@ Super Monday Night Combat:
           - store: steam
   steam:
     id: 104700
+Super Money Ring:
+  steam:
+    id: 3899880
 Super Monkey:
   installDir:
     Super Monkey: {}
@@ -774253,7 +774308,7 @@ The Stanley Parable:
         - save
       when:
         - os: linux
-    "<xdgConfig>/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/perfs":
+    "<xdgConfig>/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/prefs":
       tags:
         - config
       when:
