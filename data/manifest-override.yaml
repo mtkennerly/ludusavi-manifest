@@ -35,7 +35,17 @@ Halo 4:
 "Halo: Reach":
   omitFiles:
     - "<home>/AppData/LocalLow/MCC"
-
+Hogwarts Legacy:
+  # Prevent `SaveGames/<storeUserId>` (`SaveGames/*`) from matching
+  # Phantom Fury's `SaveGames/*.sav` files directly in `SaveGames/`.
+  omitFiles:
+    - "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>"
+  files:
+    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>/*":
+      tags:
+        - save
+      when:
+        - os: windows
 Inscryption:
   installDir:
     # Epic uses a different folder name.
@@ -60,6 +70,19 @@ Pathologic:
   # Pathologic 2 and Pathologic Classic HD are more readily available than the original,
   # so we streamline for the more common case.
   omit: true
+Phantom Fury:
+  # Shares the Unreal Engine `Phoenix` folder with Hogwarts Legacy.
+  # Saves live directly in SaveGames/*.sav (not under <storeUserId>),
+  # and Config/WindowsNoEditor cannot be separated from Hogwarts Legacy's config.
+  omitFiles:
+    - "<winLocalAppData>/Phoenix/Saved/Config"
+    - "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>"
+  files:
+    "<winLocalAppData>/Phoenix/Saved/SaveGames/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
 Sam & Max Save the World:
   installDir:
     Sam and Max Episode 1: {}
