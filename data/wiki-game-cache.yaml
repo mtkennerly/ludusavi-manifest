@@ -15363,6 +15363,8 @@ Archer Maclean Presents Pool Paradise:
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Classes\\VirtualStore\\MACHINE\\SOFTWARE\\WOW6432Node\\Awesome\\PoolParadise\\1.0}}"
     - "{{Game data/saves|Windows|{{p|game}}\\SaveFile.pps}}"
+"Archer Maclean's Pool":
+  pageId: 223972
 "Archer's Story":
   pageId: 91466
   steam: 819950
@@ -121274,6 +121276,8 @@ Indiana Jones and the Temple of Doom:
   pageId: 219865
 Indiana Jones in Revenge of the Ancients:
   pageId: 219867
+"Indianapolis 500: The Simulation":
+  pageId: 223974
 Indie Assault:
   pageId: 47361
   steam: 354910
@@ -197897,6 +197901,7 @@ Risk - The Game of Global Domination:
   pageId: 45087
   steam: 382970
 Risk II:
+  lutris: risk-ii
   pageId: 429
   steam: 38060
   templates:
