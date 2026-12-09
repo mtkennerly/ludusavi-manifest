@@ -157298,6 +157298,7 @@ Moysenland:
   steam: 1148110
 "Mozart: The Conspirators of Prague":
   pageId: 91330
+  steam: 2116930
 "Moékuri: Adorable + Tactical SRPG":
   pageId: 54647
   steam: 529160
@@ -164252,6 +164253,11 @@ Nickelodeon All-Star Brawl 2:
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\GameMill Entertainment\\Nickelodeon All-Star Brawl 2}}"
 Nickelodeon BrainBender:
   pageId: 208188
+Nickelodeon Cozy Adventures:
+  cloud:
+    xbox: true
+  pageId: 223958
+  steam: 3960570
 "Nickelodeon Director's Lab":
   pageId: 183495
 Nickelodeon Extreme Tennis:
@@ -192278,6 +192284,8 @@ Realm of the Mad God:
 RealmCraft:
   pageId: 82284
   steam: 764580
+Realms:
+  pageId: 223970
 "Realms Beyond: Ashes of the Fallen":
   cloud:
     gog: true
@@ -231411,6 +231419,7 @@ Super Battle Golf:
   steam: 4069520
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Brimstone\\Super Battle Golf}}"
+    - "{{Game data/config|Linux|{{p|linuxhome}}/.config/unity3d/Brimstone/Super Battle Golf}}"
 Super Beam:
   pageId: 129779
   steam: 1019500
@@ -251428,6 +251437,7 @@ The Planet Crafter:
   gogSide:
     - 1178903637
     - 1274395712
+    - 1937396516
   pageId: 177766
   steam: 1284190
   steamSide:
@@ -251435,6 +251445,7 @@ The Planet Crafter:
     - 1830840
     - 3142540
     - 4078590
+    - 5478920
   templates:
     - "{{Game data/config|Windows|{{p|HKEY_CURRENT_USER}}\\Software\\MijuGames\\Planet Crafter}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\MijuGames\\Planet Crafter\\}}"
@@ -284526,6 +284537,8 @@ World Championship Soccer:
 World Circuit Boxing:
   pageId: 79652
   steam: 724480
+World Class Leader Board:
+  pageId: 223968
 "World Defense: A Fragmented Reality Game":
   pageId: 44249
   steam: 372430

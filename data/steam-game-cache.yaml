@@ -196917,7 +196917,6 @@
         oslist: macos
       description: Launcher
       executable: launcher/dowser
-      type: none
     - config:
         oslist: linux
       description: Launcher
@@ -609266,6 +609265,11 @@
   launch:
     - executable: Test_C.exe
 2116200: {}
+2116930:
+  installDir: Mozart Requiem
+  launch:
+    - executable: Mozart Requiem.exe
+      type: default
 2117160: {}
 2117400:
   cloud:
@@ -663973,6 +663977,7 @@
       type: default
 3956990: {}
 3957530: {}
+3960570: {}
 3960600:
   cloud:
     saves:
@@ -664936,6 +664941,11 @@
         osarch: "64"
         oslist: windows
       executable: Super Battle Golf.exe
+      type: default
+    - config:
+        osarch: "64"
+        oslist: linux
+      executable: Super Battle Golf.x86_64
       type: default
   nameLocalized:
     schinese: 超级高尔夫大乱斗

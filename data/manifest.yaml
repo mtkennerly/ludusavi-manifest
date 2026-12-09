@@ -350704,7 +350704,7 @@ Hogwarts Legacy:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>":
+    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>/*":
       tags:
         - save
       when:
@@ -479966,6 +479966,15 @@ Moysenland:
             store: steam
   steam:
     id: 1148110
+"Mozart: The Conspirators of Prague":
+  installDir:
+    Mozart Requiem: {}
+  launch:
+    "<base>/Mozart Requiem.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 2116930
 "Moékuri: Adorable + Tactical SRPG":
   installDir:
     Moekuri: {}
@@ -500877,6 +500886,9 @@ Nickelodeon All-Star Brawl 2:
           - store: steam
   steam:
     id: 2017080
+Nickelodeon Cozy Adventures:
+  steam:
+    id: 3960570
 Nickelodeon Extreme Tennis Next!:
   installDir:
     Project Mandarine: {}
@@ -542313,12 +542325,7 @@ Phantom Fury:
     gog: true
     steam: true
   files:
-    "<winLocalAppData>/Phoenix/Saved/Config":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>":
+    "<winLocalAppData>/Phoenix/Saved/SaveGames/*.sav":
       tags:
         - save
       when:
@@ -706140,6 +706147,11 @@ Super Battle Golf:
   cloud:
     steam: true
   files:
+    "<home>/.config/unity3d/Brimstone/Super Battle Golf":
+      tags:
+        - config
+      when:
+        - os: linux
     "<home>/AppData/LocalLow/Brimstone/Super Battle Golf":
       tags:
         - config
@@ -706154,6 +706166,11 @@ Super Battle Golf:
       - when:
           - bit: 64
             os: windows
+            store: steam
+    "<base>/Super Battle Golf.x86_64":
+      - when:
+          - bit: 64
+            os: linux
             store: steam
   steam:
     id: 4069520
@@ -767391,11 +767408,13 @@ The Planet Crafter:
     gogExtra:
       - 1178903637
       - 1274395712
+      - 1937396516
     steamExtra:
       - 1754850
       - 1830840
       - 3142540
       - 4078590
+      - 5478920
   installDir:
     The Planet Crafter: {}
   launch:
