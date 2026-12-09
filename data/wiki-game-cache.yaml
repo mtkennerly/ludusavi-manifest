@@ -72593,6 +72593,16 @@ Drunken Fight Simulator:
 Drunken Fist:
   pageId: 135931
   steam: 1059460
+Drunken Goddess Reflux:
+  cloud:
+    steam: true
+  pageId: 223987
+  steam: 4150720
+  steamSide:
+    - 5614660
+    - 5614680
+  templates:
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\AllianceArts\\PUKEY_GODDESS_SHOT_TRICK\\}}"
 Drunken Robot Pornography:
   pageId: 15164
   steam: 209060
@@ -78633,6 +78643,8 @@ Empire Live:
 Empire Patron:
   pageId: 132860
   steam: 1010910
+Empire Soccer 94:
+  pageId: 223978
 Empire TV Tycoon:
   pageId: 45992
   steam: 377900
@@ -189807,6 +189819,14 @@ Rad:
     - "{{Game data/saves|Windows|{{P|localappdata}}\\Rad\\Saved\\SaveGames}}"
 Rad Warrior:
   pageId: 218965
+"RadCity: A Post-Apocalyptic Adventure":
+  cloud:
+    steam: true
+  lutris: radcity-a-post-apocalyptic-adventure
+  pageId: 223984
+  steam: 4181440
+  steamSide:
+    - 4291990
 Radar Chaos:
   pageId: 168435
 "Radar Chaos: Hawaii Edition":
@@ -202394,6 +202414,7 @@ Ryujinx:
     - "{{Game data/config|Windows|{{p|appdata}}\\Ryujinx\\|{{p|game}}\\portable}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\Ryujinx\\bis\\user\\save|{{p|game}}\\portable\\bis\\user\\save}}"
 Ryzom:
+  lutris: ryzom
   pageId: 43161
   steam: 373720
 "Réussir : Code de la Route":
@@ -224837,6 +224858,8 @@ Star Trek Timelines:
     - 4063520
     - 4861560
     - 4861570
+    - 4861580
+    - 4861590
     - 4873370
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\STVoyager\\Saved\\SaveGames\\{{p|uid}}\\*.sav|{{p|localappdata}}\\STVoyager\\Saved\\SaveGames\\{{p|uid}}\\*.sav}}"
@@ -227166,7 +227189,7 @@ Steel Fight:
 Steel Giants:
   pageId: 223954
   templates:
-    - "{{Game data/config|Windows|{{p|game}}\\Game\\autoexec.cfg}}"
+    - "{{Game data/config|Windows|{{p|game}}\\Game\\ClientConfig.xml|{{p|game}}\\Game\\keys.cfg}}"
 Steel Hunters:
   pageId: 200156
   steam: 1691340
@@ -275917,6 +275940,8 @@ VrAMP:
 VridniX:
   pageId: 89666
   steam: 817710
+Vroom:
+  pageId: 223980
 Vroom Kaboom:
   pageId: 91580
   steam: 620070
@@ -279165,6 +279190,7 @@ Wartales:
     xbox: true
   gog: 1272361289
   gogSide:
+    - 1220927139
     - 1257263362
     - 1278660666
     - 1415550918
@@ -279186,6 +279212,7 @@ Wartales:
     - 3899740
     - 4165520
     - 4490120
+    - 5473430
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\save}}"
     - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\7286ShiroGamesSAS.Wartales_esjzrp5ntrs52\\SystemAppData\\wgs\\{{P|uid}}}}"
@@ -283751,6 +283778,8 @@ Wizhood:
 "Wizhood: The Epic of Freedom":
   pageId: 144671
   steam: 1125620
+"Wizkid: The Story of Wizball II":
+  pageId: 223982
 Wizorb:
   cloud:
     steam: true

@@ -223117,6 +223117,28 @@ Drunken Fist:
             store: steam
   steam:
     id: 1059460
+Drunken Goddess Reflux:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/AllianceArts/PUKEY_GODDESS_SHOT_TRICK":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 5614660
+      - 5614680
+  installDir:
+    PUKEY_GODDESS_SHOT_TRICK: {}
+  launch:
+    "<base>/PUKEY_GODDESS_SHOT_TRICK.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 4150720
 Drunken Robot Pornography:
   files:
     "<base>/GameData":
@@ -563536,8 +563558,21 @@ Professor Fizzwizzle and the Molten Mystery:
 Professor Layton and the New World of Steam:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/LEVEL5 Inc_/Professor Layton and the New World of Steam/Remote/Users/<storeUserId>/*.sav":
+      when:
+        - os: windows
+          store: steam
   id:
     lutris: professor-layton-and-the-new-world-of-steam
+  installDir:
+    Professor Layton and the New World of Steam: {}
+  launch:
+    "<base>/LaytonGame.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 3384600
 Professor Lupo and His Horrible Pets:
@@ -578908,6 +578943,15 @@ Rad:
             store: steam
   steam:
     id: 353580
+"RadCity: A Post-Apocalyptic Adventure":
+  cloud:
+    steam: true
+  id:
+    lutris: radcity-a-post-apocalyptic-adventure
+    steamExtra:
+      - 4291990
+  steam:
+    id: 4181440
 Radar Defense:
   cloud:
     steam: true
@@ -616714,6 +616758,8 @@ Ryujinx:
       when:
         - os: windows
 Ryzom:
+  id:
+    lutris: ryzom
   installDir:
     Ryzom: {}
   launch:
@@ -685827,6 +685873,8 @@ Star Trek Timelines:
       - 4063520
       - 4861560
       - 4861570
+      - 4861580
+      - 4861590
       - 4873370
   installDir:
     Star Trek Voyager - Across the Unknown: {}
@@ -692980,7 +693028,12 @@ Steel Fury Kharkov 1942:
     id: 1351450
 Steel Giants:
   files:
-    "<base>/Game/autoexec.cfg":
+    "<base>/Game/ClientConfig.xml":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Game/keys.cfg":
       tags:
         - config
       when:
@@ -781686,6 +781739,17 @@ Theatre of War (2006):
 "Theatre of War: Rearmed":
   cloud:
     steam: true
+  files:
+    "<base>/Users/**/*.*":
+      when:
+        - store: steam
+  installDir:
+    Theatre of War Rearmed: {}
+  launch:
+    "<base>/Launch.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2097940
 Theatre of the Absurd:
@@ -847765,6 +847829,7 @@ Wartales:
     id: 1272361289
   id:
     gogExtra:
+      - 1220927139
       - 1257263362
       - 1278660666
       - 1415550918
@@ -847784,6 +847849,7 @@ Wartales:
       - 3899740
       - 4165520
       - 4490120
+      - 5473430
   installDir:
     Wartales: {}
   launch:

@@ -108154,10 +108154,12 @@
       type: default
     - config:
         oslist: windows
+      description: Configuration Tool
       executable: ryzom_configuration_qt_r.exe
       type: config
     - config:
         oslist: linux
+      description: Configuration Tool
       executable: ryzom_configuration_qt
       type: config
     - config:
@@ -608023,7 +608025,29 @@
         oslist: windows
       executable: kong.exe
       type: default
-2097940: {}
+2097940:
+  cloud:
+    saves:
+      - path: Users
+        pattern: "*.*"
+        recursive: true
+        root: gameinstall
+  installDir: Theatre of War Rearmed
+  launch:
+    - config:
+        oslist: windows
+      executable: Launch.exe
+      type: default
+    - config:
+        oslist: windows
+      description: Game settings
+      executable: options.exe
+      type: config
+    - config:
+        betakey: "internal,qloc"
+      description: Testing branch launch option
+      executable: Launch.bat
+      type: option1
 2098160:
   cloud:
     saves:
@@ -634176,12 +634200,23 @@
         platforms:
           - Windows
         root: WinAppDataLocal
+    overrides:
+      - addPath: Epic/
+        os: MacOS
+        osCompare: "="
+        root: WinAppDataLocal
+        useInstead: MacAppSupport
   installDir: Star Trek Voyager - Across the Unknown
   launch:
     - config:
         osarch: "64"
         oslist: windows
       executable: STVoyager.exe
+      type: default
+    - config:
+        betakey: " development, experimental, staging, testing, testing2, qa-external"
+        oslist: macos
+      executable: STVoyager.app
       type: default
   nameLocalized:
     schinese: 星际迷航：航海家号 - 穿越未知
@@ -654646,6 +654681,40 @@
     english: Call of Clans
     tchinese: 部落召喚
 3384600:
+  cloud:
+    saves:
+      - path: "LEVEL5 Inc_/Professor Layton and the New World of Steam/Remote/Users/{64BitSteamID}/"
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        root: WinAppDataLocalLow
+  installDir: Professor Layton and the New World of Steam
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: LaytonGame.exe
+      type: default
+    - arguments: "-windowed -ResX=1920 -ResY=1080"
+      config:
+        betakey: localize_qa
+        osarch: "64"
+        oslist: windows
+      description: Boot Windowed
+      executable: L5LT_UE.exe
+      type: default
+    - config:
+        betakey: "l5-temp, release-qa"
+        osarch: "64"
+        oslist: windows
+      description: LaytonGame.exeから起動
+      executable: LaytonGame.exe
+    - config:
+        betakey: "l5-temp,tgs_2026,qa-temp"
+        osarch: "64"
+        oslist: windows
+      description: 旧実行ファイル名から起動
+      executable: L5LT_UE.exe
   nameLocalized:
     english: Professor Layton and the New World of Steam
     french: Professeur Layton et le Nouveau Monde à vapeur
@@ -665621,6 +665690,22 @@
       type: default
 4148910: {}
 4149610: {}
+4150720:
+  cloud:
+    saves:
+      - path: "AllianceArts\\PUKEY_GODDESS_SHOT_TRICK\\"
+        pattern: "*.sav"
+        root: WinAppDataLocalLow
+  installDir: PUKEY_GODDESS_SHOT_TRICK
+  launch:
+    - config:
+        oslist: windows
+      executable: PUKEY_GODDESS_SHOT_TRICK.exe
+      type: default
+  nameLocalized:
+    english: Drunken Goddess Reflux
+    japanese: PUKEY GODDESS SHOT TRICK
+    schinese: 酒鬼女神的酒诡
 4152060:
   installDir: Boardfall zero
   launch:
@@ -665876,6 +665961,9 @@
     koreana: "골목길: 귀흔"
     schinese: 深巷
     tchinese: 深巷
+4181440:
+  nameLocalized:
+    schinese: 辐城：末日余生
 4184130:
   nameLocalized:
     schinese: 狐狸饺子
