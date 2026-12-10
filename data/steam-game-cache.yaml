@@ -239080,21 +239080,21 @@
       executable: SphinxD_GL.exe
       type: config
     - config:
-        betakey: sixty-four-bits
+        betakey: "sixty-four-bits,2026-02-14-sixty-four-bits,2026-04-05-sixty-four-bits"
         osarch: "64"
         oslist: windows
       description: 64-bit Sphinx version
       executable: SphinxD_GL64.exe
       type: option1
     - config:
-        betakey: sixty-four-bits
+        betakey: "sixty-four-bits,2026-02-14-sixty-four-bits,2026-04-05-sixty-four-bits"
         osarch: "64"
         oslist: linux
       description: 64-bit Sphinx version
       executable: "./Sphinx64.elf"
       type: option1
     - config:
-        betakey: sixty-four-bits
+        betakey: "sixty-four-bits,2026-02-14-sixty-four-bits,2026-04-05-sixty-four-bits"
         oslist: macos
       description: 64-bit Sphinx version
       executable: Sphinx64.app
@@ -272475,7 +272475,8 @@
         useInstead: MacAppSupport
   installDir: Bugsnax
   launch:
-    - config:
+    - arguments: novr
+      config:
         oslist: windows
       executable: Bugsnax.exe
       type: default
@@ -574723,6 +574724,52 @@
   nameLocalized:
     sc_schinese: 小飞船大冒险
     schinese: "小飞船大冒险 Minishoot' Adventures"
+1635500:
+  cloud:
+    saves:
+      - path: ShrooMoon/Elements Destiny/Savegames
+        pattern: "*"
+        recursive: true
+        root: WinAppDataLocalLow
+    overrides:
+      - os: MacOS
+        osCompare: "="
+        pathTransforms:
+          - find: ShrooMoon/Elements Destiny/Savegames
+            replace: ShrooMoon/Elements Destiny/Savegames
+        root: WinAppDataLocalLow
+        useInstead: MacAppSupport
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: ShrooMoon/Elements Destiny/Savegames
+            replace: ".config/unity3d/ShrooMoon/Elements Destiny/Savegames"
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+  installDir: Elements Destiny
+  launch:
+    - arguments: "-steam"
+      config:
+        osarch: "64"
+        oslist: windows
+      executable: Elements Destiny.exe
+    - arguments: "-steam"
+      config:
+        oslist: linux
+      executable: ElementsDestiny.x86_64
+      type: default
+    - arguments: "-steam"
+      config:
+        oslist: macos
+      description: Elements Destiny (Apple Silicon)
+      executable: ElementsDestiny.app
+      type: option1
+    - arguments: "-steam"
+      config:
+        oslist: macos
+      description: Elements Destiny (Intel x64)
+      executable: "ElementsDestiny.app\\Contents\\MacOS\\Elements Destiny"
+      type: option1
 1635590:
   cloud:
     saves:
@@ -655450,6 +655497,14 @@
   nameLocalized:
     japanese: パンツァードラグーン ツヴァイ：リメイク
 3418870:
+  cloud:
+    saves:
+      - path: CityConnection/Ninja Baseball League-Man Bases Loaded
+        pattern: "*.bin"
+        root: WinAppDataLocalLow
+  installDir: Ninja Baseball League-Man Bases Loaded
+  launch:
+    - executable: NinjaBaseball.exe
   nameLocalized:
     japanese: 野球格闘リーグマン Bases Loaded
     koreana: 닌자 베이스볼 리그맨 Bases Loaded
@@ -662717,6 +662772,7 @@
   nameLocalized:
     schinese: 破碎怪谈：切勿欺骗
     tchinese: 破碎怪談：切勿欺騙
+3886550: {}
 3887700:
   installDir: "GIRLS' FRONTLINE EN"
   launch:
@@ -667668,6 +667724,21 @@
       executable: METRO QUESTER OSAKA.exe
       type: default
 4407900: {}
+4414110:
+  nameLocalized:
+    brazilian: "WATERFUL: um pequeno construtor de oásis"
+    english: "WATERFUL: a tiny oasis builder"
+    french: "WATERFUL: un mini-jeu de construction d'oasis"
+    german: "WATERFUL: ein mini Natur-Aufbauspiel"
+    italian: "WATERFUL: un piccolo costruttore di oasi"
+    japanese: "WATERFUL: 小さなオアシスくりゲーム"
+    koreana: "WATERFUL: 나만의 작은 자연 만들기"
+    latam: "WATERFUL: un pequeño constructor de oasis"
+    portuguese: "WATERFUL: um pequeno construtor de oásis"
+    russian: "WATERFUL: маленький строитель оазиса"
+    schinese: 漫漫绿洲 WATERFUL
+    spanish: "WATERFUL: un pequeño constructor de oasis"
+    tchinese: 漫漫綠洲 WATERFUL
 4414560: {}
 4415120:
   installDir: Growing My Manhole
@@ -667808,7 +667879,29 @@
         oslist: macos
       executable: Idols Of Ash.app
       type: default
-4452700: {}
+4452700:
+  cloud:
+    saves:
+      - path: RedOctane Games/Stage Tour/release/save
+        pattern: "*"
+        recursive: true
+        root: WinAppDataLocalLow
+    overrides:
+      - addPath: ".config/unity3d/"
+        os: Linux
+        osCompare: "="
+        root: WinAppDataLocalLow
+        useInstead: LinuxHome
+  installDir: STAGE TOUR
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: StageTour.exe
+    - config:
+        osarch: "64"
+        oslist: linux
+      executable: StageTour
 4457050: {}
 4459850:
   cloud:
@@ -669862,6 +669955,7 @@
       description: Launch with MCP
       executable: AltspaceVR.exe
 5306540: {}
+5309720: {}
 5342930:
   cloud:
     saves:

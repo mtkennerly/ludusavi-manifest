@@ -66788,6 +66788,10 @@ Bad Hotel:
   steam:
     id: 231720
 Bad Magpie:
+  id:
+    lutris: bad-magpie
+    steamExtra:
+      - 4813640
   steam:
     id: 4278970
 Bad Mojo Redux:
@@ -110007,7 +110011,8 @@ Bugsnax:
           - os: mac
             store: steam
     "<base>/Bugsnax.exe":
-      - when:
+      - arguments: novr
+        when:
           - os: windows
             store: steam
   steam:
@@ -117049,7 +117054,7 @@ Call of Juarez:
         - save
       when:
         - os: windows
-    "<winLocalAppData>/techland/cojgunslinger/out/Settings/Video.scr":
+    "<winLocalAppData>/techland/cojgunslinger/out/Settings":
       tags:
         - config
       when:
@@ -117058,6 +117063,8 @@ Call of Juarez:
     id: 2015389384
   id:
     lutris: call-of-juarez-gunslinger
+    steamExtra:
+      - 222400
   installDir:
     CoJ Gunslinger: {}
   launch:
@@ -238847,6 +238854,40 @@ Elements:
     id: 2053196692
   steam:
     id: 1468110
+Elements Destiny:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/ShrooMoon/Elements Destiny":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/ShrooMoon/Elements Destiny/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: elements-destiny
+    steamExtra:
+      - 5643530
+  installDir:
+    Elements Destiny: {}
+  launch:
+    "<base>/Elements Destiny.exe":
+      - arguments: "-steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/ElementsDestiny.x86_64":
+      - arguments: "-steam"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1635500
 "Elements II: Hearts of Light":
   files:
     "<base>/E2.ini":
@@ -325057,6 +325098,7 @@ Guns of Eschaton:
     lutris: guns-of-eschaton
     steamExtra:
       - 4876450
+      - 5130460
   installDir:
     GunsOfEschaton: {}
   launch:
@@ -430480,6 +430522,12 @@ Lost Railway:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/Packages/DONTNODEntertainment.ReunionUNI_1t8sv8k1cftdw/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
   gog:
     id: 1450067114
   id:
@@ -503402,6 +503450,19 @@ Ninja Avenger Dragon Blade:
 "Ninja Baseball League-Man: Bases Loaded":
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/CityConnection/Ninja Baseball League-Man Bases Loaded/*.bin":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5275310
+  installDir:
+    Ninja Baseball League-Man Bases Loaded: {}
+  launch:
+    "<base>/NinjaBaseball.exe":
+      - when:
+          - store: steam
   steam:
     id: 3418870
 Ninja Blade:
@@ -683326,6 +683387,27 @@ Stage Presence:
   steam:
     id: 391640
 Stage Tour:
+  files:
+    "<home>/.config/unity3d/RedOctane Games/Stage Tour/release/save":
+      when:
+        - os: linux
+          store: steam
+    "<home>/AppData/LocalLow/RedOctane Games/Stage Tour/release/save":
+      when:
+        - store: steam
+  installDir:
+    STAGE TOUR: {}
+  launch:
+    "<base>/StageTour":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/StageTour.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 4452700
 Stage of Light:
@@ -778480,6 +778562,8 @@ The Walking Dead Onslaught:
         - os: windows
   gog:
     id: 1432208124
+  id:
+    lutris: the-walking-dead-season-two
   installDir:
     The Walking Dead Season Two: {}
   launch:
@@ -806872,6 +806956,12 @@ Trials of Mana:
       when:
         - os: windows
           store: steam
+    "<winLocalAppData>/Packages/39EA002F.TOMDF_n746a19ndrrjg/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Trials of Mana/Saved/Config/WindowsNoEditor":
       tags:
         - config
@@ -813266,6 +813356,9 @@ Twin Peaks VR:
     Twin Peaks VR: {}
   steam:
     id: 1081040
+"Twin Peaks: The Game":
+  steam:
+    id: 3886550
 Twin Roads:
   cloud:
     steam: true
@@ -848765,6 +848858,9 @@ Water Planet:
             store: steam
   steam:
     id: 580520
+"Waterful: A Tiny Oasis Builder":
+  steam:
+    id: 4414110
 Watergate Xtreme:
   installDir:
     Watergate Xtreme: {}
@@ -878733,6 +878829,9 @@ Zero Gunner 2-:
             store: steam
   steam:
     id: 4123660
+Zero Hope:
+  steam:
+    id: 5309720
 Zero Hour:
   cloud:
     epic: true

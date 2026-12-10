@@ -15906,6 +15906,8 @@ Arktrum:
     steam: true
   pageId: 151195
   steam: 1180960
+"Arktwend: The Forgotten Realm":
+  pageId: 224005
 Arlo The Rabbit:
   lutris: arlo-the-rabbit
   pageId: 94545
@@ -21597,8 +21599,11 @@ Bad Hotel:
     - "{{Game data/saves|Linux|{{P|xdgdatahome}}/BadHotel/}}"
     - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/231720/}}"
 Bad Magpie:
+  lutris: bad-magpie
   pageId: 217619
   steam: 4278970
+  steamSide:
+    - 4813640
 Bad Milk:
   pageId: 175344
 Bad Mojo:
@@ -38225,8 +38230,10 @@ Call of Juarez:
   lutris: call-of-juarez-gunslinger
   pageId: 6971
   steam: 204450
+  steamSide:
+    - 222400
   templates:
-    - "{{Game data/config|Windows|{{p|localappdata}}\\techland\\cojgunslinger\\out\\Settings\\Video.scr}}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\techland\\cojgunslinger\\out\\Settings\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\techland\\cojgunslinger\\out\\}}"
     - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/204450/remote/out/}}"
 "Call of Juarez: The Cartel":
@@ -77761,6 +77768,17 @@ Elements:
   steam: 1468110
 Elements (1994):
   pageId: 171590
+Elements Destiny:
+  cloud:
+    steam: true
+  lutris: elements-destiny
+  pageId: 224017
+  steam: 1635500
+  steamSide:
+    - 5643530
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\ShrooMoon\\Elements Destiny\\}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\ShrooMoon\\Elements Destiny\\Savegames\\}}"
 "Elements II: Hearts of Light":
   pageId: 34952
   steam: 448640
@@ -106249,11 +106267,13 @@ Guns and Robots:
 Guns of Eschaton:
   cloud:
     steam: true
+    xbox: true
   lutris: guns-of-eschaton
   pageId: 219044
   steam: 3734220
   steamSide:
     - 4876450
+    - 5130460
 Guns of Icarus Alliance:
   pageId: 59508
   steam: 608800
@@ -140884,6 +140904,7 @@ Lost Railway:
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Bloom&Rage\\Saved\\Config\\Windows\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Bloom&Rage\\Saved\\SaveGames}}"
+    - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\DONTNODEntertainment.ReunionUNI_1t8sv8k1cftdw\\SystemAppData\\wgs\\}}"
 Lost Region:
   pageId: 105527
   steam: 331810
@@ -165105,6 +165126,8 @@ Ninja Avenger Dragon Blade:
     steam: true
   pageId: 219550
   steam: 3418870
+  steamSide:
+    - 5275310
 Ninja Blade:
   lutris: ninja-blade
   pageId: 9088
@@ -222299,6 +222322,7 @@ Sphinx and the Cursed Mummy:
   cloud:
     gog: true
     steam: true
+    xbox: true
   gog: 1118073204
   gogSide:
     - 1281140155
@@ -255264,6 +255288,7 @@ The Walking Dead Onslaught:
   cloud:
     steam: true
   gog: 1432208124
+  lutris: the-walking-dead-season-two
   pageId: 11916
   steam: 261030
   templates:
@@ -265309,6 +265334,7 @@ Trials of Mana:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Trials of Mana\\Saved\\Config\\WindowsNoEditor}}"
     - "{{Game data/config|Steam|{{P|userprofile\\Documents}}\\My Games\\Trials of Mana\\Steam\\{{p|UID}}\\Saved\\Config\\WindowsNoEditor}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Trials of Mana\\Saved\\SaveGames\\}}"
+    - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\39EA002F.TOMDF_n746a19ndrrjg\\SystemAppData\\wgs\\}}"
     - "{{Game data/saves|Steam|{{P|userprofile\\Documents}}\\My Games\\Trials of Mana\\Steam\\{{p|UID}}\\Saved\\SaveGames\\}}"
 "Trials of The Illuminati: Snack Time Jigsaw Puzzles":
   pageId: 112052
@@ -267417,6 +267443,9 @@ Twin Mirror:
 Twin Peaks VR:
   pageId: 153588
   steam: 1081040
+"Twin Peaks: The Game":
+  pageId: 224001
+  steam: 3886550
 Twin Roads:
   cloud:
     steam: true
@@ -279527,6 +279556,9 @@ Water Pipeline:
 Water Planet:
   pageId: 56691
   steam: 580520
+"Waterful: A Tiny Oasis Builder":
+  pageId: 224025
+  steam: 4414110
 Watergate Xtreme:
   pageId: 66424
   steam: 666320
@@ -289396,6 +289428,9 @@ Zero Gunner 2-:
   steam: 4123660
   steamSide:
     - 1342250
+Zero Hope:
+  pageId: 224022
+  steam: 5309720
 Zero Hour:
   cloud:
     epic: true
