@@ -269,6 +269,8 @@ $1 Ride:
 10 Million Pixels:
   pageId: 222007
   steam: 4738100
+  steamSide:
+    - 5606030
 10 Minute Barbarian:
   pageId: 44804
   steam: 389120
@@ -27813,6 +27815,9 @@ BioShock:
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\Bioshock\\*.ini}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Bioshock\\SaveGames\\}}"
+BioShock (2028):
+  pageId: 224050
+  steam: 4029400
 BioShock 2:
   cloud:
     gog: true
@@ -37058,6 +37063,9 @@ C14 Dating:
 C15:
   pageId: 141740
   steam: 1111660
+C2135:
+  pageId: 224055
+  steam: 3204570
 C2H6O:
   pageId: 72702
   steam: 714350
@@ -53419,9 +53427,11 @@ Crossed Swords:
 Crosser:
   pageId: 143865
   steam: 1124510
-"Crossfire (That's No Moon)":
+Crossfire (2027):
   lutris: crossfire--8
   pageId: 217301
+  renamedFrom:
+    - "Crossfire (That's No Moon)"
   steam: 4687500
 "Crossfire: Dungeons":
   cloud:
@@ -60099,6 +60109,9 @@ Dead Rising Deluxe Remaster:
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\config.ini}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\2527390\\remote\\win64_save\\}}"
+Dead Rising Wreckoning:
+  pageId: 224079
+  steam: 4270810
 Dead Rivals:
   pageId: 199661
 Dead Russia Co-op:
@@ -72609,6 +72622,7 @@ Drunken Goddess Reflux:
     - 5614660
     - 5614680
   templates:
+    - "{{Game data/config|Windows|{{p|localappdata}}\\PUKEY_GODDESS_SHOT_TRICK\\Saved\\Config\\Windows\\}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\AllianceArts\\PUKEY_GODDESS_SHOT_TRICK\\}}"
 Drunken Robot Pornography:
   pageId: 15164
@@ -83132,6 +83146,11 @@ Exodus (2027):
   renamedFrom:
     - Exodus (2026)
   steam: 3230960
+  steamSide:
+    - 5028890
+    - 5028970
+    - 5028980
+    - 5028990
 "Exodus Wars: Fractured Empire":
   pageId: 48829
   steam: 297270
@@ -122205,6 +122224,10 @@ Injustice 2:
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Injustice2\\UserSettings.ini}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\627270\\remote\\}}"
+Injustice 3:
+  lutris: injustice-3
+  pageId: 224071
+  steam: 4266320
 "Injustice: Gods Among Us":
   cloud:
     steam: true
@@ -124544,6 +124567,9 @@ It Stares Back:
 It Steals:
   pageId: 200628
   steam: 1349060
+It Takes Another Two:
+  pageId: 224063
+  steam: 4377440
 It Takes Two:
   cloud:
     origin: true
@@ -126759,10 +126785,13 @@ Judas:
   gog: 1733717398
   pageId: 56760
   steam: 581820
-Judas (upcoming):
+Judas (2027):
   pageId: 183619
   renamedFrom:
     - Judas (2023)
+    - Judas (upcoming)
+    - Judas (2027)
+    - Judas (upcoming)
   steam: 388860
 Judero:
   cloud:
@@ -140501,6 +140530,13 @@ Lost Artifacts:
 Lost Base Escape:
   pageId: 56463
   steam: 578180
+Lost Bitcoin:
+  lutris: lost-bitcoin
+  pageId: 224039
+  steam: 5427110
+  steamSide:
+    - 5520010
+    - 5533180
 Lost Borderline:
   pageId: 92899
   steam: 837280
@@ -142083,6 +142119,9 @@ Ludwig:
     steam: true
   pageId: 220712
   steam: 4027620
+"Lufona: Lior's Nocturne":
+  pageId: 224057
+  steam: 4924600
 Luftrausers:
   cloud:
     steam: true
@@ -169793,6 +169832,11 @@ Onde:
     - 1721370
   templates:
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Lance\\Onde\\}}"
+Ondeh Ondeh Kaya’s Tasty Tale:
+  cloud:
+    steam: true
+  pageId: 224077
+  steam: 4013150
 One Against the Galaxy:
   pageId: 76949
   steam: 755820
@@ -172813,6 +172857,9 @@ Oval:
   steam: 849670
 "Oval Office: Commander in Chief":
   pageId: 91433
+Ovates of the Wheel:
+  pageId: 224049
+  steam: 5027260
 Ovens of Hell:
   pageId: 110074
   steam: 921550
@@ -172883,10 +172930,11 @@ Over the Hill:
     - 5147400
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\documents}}\\My Games\\over the hill\\Settings}}"
-    - "{{Game data/config|Linux|{{P|linuxhome}}/My Games/over the hill/Settings}}"
+    - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Funselektor/over the hill/prefs}}"
+    - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Funselektor/over the hill/Steam/{{p|uid}}/Settings}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Funselektor\\over the hill}}"
     - "{{Game data/saves|Steam|{{p|userprofile\\appdata\\locallow}}\\Funselektor\\over the hill\\Steam}}"
-    - "{{Game data/saves|Linux|{{p|xdgconfighome}}\\unity3d\\Funselektor\\over the hill}}"
+    - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/Funselektor/over the hill/Steam/{{p|uid}}/Saves}}"
 OverKill:
   pageId: 74860
   steam: 740950
@@ -179049,6 +179097,7 @@ Pilot Crusader:
   pageId: 47313
   steam: 384930
 "Pilot Down: Behind Enemy Lines":
+  malformed: true
   pageId: 192491
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\options.wiv}}"
@@ -184617,6 +184666,7 @@ Prisoner 518:
   pageId: 142050
   steam: 1121550
 "Prisoner of War: World War II":
+  malformed: true
   pageId: 177553
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\options.wiv}}"
@@ -186007,6 +186057,8 @@ Prosperity:
   lutris: prospice
   pageId: 219009
   steam: 4067370
+Prost Grand Prix 1998:
+  pageId: 224031
 Protagon:
   pageId: 68812
   steam: 698100
@@ -204335,6 +204387,11 @@ Salt and Sacrifice:
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\Documents}}\\Salt and Sacrifice\\config}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\Documents}}\\Salt and Sacrifice\\savedata}}"
+Salt and Sacrilege:
+  cloud:
+    steam: true
+  pageId: 224037
+  steam: 2784900
 Salt and Sanctuary:
   lutris: salt-and-sanctuary
   pageId: 33202
@@ -205986,6 +206043,7 @@ Schacht:
 Schedule I:
   cloud:
     steam: true
+    xbox: true
   lutris: schedule-i
   pageId: 202752
   steam: 3164500
@@ -223950,6 +224008,8 @@ Stage Presence:
   pageId: 55063
   steam: 391640
 Stage Tour:
+  cloud:
+    steam: true
   pageId: 217477
   steam: 4452700
 Stage of Light:
@@ -225286,8 +225346,14 @@ Star Wars Outlaws:
     - "{{Game data/saves|Mac App Store|{{p|osxhome}}/Library/Containers/com.aspyr.kotor2.appstore/Data/Library/Application Support/Star Wars Knights of the Old Republic II/saves/}}"
     - "{{Game data/saves|Linux|{{P|xdgdatahome}}/aspyr-media/kotor2/saves/}}"
     - "{{Game data/saves|Steam|{{p|game}}/cloudsaves/{{p|uid}}}}"
-"Star Wars: Knights of the Old Republic – Remake":
+"Star Wars: Knights of the Old Republic Remake":
+  lutris: star-wars-knights-of-the-old-republic-remake
   pageId: 171361
+  renamedFrom:
+    - "Star Wars: Knights of the Old Republic – Remake"
+    - "Star Wars: Knights of the Old Republic Remake"
+    - "Star Wars: Knights of the Old Republic – Remake"
+  steam: 2715540
 "Star Wars: Millennium Falcon":
   pageId: 221362
 "Star Wars: Monopoly":
@@ -237440,6 +237506,9 @@ Tales of Zestiria:
 Tales of a Spymaster:
   pageId: 126346
   steam: 530110
+Tales of the Abyss Reprise:
+  pageId: 224073
+  steam: 2574710
 Tales of the Aswang VR:
   pageId: 122772
   steam: 969180
@@ -237634,7 +237703,18 @@ Tamashika:
   pageId: 201226
   steam: 2996080
 "Tamer: King of Dinosaurs":
-  pageId: 218021
+  lutris: tamer-king-of-dinosaurs
+  pageId: 224030
+  steam: 3026730
+  steamSide:
+    - 3048320
+    - 4585050
+    - 4712800
+    - 4761220
+    - 4909470
+    - 4909480
+    - 5212530
+    - 5498150
 Tametsi:
   cloud:
     steam: true
@@ -246568,6 +246648,11 @@ The Horde:
 "The Horologist's Legacy":
   pageId: 121383
   steam: 957890
+The Horror Of Salazar House:
+  pageId: 224067
+  steam: 1405440
+  templates:
+    - "{{Game data/saves|Windows| %USERPROFILE%\\AppData\\LocalLow\\Maldo19\\The Horror of Salazar House}}"
 The Horror of Secret Experiments:
   pageId: 187658
   steam: 2293380
@@ -251626,6 +251711,7 @@ The Precinct:
   cloud:
     epic: true
     steam: true
+    xbox: true
   lutris: the-precinct
   pageId: 198439
   steam: 490110
@@ -253258,6 +253344,9 @@ The Simpsons Arcade Game:
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\simpsons.ini}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Save*}}"
+"The Simpsons: Hit & Run (2027)":
+  pageId: 224066
+  steam: 4231510
 "The Simpsons: Virtual Springfield":
   pageId: 89975
   templates:
@@ -255895,6 +255984,13 @@ The Witcher:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\The Witcher 3\\*.settings}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\The Witcher 3\\gamesaves\\*.png|{{p|userprofile\\Documents}}\\The Witcher 3\\gamesaves\\*.sav}}"
+The Witcher 4:
+  gog: 1587135163
+  lutris: the-witcher-iv
+  pageId: 200142
+  renamedFrom:
+    - The Witcher IV
+  steam: 5660540
 The Witcher Adventure Game:
   cloud:
     steam: true
@@ -255905,9 +256001,6 @@ The Witcher Adventure Game:
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Canexplode\\The Witcher Board Game\\}}"
     - "{{Game data/saves|Windows|{{P|hkcu}}\\Software\\CD Projekt RED S.A.\\The Witcher AG\\}}"
-The Witcher IV:
-  lutris: the-witcher-iv
-  pageId: 200142
 The Witcher Remake:
   pageId: 216930
 "The Witches' Tea Party":
@@ -264292,6 +264385,9 @@ Traiteur:
   steam: 470170
 Traitors Gate:
   pageId: 222902
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\TGStart.ini}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\saved_games\\}}"
 "Traitors Gate 2: Cypher":
   pageId: 212511
   templates:
@@ -273275,6 +273371,9 @@ Veer:
   steam: 405530
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\Some Fish\\Veer\\}}"
+Veera:
+  pageId: 224047
+  steam: 5474400
 "Vega Motions: Project Unleashed":
   pageId: 157245
   steam: 1172790
@@ -278963,6 +279062,9 @@ Warpips:
 Warpzone Drifter:
   pageId: 121984
   steam: 976120
+"Warrants: A Ready or Not Story":
+  pageId: 224075
+  steam: 5669760
 Warrecs:
   pageId: 102433
   steam: 895080

@@ -3776,26 +3776,18 @@
       description: Launch BioShock Infinite
       executable: BioShock3.app
     - config:
-        oslist: linux
-      description: Launch BioShock Infinite
-      executable: "./bioshock"
-    - config:
         betakey: newtest
         oslist: windows
       description: Launch With 2KLauncher
       executable: "2KLauncher\\LauncherPatcher.exe"
       workingdir: "Binaries\\Win32"
-    - config:
-        betakey: "proton_test,qatest2"
-        oslist: linux
-      description: Windows Executable Test
-      executable: "Binaries\\Win32\\BioShockInfinite.exe"
-      type: default
   nameLocalized:
-    japanese: バイオショック インフィニット　コンプリート・エディション
-    koreana: "바이오쇼크 인피니트: 컴플리트 에디션"
-    schinese: 生化奇兵：无限 完全版
-    tchinese: 生化奇兵：無限之城 完全版
+    japanese: バイオショック インフィニット：レガシー・エディション
+    koreana: "바이오쇼크 인피니트: 레거시 에디션"
+    latam: "BioShock Infinite: Edición Legacy"
+    schinese: 《生化奇兵：无限 传承版》
+    tchinese: 《生化奇兵：無限之城 傳承版》
+    turkish: "BioShock Infinite: Legacy Sürümü"
 8880:
   installDir: Freedom Force
   launch:
@@ -132100,10 +132092,12 @@
       executable: "2KLauncher\\LauncherPatcher.exe"
       workingdir: "Build\\Final"
   nameLocalized:
-    japanese: バイオショック リマスター
-    koreana: 바이오쇼크 리마스터
-    schinese: 生化奇兵 重制版
-    tchinese: 生化奇兵 重製版
+    japanese: バイオショック：レガシー・エディション
+    koreana: "바이오쇼크: 레거시 에디션"
+    latam: "BioShock: Edición Legacy"
+    schinese: 《生化奇兵：传承版》
+    tchinese: 《生化奇兵：傳承版》
+    turkish: "BioShock: Legacy Sürümü"
 409720:
   cloud:
     saves:
@@ -132165,10 +132159,12 @@
       executable: "2KLauncher\\LauncherPatcher.exe"
       workingdir: "Build\\Final"
   nameLocalized:
-    japanese: バイオショック 2 リマスター
-    koreana: 바이오쇼크 2 리마스터
-    schinese: 生化奇兵2 重制版
-    tchinese: 生化奇兵2 重製版
+    japanese: バイオショック2：レガシー・エディション
+    koreana: "바이오쇼크 2: 레거시 에디션"
+    latam: "BioShock 2: Edición Legacy"
+    schinese: 《生化奇兵2：传承版》
+    tchinese: 《生化奇兵2：傳承版》
+    turkish: "BioShock 2: Legacy Sürümü"
 409730:
   cloud:
     saves:
@@ -199543,7 +199539,7 @@
       workingdir: "ph\\work\\bin\\x64"
     - arguments: "-nopopups"
       config:
-        betakey: "gaas-daily,patch25-daily,patch26-daily,patch27-daily,patch28-daily"
+        betakey: "gaas-daily,patch27-daily,patch28-daily,patch29-daily,patch30-daily,patch31-daily"
         osarch: "64"
         oslist: windows
         ownsdlc: "1263580"
@@ -199552,15 +199548,33 @@
       workingdir: "ph\\work\\bin\\x64"
     - arguments: "-hidenomesh"
       config:
-        betakey: "gaas-daily,patch28-daily,playtests-internal"
+        betakey: "gaas-daily,patch28-daily,playtests-internal,patch29-daily,patch30-daily,patch31-daily"
         osarch: "64"
         oslist: windows
         ownsdlc: "1263580"
       description: "Launch DL2 [RWP, HIDENOMESH]"
       executable: "ph\\work\\bin\\x64\\DyingLightGame_x64_rwp.exe"
       workingdir: "ph\\work\\bin\\x64"
+    - arguments: "-nopopups"
+      config:
+        betakey: "patch29-daily,patch30-daily,patch31-daily"
+        osarch: "64"
+        oslist: windows
+        ownsdlc: "1263580"
+      description: "Launch DL2 [RWP, NO POPUPS]"
+      executable: "ph\\work\\bin\\x64\\DyingLightGame_x64_rwp.exe"
+      workingdir: "ph\\work\\bin\\x64"
+    - arguments: "-nopopups -hidenomesh -dumptelemetry"
+      config:
+        betakey: playtests-internal
+        osarch: "64"
+        oslist: windows
+        ownsdlc: "1263580"
+      description: PLAYTEST
+      executable: "ph\\work\\bin\\x64\\DyingLightGame_x64_rwp.exe"
+      workingdir: "ph\\work\\bin\\x64"
     - config:
-        betakey: "patch25-daily,patch26-daily,patch27-daily,patch28-daily"
+        betakey: "patch27-daily,patch28-daily,patch29-daily,patch30-daily,patch31-daily"
         osarch: "64"
         oslist: windows
         ownsdlc: "1263580"
@@ -199568,7 +199582,7 @@
       executable: "ph\\work\\bin\\x64\\DyingLightGame_x64_rd.exe"
       workingdir: "ph\\work\\bin\\x64"
     - config:
-        betakey: "patch25-daily,patch26-daily,patch27-daily,patch28-daily"
+        betakey: "patch27-daily,patch28-daily,patch29-daily,patch30-daily,patch31-daily"
         osarch: "64"
         oslist: windows
         ownsdlc: "1263580"
@@ -199585,7 +199599,7 @@
       workingdir: "DevTools\\bin"
     - arguments: "-nopopups -hidenomesh"
       config:
-        betakey: "gaas-daily,patch28-daily"
+        betakey: "gaas-daily,patch28-daily,patch29-daily,patch30-daily,patch31-daily"
         osarch: "64"
         oslist: windows
         ownsdlc: "1263580"
@@ -309412,6 +309426,11 @@
       executable: john the zombie.exe
       type: default
 741510:
+  cloud:
+    saves:
+      - path: /VRESKI/The Hong Kong Massacre
+        pattern: "*"
+        root: WinAppDataLocalLow
   installDir: The Hong Kong Massacre
   launch:
     - config:
@@ -554838,6 +554857,31 @@
     spanish: La Suerte es un Casero
     tchinese: 租戶賭財運
     vietnamese: Đánh Cược với Chủ Nhà
+1405440:
+  cloud:
+    saves:
+      - path: Maldo19/The Horror of Salazar House
+        pattern: "*"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocalLow
+      - path: ".config/unity3d/Maldo19/The Horror of Salazar House"
+        pattern: "*"
+        platforms:
+          - Linux
+        recursive: true
+        root: LinuxHome
+  installDir: The Horror Of Salazar House
+  launch:
+    - config:
+        oslist: windows
+      executable: The Horror of Salazar House.exe
+      type: default
+    - config:
+        oslist: linux
+      executable: The Horror of Salazar House.x86_64
+      type: default
 1405470:
   cloud:
     saves:
@@ -595300,7 +595344,9 @@
       executable: Windblown.exe
       type: default
   nameLocalized:
+    koreana: 윈드블론
     schinese: 风中行者
+    tchinese: 風中行者
 1911800:
   cloud:
     saves:
@@ -631147,7 +631193,17 @@
     - description: The Pony Factory (Classic)
       executable: "goodies\\The Pony Factory (Dread X Collection Version)\\The Pony Factory.exe"
       type: option2
-2537270: {}
+2537270:
+  cloud:
+    saves:
+      - path: FourAM/Saved/SaveGames
+        pattern: "*.sav"
+        root: WinAppDataLocal
+  installDir: 4AM
+  launch:
+    - config:
+        oslist: windows
+      executable: FourAM.exe
 2537590:
   installDir: MSFS2024
   launch:
@@ -632104,6 +632160,12 @@
         oslist: windows
       executable: pixel-washer.exe
       type: default
+2574710:
+  nameLocalized:
+    japanese: テイルズ オブ ジ アビス リプライズ
+    koreana: "테일즈 오브 디 어비스: 리프라이즈"
+    schinese: 深渊传奇 重响
+    tchinese: 深淵傳奇 重響
 2574840:
   installDir: GoForaPunch_SakiSanobashi
   launch:
@@ -637217,6 +637279,7 @@
         oslist: linux
       executable: Duck Detective - The Ghost of Glamping
       type: default
+2715540: {}
 2716140:
   cloud:
     saves:
@@ -639240,6 +639303,7 @@
     - config:
         oslist: windows
       executable: Egg.exe
+2784900: {}
 2785120:
   installDir: The Tortoise and the Hare
   launch:
@@ -646083,6 +646147,15 @@
     japanese: デッドリーデイズ：ロードトリップ
     koreana: "데들리 데이즈: 로드트립"
     schinese: 死亡日：狂杀末路
+3026730:
+  cloud:
+    saves:
+      - path: Tamer/Saved/SaveGames
+        pattern: "*.sav"
+        root: WinAppDataLocal
+  installDir: Tamer King of Dinosaurs
+  launch:
+    - executable: Tamer.exe
 3027260:
   installDir: BEHEMOTH
   launch:
@@ -649623,8 +649696,15 @@
   launch:
     - config:
         oslist: windows
+      description: Play Witchfire
       executable: Witchfire.exe
       type: default
+    - arguments: "-DisablePlugins=Streamline -ngxdisable"
+      config:
+        oslist: windows
+      description: Witchfire in Safe Mode (No Streamline / Super Resolution)
+      executable: Witchfire.exe
+      type: option1
 3159330:
   installDir: "Assassin's Creed Shadows"
   launch:
@@ -650701,6 +650781,7 @@
         oslist: windows
       executable: Welcome to Doll Town.exe
       type: default
+3204570: {}
 3204590:
   installDir: Sociable Soccer 25
   launch:
@@ -659949,74 +660030,103 @@
   launch:
     - config:
         betakey: milestone
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: development
+        oslist: windows
       description: Development executable
       executable: development/Game_x64_dev.exe
     - config:
         betakey: marketing_dev
+        oslist: windows
       executable: development/Game_x64_dev.exe
     - config:
         betakey: main_shipping
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
         betakey: release_shipping
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
         betakey: sgf_build
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: sgf_build_rc2
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: live_development
+        oslist: windows
       executable: development/Game_x64_dev.exe
     - config:
         betakey: live_profile
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: cert2_gm_shipping
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
         betakey: cert2_gm_development
+        oslist: windows
       executable: development/Game_x64_dev.exe
     - config:
         betakey: juha
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: annapurna
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: static_shipping
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
         betakey: static_development
+        oslist: windows
       executable: development/Game_x64_dev.exe
-    - executable: CONTROLResonant.exe
+    - config:
+        oslist: windows
+      executable: CONTROLResonant.exe
     - config:
         betakey: latestlive_development
+        oslist: windows
       executable: development/Game_x64_dev.exe
     - config:
         betakey: latestlive_shipping
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
         betakey: extdev_shipping
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
+        betakey: mac_dev
+        oslist: macos
+      executable: Control RESONANT.app
+    - config:
         betakey: main_development
+        oslist: windows
       executable: development/Game_x64_dev.exe
     - config:
         betakey: release_development
+        oslist: windows
       executable: development/Game_x64_dev.exe
     - config:
         betakey: test
+        oslist: windows
       executable: CONTROLResonant.exe
     - config:
         betakey: release_profile
+        oslist: windows
       executable: profile/Game_x64_prof.exe
     - config:
         betakey: main_profile
+        oslist: windows
       executable: profile/Game_x64_prof.exe
   nameLocalized:
     japanese: CONTROL Resonant（コントロール レゾナント）
@@ -664492,6 +664602,12 @@
       description: デバッグ版
       executable: sgre_steam_d.exe
       type: option3
+4013150:
+  nameLocalized:
+    japanese: Ondeh Ondeh カヤのうまみ大冒険
+    koreana: Ondeh Ondeh 카야의 달짝 쿵짝 대모험
+    schinese: Ondeh Ondeh 卡雅的美味奇缘
+    tchinese: Ondeh Ondeh 卡雅的美味奇緣
 4016270: {}
 4016300:
   installDir: Beer Machine
@@ -664722,6 +664838,12 @@
       type: default
   nameLocalized:
     japanese: 戦国ブレード
+4029400:
+  nameLocalized:
+    japanese: バイオショック
+    koreana: 바이오쇼크
+    schinese: 生化奇兵
+    tchinese: 生化奇兵
 4029480:
   installDir: "Axol's Quest"
   launch:
@@ -666422,6 +666544,7 @@
       type: default
   nameLocalized:
     japanese: むちむちポーク！＆ピンクスゥイーツ Boosted
+4231510: {}
 4231820:
   cloud:
     saves:
@@ -666726,7 +666849,18 @@
         oslist: windows
       executable: "Vampire's Fall 2.exe"
       type: default
+4266320:
+  nameLocalized:
+    japanese: インジャスティス™ 3
+    schinese: 不义联盟™ 3
+    tchinese: 不義聯盟™ 3
 4269060: {}
+4270810:
+  nameLocalized:
+    japanese: デッドライジング レコニング
+    koreana: "데드 라이징: 레커닝"
+    schinese: 丧尸围城：大清算
+    tchinese: 死亡復甦：大清算
 4271520: {}
 4271620: {}
 4277630: {}
@@ -667207,7 +667341,13 @@
         oslist: linux
       executable: "dosbox\\dosbox"
       type: manual
-4352900: {}
+4352900:
+  installDir: Tiny Fortress
+  launch:
+    - config:
+        oslist: windows
+      executable: Tiny Fortress.exe
+      type: default
 4353020:
   installDir: Rags to Riches
   launch:
@@ -667428,6 +667568,10 @@
     japanese: 最狂進化 EVOカード
     schinese: 最狂進化 EVO Card
     tchinese: 最狂進化 EVO Card
+4377440:
+  nameLocalized:
+    schinese: 双人成行2
+    tchinese: 雙人成行 2
 4380910:
   cloud:
     saves:
@@ -668793,7 +668937,20 @@
     schinese: 明日方舟：终末地
     tchinese: 明日方舟：終末地
 4734550: {}
-4738100: {}
+4738100:
+  cloud:
+    saves:
+      - path: "BATTLE LAB\\10 Million Pixels\\save"
+        pattern: "*.dat"
+        recursive: true
+        root: WinAppDataLocalLow
+      - path: "BATTLE LAB\\10 Million Pixels\\save"
+        pattern: "*.json"
+        recursive: true
+        root: WinAppDataLocalLow
+  installDir: 10 Million Pixels
+  launch:
+    - executable: 10 Million Pixels.exe
 4743930: {}
 4744030: {}
 4752390: {}
@@ -669171,6 +669328,12 @@
     thai: Heroes Of Might And Magic III
     turkish: Heroes Of Might And Magic III
     ukrainian: Heroes Of Might And Magic III
+4924600:
+  nameLocalized:
+    japanese: LUFONA：リオルと夜の城
+    koreana: "LUFONA: 리올의 녹턴"
+    schinese: 露芙娜：隐光夜曲
+    tchinese: 露芙娜：隱光夜曲
 4928600: {}
 4928820:
   cloud:
@@ -669334,6 +669497,7 @@
     - description: Play BOB LOGISTICS
       executable: BOBLOGISTICS.exe
 5023310: {}
+5027260: {}
 5028390:
   installDir: Too Many Toys!
   launch:
@@ -670009,6 +670173,25 @@
       type: option1
 5396900: {}
 5406070: {}
+5427110:
+  cloud:
+    saves:
+      - path: DefaultCompany/Scrap Fortune
+        pattern: save.json*
+        root: WinAppDataLocalLow
+      - path: DefaultCompany/Scrap Fortune
+        pattern: save_2.json*
+        root: WinAppDataLocalLow
+      - path: DefaultCompany/Scrap Fortune
+        pattern: save_3.json*
+        root: WinAppDataLocalLow
+  installDir: Lost Bitcoin
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Lost Bitcoin.exe
+      type: default
 5442080: {}
 5450950: {}
 5459380:
@@ -670019,6 +670202,7 @@
 5460970: {}
 5461430: {}
 5464760: {}
+5474400: {}
 5480400: {}
 5480410:
   nameLocalized:
@@ -670040,6 +670224,16 @@
 5527800: {}
 5528520: {}
 5582480: {}
+5660540:
+  nameLocalized:
+    japanese: ウィッチャー４
+    koreana: 더 위쳐 4
+    polish: Wiedźmin 4
+    russian: Ведьмак 4
+    schinese: 《巫师 4》
+    tchinese: 《巫師 4》
+    ukrainian: Відьмак 4
+5669760: {}
 5685410: {}
 34004563: {}
 3221903386: {}

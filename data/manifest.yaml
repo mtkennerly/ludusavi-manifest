@@ -771,6 +771,22 @@ $1 Ride:
   steam:
     id: 1015140
 10 Million Pixels:
+  files:
+    "<home>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.dat":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.json":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5606030
+  installDir:
+    10 Million Pixels: {}
+  launch:
+    "<base>/10 Million Pixels.exe":
+      - when:
+          - store: steam
   steam:
     id: 4738100
 10 Minute Barbarian:
@@ -5177,9 +5193,20 @@ $1 Ride:
   steam:
     id: 648580
 "4:AM":
+  files:
+    "<winLocalAppData>/FourAM/Saved/SaveGames/*.sav":
+      when:
+        - store: steam
   id:
     steamExtra:
       - 4711490
+  installDir:
+    4AM: {}
+  launch:
+    "<base>/FourAM.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2537270
 "4:LOOP":
@@ -85035,6 +85062,9 @@ BioShock:
         workingDir: "<base>/Builds/Release"
   steam:
     id: 7670
+BioShock (2028):
+  steam:
+    id: 4029400
 BioShock 2:
   cloud:
     gog: true
@@ -85189,10 +85219,6 @@ BioShock Infinite:
     "<base>/BioShock3.app":
       - when:
           - os: mac
-            store: steam
-    "<base>/bioshock":
-      - when:
-          - os: linux
             store: steam
   steam:
     id: 8870
@@ -113530,6 +113556,9 @@ C15:
             store: steam
   steam:
     id: 1111660
+C2135:
+  steam:
+    id: 3204570
 C2H6O:
   steam:
     id: 714350
@@ -154133,7 +154162,8 @@ Control Resonant:
   launch:
     "<base>/CONTROLResonant.exe":
       - when:
-          - store: steam
+          - os: windows
+            store: steam
   steam:
     id: 3669870
 Control Room Alpha:
@@ -164409,11 +164439,13 @@ Crosser:
     Crosser: {}
   steam:
     id: 1124510
-"Crossfire (That's No Moon)":
+Crossfire (2027):
   id:
     lutris: crossfire--8
   steam:
     id: 4687500
+"Crossfire (That's No Moon)":
+  alias: Crossfire (2027)
 "Crossfire: Dungeons":
   cloud:
     steam: true
@@ -184637,6 +184669,9 @@ Dead Rising Deluxe Remaster:
           - store: steam
   steam:
     id: 2527390
+Dead Rising Wreckoning:
+  steam:
+    id: 4270810
 Dead Russia Co-op:
   installDir:
     DeadRussia: {}
@@ -223133,6 +223168,11 @@ Drunken Goddess Reflux:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/PUKEY_GODDESS_SHOT_TRICK/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     steamExtra:
       - 5614660
@@ -255473,6 +255513,11 @@ Exodus (2026):
 Exodus (2027):
   id:
     lutris: exodus--5
+    steamExtra:
+      - 5028890
+      - 5028970
+      - 5028980
+      - 5028990
   steam:
     id: 3230960
 "Exodus Wars: Fractured Empire":
@@ -373862,6 +373907,11 @@ Injustice 2:
             store: steam
   steam:
     id: 627270
+Injustice 3:
+  id:
+    lutris: injustice-3
+  steam:
+    id: 4266320
 "Injustice: Gods Among Us":
   cloud:
     steam: true
@@ -381367,6 +381417,9 @@ It Steals:
             store: steam
   steam:
     id: 1349060
+It Takes Another Two:
+  steam:
+    id: 4377440
 It Takes Two:
   cloud:
     origin: true
@@ -387972,10 +388025,12 @@ Judas:
   steam:
     id: 581820
 Judas (2023):
-  alias: Judas (upcoming)
-Judas (upcoming):
+  alias: Judas (2027)
+Judas (2027):
   steam:
     id: 388860
+Judas (upcoming):
+  alias: Judas (2027)
 Judero:
   cloud:
     steam: true
@@ -429285,6 +429340,32 @@ Lost Artifacts:
 Lost Base Escape:
   steam:
     id: 578180
+Lost Bitcoin:
+  files:
+    "<home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save.json*":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_2.json*":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_3.json*":
+      when:
+        - store: steam
+  id:
+    lutris: lost-bitcoin
+    steamExtra:
+      - 5520010
+      - 5533180
+  installDir:
+    Lost Bitcoin: {}
+  launch:
+    "<base>/Lost Bitcoin.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 5427110
 Lost Borderline:
   installDir:
     Lost Borderline: {}
@@ -434282,6 +434363,9 @@ Ludwig:
     steam: true
   steam:
     id: 4027620
+"Lufona: Lior's Nocturne":
+  steam:
+    id: 4924600
 Luftrausers:
   cloud:
     steam: true
@@ -517358,6 +517442,11 @@ Onde:
             store: steam
   steam:
     id: 1676910
+Ondeh Ondeh Kaya’s Tasty Tale:
+  cloud:
+    steam: true
+  steam:
+    id: 4013150
 One Against the Galaxy:
   installDir:
     One Against The Galaxy: {}
@@ -526840,6 +526929,9 @@ Oval:
     Oval: {}
   steam:
     id: 849670
+Ovates of the Wheel:
+  steam:
+    id: 5027260
 Ovens of Hell:
   steam:
     id: 921550
@@ -527019,19 +527111,24 @@ Over the Hill:
       when:
         - os: windows
           store: steam
-    "<home>/My Games/over the hill/Settings":
-      tags:
-        - config
-      when:
-        - os: linux
     "<winDocuments>/My Games/over the hill/Settings":
       tags:
         - config
       when:
         - os: windows
-    "<xdgConfig>/unity3d/Funselektor/over the hill":
+    "<xdgConfig>/unity3d/Funselektor/over the hill/Steam/<storeUserId>/Saves":
       tags:
         - save
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Funselektor/over the hill/Steam/<storeUserId>/Settings":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Funselektor/over the hill/prefs":
+      tags:
+        - config
       when:
         - os: linux
   gog:
@@ -622644,6 +622741,11 @@ Salt and Sacrifice:
             store: steam
   steam:
     id: 1437400
+Salt and Sacrilege:
+  cloud:
+    steam: true
+  steam:
+    id: 2784900
 Salt and Sanctuary:
   files:
     "<base>/config":
@@ -683387,6 +683489,8 @@ Stage Presence:
   steam:
     id: 391640
 Stage Tour:
+  cloud:
+    steam: true
   files:
     "<home>/.config/unity3d/RedOctane Games/Stage Tour/release/save":
       when:
@@ -687014,6 +687118,13 @@ Star Wars Outlaws:
             store: steam
   steam:
     id: 208580
+"Star Wars: Knights of the Old Republic Remake":
+  id:
+    lutris: star-wars-knights-of-the-old-republic-remake
+  steam:
+    id: 2715540
+"Star Wars: Knights of the Old Republic – Remake":
+  alias: "Star Wars: Knights of the Old Republic Remake"
 "Star Wars: Pit Droids":
   files:
     "<base>/Pit Droids Options.dat":
@@ -724745,6 +724856,9 @@ Tales of a Spymaster:
             store: steam
   steam:
     id: 530110
+Tales of the Abyss Reprise:
+  steam:
+    id: 2574710
 Tales of the Aswang VR:
   steam:
     id: 969180
@@ -725308,6 +725422,30 @@ Tamashika:
             store: steam
   steam:
     id: 2996080
+"Tamer: King of Dinosaurs":
+  files:
+    "<winLocalAppData>/Tamer/Saved/SaveGames/*.sav":
+      when:
+        - store: steam
+  id:
+    lutris: tamer-king-of-dinosaurs
+    steamExtra:
+      - 3048320
+      - 4585050
+      - 4712800
+      - 4761220
+      - 4909470
+      - 4909480
+      - 5212530
+      - 5498150
+  installDir:
+    Tamer King of Dinosaurs: {}
+  launch:
+    "<base>/Tamer.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 3026730
 Tametsi:
   cloud:
     steam: true
@@ -752823,6 +752961,26 @@ The Hong Kong Massacre:
             store: steam
   steam:
     id: 957890
+The Horror Of Salazar House:
+  files:
+    "<home>/AppData/LocalLow/Maldo19/The Horror of Salazar House":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    The Horror Of Salazar House: {}
+  launch:
+    "<base>/The Horror of Salazar House.exe":
+      - when:
+          - os: windows
+            store: steam
+    "<base>/The Horror of Salazar House.x86_64":
+      - when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1405440
 The Horror of Secret Experiments:
   steam:
     id: 2293380
@@ -772869,6 +773027,9 @@ The Simpsons Arcade Game:
         - os: windows
   id:
     lutris: the-simpsons-hit-run
+"The Simpsons: Hit & Run (2027)":
+  steam:
+    id: 4231510
 "The Simpsons: Virtual Springfield":
   files:
     "<base>/SAVE":
@@ -780447,6 +780608,13 @@ The Witcher:
             store: steam
   steam:
     id: 292030
+The Witcher 4:
+  gog:
+    id: 1587135163
+  id:
+    lutris: the-witcher-iv
+  steam:
+    id: 5660540
 The Witcher Adventure Game:
   cloud:
     steam: true
@@ -780475,8 +780643,7 @@ The Witcher Adventure Game:
   steam:
     id: 303800
 The Witcher IV:
-  id:
-    lutris: the-witcher-iv
+  alias: The Witcher 4
 "The Witches' Tea Party":
   installDir:
     "The Witches' Tea Party": {}
@@ -789525,6 +789692,13 @@ Tiny Fortress:
   id:
     steamExtra:
       - 4613880
+  installDir:
+    Tiny Fortress: {}
+  launch:
+    "<base>/Tiny Fortress.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 4352900
 Tiny Garden:
@@ -803646,6 +803820,18 @@ Traiteur:
             store: steam
   steam:
     id: 470170
+Traitors Gate:
+  files:
+    "<base>/TGStart.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/saved_games":
+      tags:
+        - save
+      when:
+        - os: windows
 "Traitors Gate 2: Cypher":
   files:
     "<base>/save":
@@ -830584,6 +830770,9 @@ Veer:
         - config
   steam:
     id: 405530
+Veera:
+  steam:
+    id: 5474400
 "Vega Motions: Project Unleashed":
   steam:
     id: 1172790
@@ -847055,6 +847244,9 @@ Warpzone Drifter:
             store: steam
   steam:
     id: 976120
+"Warrants: A Ready or Not Story":
+  steam:
+    id: 5669760
 Warrecs:
   id:
     steamExtra:
