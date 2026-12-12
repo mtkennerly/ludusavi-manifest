@@ -16190,6 +16190,9 @@ Armored Brigade:
     steam: true
   pageId: 204198
   steam: 3633410
+"Armored Core: Prisoner's Vigil":
+  pageId: 224088
+  steam: 4413800
 Armored Evolution:
   pageId: 80583
   steam: 778840
@@ -19229,6 +19232,16 @@ Attack on Titan 3:
   lutris: attack-on-titan-3
   pageId: 217295
   steam: 2916700
+  steamSide:
+    - 4659050
+    - 4659060
+    - 4659070
+    - 4659080
+    - 4766830
+    - 4766840
+    - 4766850
+    - 4766860
+    - 4766870
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}/KoeiTecmo/AOT3/{{P|uid}}/}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}/KoeiTecmo/AOT3/{{P|uid}}/}}"
@@ -21144,6 +21157,9 @@ Back 4 Blood:
     - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\924970\\}}"
     - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\WarnerBros.Interactive.e172091a-6630-4ff3-959f-830_ktmk1xygcecda\\SystemAppData\\wgs\\}}"
     - "{{Game data/saves|Epic Games Store|{{p|localappdata}}\\Back4Blood\\Epic\\Saved\\SaveGames\\}}"
+Back 4 Blood 2:
+  pageId: 224094
+  steam: 2411680
 "Back From The Other World, I Missed Love.":
   cloud:
     steam: true
@@ -67464,9 +67480,11 @@ Disturbing Forest:
 Dithered:
   pageId: 149281
   steam: 1116530
-Dithered (2026):
+Dithered (2027):
   lutris: dithered--1
   pageId: 217037
+  renamedFrom:
+    - Dithered (2026)
   steam: 4234320
 Divan Chronicles:
   pageId: 148707
@@ -75340,7 +75358,6 @@ EFMB:
 EFootball:
   cloud:
     steam: true
-  malformed: true
   pageId: 170186
   renamedFrom:
     - EFootball
@@ -75348,6 +75365,7 @@ EFootball:
     - EFootball 2023
     - EFootball 2024
     - EFootball 2025
+  steam: 1665460
   templates:
     - "{{Game data/config|Microsoft Store|{{P|userprofile\\Documents}}\\KONAMI\\eFootball\\MS}}"
     - "{{Game data/config|Steam|{{P|userprofile\\Documents}}\\KONAMI\\eFootball\\ST}}"
@@ -83141,6 +83159,8 @@ Exodus (2018):
   pageId: 137328
   steam: 904950
 Exodus (2027):
+  cloud:
+    steam: true
   lutris: exodus--5
   pageId: 209712
   renamedFrom:
@@ -83151,6 +83171,9 @@ Exodus (2027):
     - 5028970
     - 5028980
     - 5028990
+  templates:
+    - "{{Game data/config|Windows|%LOCALAPPDATA%\\Exodus (Demo)\\Saved\\Config\\Windows|<ref name=\"demo-path\">These paths apply to the demo; the full-release paths are not yet known.</ref>}}"
+    - "{{Game data/saves|Windows|%LOCALAPPDATA%\\Exodus (Demo)\\Saved\\SaveGames|<ref name=\"demo-path\" />}}"
 "Exodus Wars: Fractured Empire":
   pageId: 48829
   steam: 297270
@@ -89312,8 +89335,10 @@ Final Fantasy VIII Remastered:
     - "{{Game data/saves|Steam|{{P|userprofile\\Documents}}\\My Games\\FINAL FANTASY VIII Remastered\\Steam\\{{P|uid}}\\game_data\\user\\saves\\}}"
 Final Fantasy X/X-2 HD Remaster:
   cloud:
+    gog: true
     steam: true
     xbox: true
+  gog: 1647578165
   pageId: 32709
   steam: 359870
   templates:
@@ -89331,8 +89356,10 @@ Final Fantasy XI:
     - 230350
 "Final Fantasy XII: The Zodiac Age":
   cloud:
+    gog: true
     steam: true
     xbox: true
+  gog: 1103209100
   pageId: 80152
   steam: 595520
   templates:
@@ -101104,6 +101131,9 @@ Glow Ball - The Billiard Puzzle Game:
 Glow Chess:
   pageId: 104007
   steam: 908950
+Glow of Snowy Night:
+  pageId: 224083
+  steam: 3458320
 Glowfish:
   cloud:
     steam: true
@@ -175601,6 +175631,8 @@ Paranormal Teens:
   lutris: paranormasight-the-mermaids-curse
   pageId: 213487
   steam: 2701440
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\PARANORMASIGHT_2\\Steam\\{{p|uid}}\\save.bytes}}"
 "Paranormasight: The Seven Mysteries of Honjo":
   cloud:
     steam: true
@@ -184666,7 +184698,6 @@ Prisoner 518:
   pageId: 142050
   steam: 1121550
 "Prisoner of War: World War II":
-  malformed: true
   pageId: 177553
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\options.wiv}}"
@@ -272631,8 +272662,13 @@ Valor MMO:
   pageId: 223863
 Valor Mortis:
   cloud:
+    gog: true
     steam: true
     xbox: true
+  gog: 1331727871
+  gogSide:
+    - 1119880651
+    - 1666938132
   lutris: valor-mortis
   pageId: 207268
   steam: 2828710
@@ -281399,6 +281435,8 @@ Where Winds Meet:
 Where are My Pipes?:
   pageId: 132365
   steam: 1037000
+Where in Europe Is Carmen Sandiego?:
+  pageId: 224098
 Where in the U.S.A. Is Carmen Sandiego? (1996):
   pageId: 192557
 Where in the World Is Carmen Sandiego?:
@@ -285014,7 +285052,12 @@ World of Feudal:
   steam: 857570
 World of Final Fantasy:
   cloud:
+    gog: true
     steam: true
+  gog: 2021811156
+  gogSide:
+    - 1240636352
+    - 1462964436
   pageId: 75289
   steam: 552700
   templates:

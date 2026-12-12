@@ -50155,6 +50155,9 @@ Armored Brigade:
           - store: steam
   steam:
     id: 3633410
+"Armored Core: Prisoner's Vigil":
+  steam:
+    id: 4413800
 Armored Evolution:
   files:
     "<home>/AppData/LocalLow/Burst2Flame Entertainment/Armored Evolution/*.json":
@@ -59212,6 +59215,16 @@ Attack on Titan 3:
         - os: windows
   id:
     lutris: attack-on-titan-3
+    steamExtra:
+      - 4659050
+      - 4659060
+      - 4659070
+      - 4659080
+      - 4766830
+      - 4766840
+      - 4766850
+      - 4766860
+      - 4766870
   installDir:
     AOT3: {}
   launch:
@@ -65409,6 +65422,9 @@ Back 4 Blood:
     Back 4 Blood: {}
   steam:
     id: 924970
+Back 4 Blood 2:
+  steam:
+    id: 2411680
 "Back From The Other World, I Missed Love.":
   cloud:
     steam: true
@@ -207262,6 +207278,8 @@ Dithered:
   steam:
     id: 1116530
 Dithered (2026):
+  alias: Dithered (2027)
+Dithered (2027):
   id:
     lutris: dithered--1
   steam:
@@ -231551,6 +231569,14 @@ EFootball:
       when:
         - os: windows
           store: steam
+  installDir:
+    eFootball: {}
+  launch:
+    "<base>/eFootball/Binaries/Win64/eFootball.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 1665460
 EFootball 2022:
   alias: EFootball
 EFootball 2023:
@@ -255511,6 +255537,19 @@ Exodus (2018):
 Exodus (2026):
   alias: Exodus (2027)
 Exodus (2027):
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/Exodus (Demo)/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Exodus (Demo)/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: exodus--5
     steamExtra:
@@ -272974,6 +273013,7 @@ Final Fantasy VIII Remastered:
     id: 1026680
 Final Fantasy X/X-2 HD Remaster:
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/SQUARE ENIX/FINAL FANTASY X&X-2 HD Remaster":
@@ -272994,6 +273034,8 @@ Final Fantasy X/X-2 HD Remaster:
       when:
         - os: windows
           store: microsoft
+  gog:
+    id: 1647578165
   installDir:
     FINAL FANTASY FFX&FFX-2 HD Remaster: {}
   launch:
@@ -273028,6 +273070,7 @@ Final Fantasy XI:
     id: 230330
 "Final Fantasy XII: The Zodiac Age":
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/My Games/FINAL FANTASY XII THE ZODIAC AGE":
@@ -273043,6 +273086,8 @@ Final Fantasy XI:
       when:
         - os: windows
           store: microsoft
+  gog:
+    id: 1103209100
   installDir:
     FINAL FANTASY XII THE ZODIAC AGE: {}
   launch:
@@ -309640,6 +309685,15 @@ Glow Chess:
             store: steam
   steam:
     id: 908950
+Glow of Snowy Night:
+  installDir:
+    Glow of Snowy Night: {}
+  launch:
+    "<base>/Glow of Snowy Night.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 3458320
 Glowfish:
   cloud:
     steam: true
@@ -479660,8 +479714,19 @@ Mourning Inc.:
   steam:
     id: 1398170
 Mourning Tide:
+  files:
+    "<home>/AppData/LocalLow/Liquid Squid/Mourning Tide":
+      when:
+        - store: steam
   id:
     lutris: mourning-tide
+  installDir:
+    Mourning Tide: {}
+  launch:
+    "<base>/Mourning Tide.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2799050
 Mouse:
@@ -534786,9 +534851,11 @@ Paranormal Teens:
   cloud:
     steam: true
   files:
-    "<winDocuments>/My Games/PARANORMASIGHT_2/Steam/<storeUserId>/*.bytes":
+    "<winDocuments>/My Games/PARANORMASIGHT_2/Steam/<storeUserId>/save.bytes":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   id:
     lutris: paranormasight-the-mermaids-curse
   installDir:
@@ -828588,6 +828655,7 @@ Valor & Victory:
     id: 963870
 Valor Mortis:
   cloud:
+    gog: true
     steam: true
   files:
     "<winLocalAppData>/Packages/LyricalGamesLLC.ValorMortis_72fag5ekhk96y/SystemAppData/wgs":
@@ -828612,7 +828680,12 @@ Valor Mortis:
       when:
         - os: windows
           store: microsoft
+  gog:
+    id: 1331727871
   id:
+    gogExtra:
+      - 1119880651
+      - 1666938132
     lutris: valor-mortis
     steamExtra:
       - 4641840
@@ -865608,6 +865681,7 @@ World of Feudal:
     id: 857570
 World of Final Fantasy:
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/My Games/WOFF/<storeUserId>":
@@ -865620,6 +865694,12 @@ World of Final Fantasy:
         - save
       when:
         - os: windows
+  gog:
+    id: 2021811156
+  id:
+    gogExtra:
+      - 1240636352
+      - 1462964436
   installDir:
     WOFF: {}
   launch:

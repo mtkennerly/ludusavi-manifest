@@ -3786,6 +3786,7 @@
     koreana: "바이오쇼크 인피니트: 레거시 에디션"
     latam: "BioShock Infinite: Edición Legacy"
     schinese: 《生化奇兵：无限 传承版》
+    spanish: "BioShock Infinite: Legacy Edition"
     tchinese: 《生化奇兵：無限之城 傳承版》
     turkish: "BioShock Infinite: Legacy Sürümü"
 8880:
@@ -132096,6 +132097,7 @@
     koreana: "바이오쇼크: 레거시 에디션"
     latam: "BioShock: Edición Legacy"
     schinese: 《生化奇兵：传承版》
+    spanish: "BioShock: Legacy Edition"
     tchinese: 《生化奇兵：傳承版》
     turkish: "BioShock: Legacy Sürümü"
 409720:
@@ -132163,6 +132165,7 @@
     koreana: "바이오쇼크 2: 레거시 에디션"
     latam: "BioShock 2: Edición Legacy"
     schinese: 《生化奇兵2：传承版》
+    spanish: "BioShock 2: Legacy Edition"
     tchinese: 《生化奇兵2：傳承版》
     turkish: "BioShock 2: Legacy Sürümü"
 409730:
@@ -624540,6 +624543,9 @@
       type: default
   nameLocalized:
     english: SWOLLEN TO BURSTING UNTIL I AM DISAPPEARING ON PURPOSE
+2411680:
+  nameLocalized:
+    schinese: " 喋血复仇2"
 2411790: {}
 2412960:
   cloud:
@@ -639698,7 +639704,18 @@
     - config:
         oslist: linux
       executable: TheMagusCircle.x86_64
-2799050: {}
+2799050:
+  cloud:
+    saves:
+      - path: Liquid Squid/Mourning Tide/
+        pattern: "*"
+        recursive: true
+        root: WinAppDataLocalLow
+  installDir: Mourning Tide
+  launch:
+    - config:
+        oslist: windows
+      executable: Mourning Tide.exe
 2799350:
   cloud:
     saves:
@@ -656136,6 +656153,11 @@
       executable: editor/MantisEditor.exe
       type: editor
       workingdir: editor
+3458320:
+  installDir: Glow of Snowy Night
+  launch:
+    - executable: Glow of Snowy Night.exe
+      type: default
 3459100:
   cloud:
     saves:
@@ -667868,6 +667890,7 @@
       executable: METRO QUESTER OSAKA.exe
       type: default
 4407900: {}
+4413800: {}
 4414110:
   nameLocalized:
     brazilian: "WATERFUL: um pequeno construtor de oásis"
