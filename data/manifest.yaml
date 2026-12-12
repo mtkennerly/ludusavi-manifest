@@ -17978,6 +17978,9 @@ Ace Attorney Investigations Collection:
         - config
   steam:
     id: 2401970
+"Ace Attorney: Next Chapter":
+  steam:
+    id: 5785190
 "Ace Combat 7: Skies Unknown":
   cloud:
     steam: true
@@ -48811,6 +48814,12 @@ Arima:
             store: steam
   steam:
     id: 866140
+"Arisen Force: Vonimir":
+  id:
+    steamExtra:
+      - 3293680
+  steam:
+    id: 2359660
 "Arisen: Chronicles of Var'Nagal":
   files:
     "<home>/.config/unity3d/Maratus/ARISEN/*.dat":
@@ -106609,6 +106618,8 @@ Bright Memory:
         - os: windows
   gog:
     id: 1394309375
+  id:
+    lutris: bright-memory
   installDir:
     BrightMemory_EP1: {}
   steam:
@@ -106645,6 +106656,7 @@ Bright Memory:
       - 1779097696
       - 1873841175
       - 2096998203
+    lutris: bright-memory-infinite
     steamExtra:
       - 1409670
       - 1554690
@@ -137409,6 +137421,11 @@ Ciel Nosurge -Ushinawareta Hoshi e Sasagu Uta- DX:
     id: 1477480
 "Ciel Nosurge: Requiem for a Lost Star Deluxe":
   alias: "Ciel Nosurge: Requiem for a Lost Star DX"
+Cinder City:
+  id:
+    lutris: cinder-city
+  steam:
+    id: 4651830
 Cinderella Escape 2 Revenge:
   alias: Cinderella Escape!! Revenge
 Cinderella Escape!:
@@ -388081,6 +388098,8 @@ Judas:
 Judas (2023):
   alias: Judas (2027)
 Judas (2027):
+  id:
+    lutris: judas--1
   steam:
     id: 388860
 Judas (upcoming):
@@ -536621,6 +536640,11 @@ Path of Exile 2:
   installDir:
     Path of Exile 2: {}
   launch:
+    "<base>/PathOfExileClient.app":
+      - arguments: "--steam"
+        when:
+          - os: mac
+            store: steam
     "<base>/PathOfExileSteam.exe":
       - arguments: "--nopatch"
         when:
@@ -569187,6 +569211,9 @@ Puppet Story:
   steam:
     id: 631260
 Puppeteer:
+  id:
+    steamExtra:
+      - 4276860
   steam:
     id: 3537960
 PuppetsVR:
@@ -646861,10 +646888,12 @@ Shutter:
   steam:
     id: 359560
 Shutter Story:
-  cloud:
-    steam: true
+  gog:
+    id: 1732375232
   id:
     lutris: shutter-story
+    steamExtra:
+      - 4107750
   steam:
     id: 3798860
 Shuttle Siege:
@@ -759231,6 +759260,16 @@ The Legend of Excalipurr:
     gog: true
     steam: true
   files:
+    "<home>/AppData/Roaming/FALCOM/ED6":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/Roaming/FALCOM/ED6/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/Saved Games/FALCOM/ED6":
       tags:
         - save
@@ -789978,6 +790017,11 @@ Tiny Metal:
             store: steam
   steam:
     id: 1102100
+Tiny Misery:
+  id:
+    lutris: tiny-misery
+  steam:
+    id: 4344270
 Tiny Mortals VR:
   installDir:
     Tiny Mortals VR: {}
@@ -819983,6 +820027,8 @@ Undefeated (2019):
 "Undefeated: Genesis":
   id:
     lutris: undefeated-genesis
+    steamExtra:
+      - 4833720
   steam:
     id: 2088020
 Undefined:
@@ -839934,6 +839980,11 @@ WRC Generations:
         - save
       when:
         - store: steam
+    "<winDocuments>/My Games/WRCG/SAVEDATA":
+      tags:
+        - save
+      when:
+        - os: windows
     "<winDocuments>/My Games/WRCG/UserSettings.cfg":
       tags:
         - config

@@ -5646,6 +5646,9 @@ Ace Attorney Investigations Collection:
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\CAPCOM Co., Ltd\\GK12\\}}"
     - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\2401970\\}}"
+"Ace Attorney: Next Chapter":
+  pageId: 224107
+  steam: 5785190
 "Ace Combat 7: Skies Unknown":
   cloud:
     steam: true
@@ -15766,6 +15769,11 @@ Arima:
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\Arise\\Saved\\Config\\WindowsNoEditor}}"
     - "{{Game data/saves|Windows|{{P|appdata}}\\Arise\\Saved\\SaveGames}}"
+"Arisen Force: Vonimir":
+  pageId: 224117
+  steam: 2359660
+  steamSide:
+    - 3293680
 "Arisen: Chronicles of Var'Nagal":
   pageId: 142353
   renamedFrom:
@@ -34736,6 +34744,7 @@ Bright Memory:
     gog: true
     steam: true
   gog: 1394309375
+  lutris: bright-memory
   pageId: 125021
   steam: 955050
   templates:
@@ -34760,6 +34769,7 @@ Bright Memory:
     - 1779097696
     - 1873841175
     - 2096998203
+  lutris: bright-memory-infinite
   pageId: 157489
   steam: 1178830
   steamSide:
@@ -44652,6 +44662,10 @@ Ciel Fledge:
   steam: 1477480
   templates:
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\KoeiTecmo\\CielnosurgeDX\\SaveData\\data_sys.bin}}"
+Cinder City:
+  lutris: cinder-city
+  pageId: 224109
+  steam: 4651830
 Cinderella Dollhouse 2:
   pageId: 166682
 Cinderella Escape!:
@@ -126816,6 +126830,7 @@ Judas:
   pageId: 56760
   steam: 581820
 Judas (2027):
+  lutris: judas--1
   pageId: 183619
   renamedFrom:
     - Judas (2023)
@@ -186841,6 +186856,8 @@ Puppet Story:
 Puppeteer:
   pageId: 212442
   steam: 3537960
+  steamSide:
+    - 4276860
 PuppetsVR:
   pageId: 69711
   steam: 494040
@@ -212267,11 +212284,12 @@ Shutter:
   pageId: 48298
   steam: 359560
 Shutter Story:
-  cloud:
-    steam: true
+  gog: 1732375232
   lutris: shutter-story
   pageId: 210852
   steam: 3798860
+  steamSide:
+    - 4107750
 Shuttle Siege:
   pageId: 55803
   steam: 519020
@@ -248769,9 +248787,9 @@ The Legend of Excalipurr:
   pageId: 20609
   steam: 251150
   templates:
-    - "{{Game data/config|Windows|{{p|userprofile}}\\Saved Games\\FALCOM\\ED6\\config.ini}}"
+    - "{{Game data/config|Windows|{{p|userprofile}}\\Saved Games\\FALCOM\\ED6\\config.ini|{{p|userprofile}}\\AppData\\Roaming\\FALCOM\\ED6\\config.ini}}"
     - "{{Game data/config|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\251150\\remote\\config.ini}}"
-    - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\FALCOM\\ED6\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\FALCOM\\ED6\\|{{p|userprofile}}\\AppData\\Roaming\\FALCOM\\ED6\\}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\251150\\remote\\FC\\|{{p|steam}}\\userdata\\{{p|uid}}\\251150\\remote\\save\\}}"
 "The Legend of Heroes: Trails in the Sky SC":
   cloud:
@@ -258987,6 +259005,10 @@ Tiny Metal:
     steam: true
   pageId: 140532
   steam: 1102100
+Tiny Misery:
+  lutris: tiny-misery
+  pageId: 224113
+  steam: 4344270
 Tiny Mortals VR:
   pageId: 136389
   steam: 1061460
@@ -269640,6 +269662,8 @@ Undefeated (2019):
   lutris: undefeated-genesis
   pageId: 207167
   steam: 2088020
+  steamSide:
+    - 4833720
 Undefined:
   pageId: 122482
   steam: 661190
@@ -276406,6 +276430,7 @@ WRC Generations:
   steam: 1953520
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\Documents}}\\My Games\\WRCG\\UserSettings.cfg}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\Documents}}\\My Games\\WRCG\\SAVEDATA\\}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\1953520\\remote\\}}"
 WRC Powerslide:
   cloud:

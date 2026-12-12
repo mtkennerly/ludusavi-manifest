@@ -622111,6 +622111,11 @@
     koreana: "검은 신화: 오공"
     schinese: 黑神话：悟空
     tchinese: 黑神話：悟空
+2359660:
+  nameLocalized:
+    japanese: アリセンフォース：ヴォニミールの伝説
+    schinese: "崛起力量: 沃尼米尔"
+    tchinese: 崛起力量：沃尼米爾
 2360020:
   installDir: Kao the Kangaroo (2000 re-release)
   launch:
@@ -636287,6 +636292,11 @@
         oslist: windows
       description: Play Path of Exile
       executable: PathOfExileSteam.exe
+    - arguments: "--steam"
+      config:
+        oslist: macos
+      description: Play Path of Exile
+      executable: PathOfExileClient.app
 2695260:
   cloud:
     saves:
@@ -667268,6 +667278,7 @@
   launch:
     - arguments: "-game Goreagulation"
       executable: hl2.exe
+4344270: {}
 4346690:
   nameLocalized:
     english: "Genigods: Nezha"
@@ -668669,6 +668680,11 @@
   launch:
     - executable: windows/Farming Incremental But With Guns.exe
       type: default
+4651830:
+  nameLocalized:
+    japanese: シンダーシティ
+    koreana: 신더시티
+    tchinese: 餘燼重生之都
 4655000: {}
 4658830: {}
 4659620:
@@ -670258,5 +670274,8 @@
     ukrainian: Відьмак 4
 5669760: {}
 5685410: {}
+5785190:
+  nameLocalized:
+    japanese: 逆転裁判：新章
 34004563: {}
 3221903386: {}
