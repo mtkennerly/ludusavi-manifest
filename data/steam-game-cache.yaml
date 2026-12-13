@@ -7678,6 +7678,16 @@
     - config:
         oslist: linux
       executable: Osmos
+29500:
+  installDir: City of Heroes
+  launch:
+    - arguments: /InstallOrRun=CityOfHeroes
+      config:
+        oslist: windows
+      executable: "Installer\\NCWLauncherSetup.exe"
+    - config:
+        oslist: macos
+      executable: City of Heroes.app
 29520:
   installDir: Lineage
   launch:
@@ -586825,6 +586835,11 @@
         oslist: windows
       executable: Gamer 3.exe
       type: default
+1794000:
+  nameLocalized:
+    japanese: ルルイエの遺跡
+    schinese: 拉莱耶的重生
+    tchinese: 拉萊耶的重生
 1794680:
   cloud:
     saves:
@@ -652504,6 +652519,9 @@
       executable: runfort.CMD
   nameLocalized:
     russian: Боец спецназа ФСКН России
+3278930:
+  nameLocalized:
+    schinese: " 百战天虫：银河智战"
 3279780:
   installDir: Horizon Walker
   launch:
@@ -666176,8 +666194,11 @@
     schinese: 辐城：末日余生
 4184130:
   nameLocalized:
+    japanese: キツネの餃子
+    koreana: 폭시 덤플링
     schinese: 狐狸饺子
-    tchinese: 狐狸饺子
+    tchinese: 狐狸餃子
+    thai: เกี๊ยวจิ้งจอก
 4184360: {}
 4184400: {}
 4184420: {}
@@ -669241,6 +669262,7 @@
 4849120: {}
 4856150: {}
 4863030: {}
+4868890: {}
 4870460:
   cloud:
     saves:
@@ -669792,6 +669814,7 @@
   nameLocalized:
     russian: Звёздный меч
 5081550: {}
+5082580: {}
 5089020:
   installDir: Disco Ball Simulator 2000
   launch:

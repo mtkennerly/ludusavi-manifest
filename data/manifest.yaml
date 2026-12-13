@@ -139484,6 +139484,21 @@ City of God I - Prison Empire:
             store: steam
   steam:
     id: 466860
+City of Heroes:
+  installDir:
+    City of Heroes: {}
+  launch:
+    "<base>/City of Heroes.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Installer/NCWLauncherSetup.exe":
+      - arguments: /InstallOrRun=CityOfHeroes
+        when:
+          - os: windows
+            store: steam
+  steam:
+    id: 29500
 "City of Jade: Imperial Frontier":
   installDir:
     City Of Jade Imperial Frontier: {}
@@ -395417,6 +395432,12 @@ Keyboard Warrior:
             store: steam
   steam:
     id: 747120
+Keycap Keycap!:
+  id:
+    steamExtra:
+      - 5270560
+  steam:
+    id: 5082580
 Keyg:
   cloud:
     steam: true
@@ -592707,6 +592728,12 @@ Remnants of Naezith:
             store: steam
   steam:
     id: 590590
+"Remnants of R'lyeh":
+  id:
+    steamExtra:
+      - 1794010
+  steam:
+    id: 1794000
 Remnants of The Arcane:
   installDir:
     Remnants of The Arcane: {}
@@ -708272,6 +708299,12 @@ Super Hockey Ball:
     steam: true
   steam:
     id: 738950
+Super Hole:
+  id:
+    steamExtra:
+      - 4888610
+  steam:
+    id: 4868890
 "Super Hop 'N' Bop ULTRA":
   installDir:
     "Super Hop 'N' Bop ULTRA": {}
@@ -867559,6 +867592,9 @@ Worms World Party Remastered:
         - config
   steam:
     id: 270910
+"Worms: Galactic Tactics":
+  steam:
+    id: 3278930
 Wormster Dash:
   installDir:
     Wormster Dash: {}

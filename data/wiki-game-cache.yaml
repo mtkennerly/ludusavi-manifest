@@ -45400,6 +45400,9 @@ City of God I - Prison Empire:
     steam: true
   pageId: 58011
   steam: 466860
+City of Heroes:
+  pageId: 224123
+  steam: 29500
 "City of Jade: Imperial Frontier":
   pageId: 94768
   steam: 862650
@@ -129315,6 +129318,11 @@ Keyboard Sports - Saving QWERTY:
 Keyboard Warrior:
   pageId: 79826
   steam: 747120
+Keycap Keycap!:
+  pageId: 224133
+  steam: 5082580
+  steamSide:
+    - 5270560
 Keyg:
   cloud:
     steam: true
@@ -194433,6 +194441,11 @@ Remnants of Naezith:
     - "{{Game data/saves|Windows|{{p|game}}\\data\\user\\}}"
     - "{{Game data/saves|OS X|{{p|game}}/data/user/}}"
     - "{{Game data/saves|Linux|{{p|game}}/data/user/}}"
+"Remnants of R'lyeh":
+  pageId: 224131
+  steam: 1794000
+  steamSide:
+    - 1794010
 Remnants of The Arcane:
   pageId: 59814
   steam: 498390
@@ -232131,6 +232144,11 @@ Super Hockey Ball:
     steam: true
   pageId: 113108
   steam: 738950
+Super Hole:
+  pageId: 224136
+  steam: 4868890
+  steamSide:
+    - 4888610
 "Super Hop 'N' Bop ULTRA":
   pageId: 51734
   steam: 514930
@@ -285786,6 +285804,9 @@ Worms World Party Remastered:
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Team17DigitalLTD\\WormsWorldParty\\Options|{{p|hkcu}}\\Software\\Team17SoftwareLTD\\BankEditor}}"
     - "{{Game data/saves|Windows|{{p|game}}\\save\\WG.WWP|{{p|game}}\\User\\SavedLevels|{{p|game}}\\User\\Schemes}}"
+"Worms: Galactic Tactics":
+  pageId: 224125
+  steam: 3278930
 Wormster Dash:
   pageId: 113276
   steam: 818050
