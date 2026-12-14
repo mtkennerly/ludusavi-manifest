@@ -139485,6 +139485,12 @@ City of God I - Prison Empire:
   steam:
     id: 466860
 City of Heroes:
+  files:
+    "<base>/settings":
+      tags:
+        - config
+      when:
+        - os: windows
   installDir:
     City of Heroes: {}
   launch:
@@ -161460,6 +161466,7 @@ Creatures:
   id:
     gogExtra:
       - 1207658813
+    lutris: creatures
   installDir:
     Creatures The Albian Years: {}
   launch:
@@ -161481,6 +161488,7 @@ Creatures 2:
   id:
     gogExtra:
       - 1207658813
+    lutris: creatures-2
   installDir:
     Creatures The Albian Years: {}
   launch:
@@ -241737,6 +241745,7 @@ Empire Earth III:
   gog:
     id: 1207658859
   id:
+    lutris: empire-earth-iii
     steamExtra:
       - 63370
   installDir:
@@ -302245,6 +302254,12 @@ Gears of War 4:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/Microsoft.Pender/WarGame/Config":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData":
       tags:
         - config
@@ -302742,6 +302757,23 @@ GeminiArms:
             store: steam
   steam:
     id: 981450
+Geminism:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/CRAFTWORK/Geminism/Utage/SaveGeminismForeign":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Geminism: {}
+  launch:
+    "<base>/Geminism.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 1467780
 Gems:
   installDir:
     Gems: {}
@@ -363140,7 +363172,7 @@ I Misteri di Maggia:
   files:
     "<winDocuments>/Savegames/I Misteri di Maggia":
       tags:
-        - config
+        - save
       when:
         - os: windows
   installDir:
@@ -363150,6 +363182,10 @@ I Misteri di Maggia:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/VB and VBA Program Settings/Software/I Misteri di Maggia:
+      tags:
+        - config
   steam:
     id: 796400
 I Pay No Rent:
@@ -613338,6 +613374,40 @@ Rugby 20:
         workingDir: "<base>/Exe"
   steam:
     id: 846730
+Rugby 22:
+  files:
+    "<base>/Data/Save":
+      when:
+        - store: steam
+  id:
+    lutris: rugby-22
+  installDir:
+    Rugby 22: {}
+  launch:
+    "<base>/Exe/Rugby.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+        workingDir: "<base>/Exe"
+  steam:
+    id: 1475850
+Rugby 25:
+  files:
+    "<home>/Saved Games/Rugby 25/**/*.sav":
+      when:
+        - os: windows
+          store: steam
+  installDir:
+    Rugby 25: {}
+  launch:
+    "<base>/rugby24.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 2340870
 Rugby Challenge:
   id:
     lutris: rugby-challenge
@@ -646923,6 +646993,9 @@ Shutter Story:
       - 4107750
   steam:
     id: 3798860
+"Shuttered: The Lost Tape":
+  steam:
+    id: 3617710
 Shuttle Siege:
   files:
     "<winLocalAppData>/ShuttleSiege":
@@ -838342,10 +838415,14 @@ Volvox:
   steam:
     id: 392600
 "Volvy’s Adventure: Reslimed":
+  cloud:
+    steam: true
   files:
-    "<winLocalAppData>/Volvys_Adventure_6/default/*.onion":
+    "<winLocalAppData>/Volvys_Adventure_6/default":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     Volvy’s Adventure: {}
   launch:
@@ -852620,9 +852697,11 @@ Wells:
   cloud:
     steam: true
   files:
-    "<base>/package.nw/save/*.rmmzsave":
+    "<base>/package.nw/save":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     Wendy Quest: {}
   launch:
@@ -868572,9 +868651,8 @@ Wuthering Waves:
   installDir:
     Wuthering Waves: {}
   launch:
-    "<base>/Wuthering Waves.exe":
-      - arguments: "-krqlv=hd"
-        when:
+    "<base>/launcher.exe":
+      - when:
           - bit: 64
             os: windows
             store: steam

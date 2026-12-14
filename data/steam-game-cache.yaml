@@ -561508,6 +561508,19 @@
     italian: "Le Cronache di Myrtana: Archolos"
     polish: "Kroniki Myrtany: Archolos"
     russian: "Хроники Миртаны: Архолос"
+1467780:
+  cloud:
+    saves:
+      - path: CRAFTWORK/Geminism
+        pattern: "*"
+        recursive: true
+        root: WinAppDataLocalLow
+  installDir: Geminism
+  launch:
+    - executable: Geminism.exe
+  nameLocalized:
+    schinese: Geminism
+    tchinese: Geminism
 1467920:
   cloud:
     saves:
@@ -562047,6 +562060,27 @@
   installDir: RHYTHM SPROUT
   launch:
     - executable: Rhythm Sprout.exe
+1475850:
+  cloud:
+    saves:
+      - path: Data/Save
+        pattern: "*"
+        recursive: true
+        root: gameinstall
+  installDir: Rugby 22
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Exe/Rugby.exe
+      type: default
+      workingdir: Exe/
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Exe/ResolutionsOptions.exe
+      type: config
+      workingdir: exe/
 1475970:
   cloud:
     saves:
@@ -621245,6 +621279,22 @@
     sc_schinese: 青岚物语
     schinese: 青岚物语
     tchinese: 青嵐物語
+2340870:
+  cloud:
+    saves:
+      - path: Rugby 25
+        pattern: "*.sav"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinSavedGames
+  installDir: Rugby 25
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: rugby24.exe
+      type: default
 2340910:
   installDir: VDSC Battle Royal
   launch:
@@ -657220,10 +657270,16 @@
 3513350:
   installDir: Wuthering Waves
   launch:
-    - arguments: "-krqlv=hd"
-      config:
+    - config:
         osarch: "64"
         oslist: windows
+      executable: launcher.exe
+    - arguments: "-krqlv=hd"
+      config:
+        betakey: "fullpackage,internal"
+        osarch: "64"
+        oslist: windows
+      description: Play Wuthering Waves - fullpackage
       executable: Wuthering Waves.exe
 3515480:
   installDir: Etrange Overlord
@@ -659227,6 +659283,7 @@
         betakey: creator
       description: Clone서버 접속
       executable: "WIN64\\BSH.exe"
+3617710: {}
 3617830: {}
 3618850:
   cloud:

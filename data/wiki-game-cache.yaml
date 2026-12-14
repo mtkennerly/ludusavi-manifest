@@ -45403,6 +45403,8 @@ City of God I - Prison Empire:
 City of Heroes:
   pageId: 224123
   steam: 29500
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\settings\\}}"
 "City of Jade: Imperial Frontier":
   pageId: 94768
   steam: 862650
@@ -52457,6 +52459,7 @@ Creatures:
   gog: 1207662233
   gogSide:
     - 1207658813
+  lutris: creatures
   pageId: 1602
   steam: 1818340
   templates:
@@ -52465,6 +52468,7 @@ Creatures 2:
   gog: 1207662243
   gogSide:
     - 1207658813
+  lutris: creatures-2
   pageId: 1613
   steam: 1818340
   templates:
@@ -52474,6 +52478,8 @@ Creatures 3:
   lutris: creatures-3
   pageId: 22069
   steam: 1797350
+Creatures Adventures:
+  pageId: 224144
 Creatures Docking Station:
   gog: 1207658812
   pageId: 133078
@@ -52481,6 +52487,8 @@ Creatures Docking Station:
 Creatures Inc.:
   pageId: 122604
   steam: 967410
+Creatures Playground:
+  pageId: 224146
 Creatures Such as We:
   cloud:
     steam: true
@@ -78695,6 +78703,7 @@ Empire Earth II:
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Empire Earth II\\savegame_SP}}"
 Empire Earth III:
   gog: 1207658859
+  lutris: empire-earth-iii
   pageId: 9413
   steam: 254800
   steamSide:
@@ -98744,6 +98753,7 @@ Gears of War 4:
   pageId: 204190
   steam: 2523720
   templates:
+    - "{{Game data/config|Microsoft Store|{{p|localappdata}}\\Microsoft.Pender\\WarGame\\Config}}"
     - "{{Game data/config|Windows|{{p|localappdata}}\\Coalition\\WarGame\\Config}}"
     - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Packages\\Microsoft.Pender_8wekyb3d8bbwe\\SystemAppData}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Coalition\\WarGame\\SaveData}}"
@@ -98902,6 +98912,13 @@ Gemini Wars:
 GeminiArms:
   pageId: 130414
   steam: 981450
+Geminism:
+  cloud:
+    steam: true
+  pageId: 224151
+  steam: 1467780
+  templates:
+    - "{{Game data/saves|Windows|{{P|userprofile\\AppData\\LocalLow}}\\CRAFTWORK\\Geminism\\Utage\\SaveGeminismForeign\\}}"
 Gems:
   pageId: 74411
   steam: 732680
@@ -118740,7 +118757,8 @@ I Misteri di Maggia:
   pageId: 81994
   steam: 796400
   templates:
-    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Savegames\\I Misteri di Maggia\\}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\VB and VBA Program Settings\\Software\\I Misteri di Maggia\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Savegames\\I Misteri di Maggia\\}}"
 I Pay No Rent:
   pageId: 93740
   steam: 840860
@@ -137348,6 +137366,10 @@ Lexie the Takeover:
     steam: true
   pageId: 80699
   steam: 783400
+Lexispell:
+  cloud:
+    steam: true
+  pageId: 224157
 Lexus ISF Track Time:
   pageId: 134373
   templates:
@@ -160466,6 +160488,14 @@ NBA Live 2005:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\documents}}\\NBA LIVE 2005\\settings}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\documents}}\\NBA LIVE 2005}}"
+NBA Live 95:
+  pageId: 224166
+NBA Live 96:
+  pageId: 224162
+NBA Live 97:
+  pageId: 224161
+NBA Live 98:
+  pageId: 224159
 NBA Live 99:
   pageId: 195596
 NBA Playgrounds:
@@ -201375,6 +201405,13 @@ Rugby 2004:
   pageId: 97758
 Rugby 2005:
   pageId: 94969
+Rugby 22:
+  lutris: rugby-22
+  pageId: 224168
+  steam: 1475850
+Rugby 25:
+  pageId: 224170
+  steam: 2340870
 Rugby Challenge:
   lutris: rugby-challenge
   pageId: 120693
@@ -201442,6 +201479,8 @@ Rugby Union Team Manager 2017:
 Rugby World Cup 2015:
   pageId: 46550
   steam: 365750
+Rugby World Cup 95:
+  pageId: 224172
 Ruggnar:
   cloud:
     gog: true
@@ -212303,6 +212342,9 @@ Shutter Story:
   steam: 3798860
   steamSide:
     - 4107750
+"Shuttered: The Lost Tape":
+  pageId: 224139
+  steam: 3617710
 Shuttle Siege:
   pageId: 55803
   steam: 519020
@@ -260467,6 +260509,7 @@ Tomb Raider I–III Remastered:
     gog: true
   gog: 1900745791
   lutris: tomb-raider-underworld
+  malformed: true
   pageId: 3911
   steam: 8140
   templates:
@@ -275894,8 +275937,12 @@ Volvox:
   pageId: 45383
   steam: 392600
 "Volvy’s Adventure: Reslimed":
+  cloud:
+    steam: true
   pageId: 219823
   steam: 4523120
+  templates:
+    - "{{Game data/saves|Windows|{{P|localappdata}}\\Volvys_Adventure_6\\default\\}}"
 Vomitoreum:
   cloud:
     steam: true
@@ -280772,6 +280819,8 @@ Welltris:
     steam: true
   pageId: 222859
   steam: 3339970
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\package.nw\\save}}"
 Wenjia:
   cloud:
     xbox: true
