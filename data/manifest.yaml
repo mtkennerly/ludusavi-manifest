@@ -49271,6 +49271,22 @@ Arktrum:
             store: steam
   steam:
     id: 1180960
+"Arktwend: The Forgotten Realm":
+  files:
+    "<base>/Morrowind.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Bethesda Softworks/Morrowind:
+      tags:
+        - config
 Arlo The Rabbit:
   id:
     lutris: arlo-the-rabbit
@@ -587062,6 +587078,7 @@ Reanimal:
       - 1265251347
       - 1432983998
       - 1740138148
+      - 2102105696
       - 2106070936
     lutris: reanimal
     steamExtra:
@@ -587071,6 +587088,7 @@ Reanimal:
       - 4351720
       - 4430060
       - 4733900
+      - 4733910
   installDir:
     REANIMAL: {}
   launch:
@@ -625128,8 +625146,19 @@ Sanitarium:
   steam:
     id: 284050
 Sanitarium Enhanced:
+  files:
+    "<home>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<storeUserId>":
+      when:
+        - store: steam
   gog:
     id: 1517593592
+  installDir:
+    Sanitarium Enhanced: {}
+  launch:
+    "<base>/Sanitarium.exe":
+      - when:
+          - bit: 64
+            store: steam
   steam:
     id: 4980620
 Sanitarium Rush:
@@ -723261,6 +723290,9 @@ Tainted Fate:
     id: 858250
 Tainted Grail:
   alias: "Tainted Grail: Conquest"
+"Tainted Grail: A King Foretold":
+  steam:
+    id: 5636180
 "Tainted Grail: Conquest":
   cloud:
     gog: true
@@ -783524,9 +783556,12 @@ Thief Simulator:
   gog:
     id: 2020235723
   id:
+    lutris: thief-simulator
     steamExtra:
       - 1840650
       - 2518240
+      - 4835600
+      - 4874500
   installDir:
     Thief Simulator: {}
   launch:
@@ -783568,6 +783603,10 @@ Thief Simulator 2:
 Thief Simulator 3:
   cloud:
     steam: true
+  id:
+    lutris: thief-simulator-3
+    steamExtra:
+      - 5100440
   steam:
     id: 3223070
 Thief Simulator VR:

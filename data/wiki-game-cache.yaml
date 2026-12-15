@@ -15918,6 +15918,9 @@ Arktrum:
   steam: 1180960
 "Arktwend: The Forgotten Realm":
   pageId: 224005
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\Morrowind.ini|{{p|hklm}}\\SOFTWARE\\{{p|wow64}}\\Bethesda Softworks\\Morrowind}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Saves\\}}"
 Arlo The Rabbit:
   lutris: arlo-the-rabbit
   pageId: 94545
@@ -192635,6 +192638,7 @@ Reanimal:
     - 1265251347
     - 1432983998
     - 1740138148
+    - 2102105696
     - 2106070936
   lutris: reanimal
   pageId: 197182
@@ -192647,6 +192651,7 @@ Reanimal:
     - 4351720
     - 4430060
     - 4733900
+    - 4733910
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}\\Everholm\\Saved\\Config\\Windows}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}\\REANIMAL\\Saved\\SaveGames\\{{p|uid}}\\*.sav}}"
@@ -237069,6 +237074,11 @@ Taimumari:
 Tainted Fate:
   pageId: 94611
   steam: 858250
+"Tainted Grail: A King Foretold":
+  cloud:
+    xbox: true
+  pageId: 224206
+  steam: 5636180
 "Tainted Grail: Conquest":
   cloud:
     gog: true
@@ -256984,11 +256994,14 @@ Thief Simulator:
     gog: true
     steam: true
   gog: 2020235723
+  lutris: thief-simulator
   pageId: 70399
   steam: 704850
   steamSide:
     - 1840650
     - 2518240
+    - 4835600
+    - 4874500
   templates:
     - "{{Game data/config|Windows|{{P|HKCU}}\\Software\\Noble Muffins\\Thief Simulator}}"
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Noble Muffins\\Thief Simulator}}"
@@ -257005,8 +257018,11 @@ Thief Simulator 2:
 Thief Simulator 3:
   cloud:
     steam: true
+  lutris: thief-simulator-3
   pageId: 212374
   steam: 3223070
+  steamSide:
+    - 5100440
 Thief Simulator VR:
   pageId: 128617
   steam: 1019550
@@ -286015,6 +286031,8 @@ Wreckfest 2:
   steam: 1203190
   templates:
     - "{{Game data/saves|Windows|{{p|userprofile\\documents}}\\My Games\\WF2\\savegame\\}}"
+Wreckin Crew:
+  pageId: 224200
 "Wreckin' Ball Adventure":
   pageId: 124506
   steam: 746030

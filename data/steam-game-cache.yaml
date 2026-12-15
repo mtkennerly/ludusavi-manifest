@@ -552210,9 +552210,11 @@
             replace: GrapeOcean/BlackGeyser/data/saves
         root: WinAppDataLocalLow
         useInstead: MacAppSupport
-      - addPath: ".config/unity3d/GrapeOcean/BlackGeyser/data/saves"
-        os: Linux
+      - os: Linux
         osCompare: "="
+        pathTransforms:
+          - find: GrapeOcean/BlackGeyser/data/saves
+            replace: ".config/unity3d/GrapeOcean/BlackGeyser/data/saves"
         root: WinAppDataLocalLow
         useInstead: LinuxHome
   installDir: Black Geyser Couriers of Darkness
@@ -669632,7 +669634,18 @@
       description: Play Blaster! (Linux)
       executable: Start_BLASTER.sh
       type: default
-4980620: {}
+4980620:
+  cloud:
+    saves:
+      - path: "Ziggurat Interactive/Sanitarium/Steam/{Steam3AccountID}/"
+        pattern: "*"
+        root: WinAppDataLocalLow
+  installDir: Sanitarium Enhanced
+  launch:
+    - config:
+        osarch: "64"
+      executable: Sanitarium.exe
+      type: default
 4981370: {}
 4984870:
   cloud:
@@ -670413,6 +670426,7 @@
 5527800: {}
 5528520: {}
 5582480: {}
+5636180: {}
 5660540:
   nameLocalized:
     japanese: ウィッチャー４
