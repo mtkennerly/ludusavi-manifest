@@ -76780,6 +76780,15 @@ Eden*:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\minori\\eden (English edition)\\sysparams.txt}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\minori\\eden (English edition)\\}}"
+"Edenfall: Legacy of the First Wardens":
+  cloud:
+    steam: true
+  lutris: edenfall-legacy-of-the-first-wardens
+  pageId: 224186
+  steam: 2249060
+  templates:
+    - "{{Game data/config|Windows|{{P|localappdata}}\\Edenfall\\Saved\\Config\\Windows\\}}"
+    - "{{Game data/saves|Windows|{{P|localappdata}}\\Edenfall\\Saved\\SaveGames\\}}"
 "Edengate: The Edge of Life":
   cloud:
     steam: true
@@ -81967,6 +81976,8 @@ Evanescent Existence:
 Evasion:
   pageId: 75159
   steam: 683000
+Evasive Action:
+  pageId: 224176
 "Eve Zero: Ark of the Matter":
   pageId: 199477
 Eve of Destruction - REDUX:
@@ -93755,6 +93766,11 @@ Fossilized Wonders:
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\ShanghaiAlice\\th20\\th20.cfg}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\ShanghaiAlice\\th20\\scoreth20.dat|{{p|appdata}}\\ShanghaiAlice\\th20\\scoreth20bak.dat|{{p|appdata}}\\ShanghaiAlice\\th20\\replay\\|{{p|appdata}}\\ShanghaiAlice\\th20\\snapshot\\}}"
+Fostering Apocalypse:
+  cloud:
+    steam: true
+  pageId: 224192
+  steam: 1667490
 Foto Flash:
   pageId: 80579
   steam: 778610
@@ -180876,6 +180892,7 @@ Planet Driller:
   pageId: 42599
   steam: 492170
 Planet Explorers:
+  lutris: planet-explorers
   pageId: 10021
   steam: 237870
   templates:

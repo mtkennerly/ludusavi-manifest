@@ -536760,7 +536760,21 @@
   nameLocalized:
     schinese: 轩辕剑柒
     tchinese: 軒轅劍柒
-1249820: {}
+1249820:
+  installDir: Crush Zone Demolition Derby
+  launch:
+    - config:
+        osarch: "64"
+        oslist: windows
+      executable: Crush Zone Demolition Derby.exe
+      type: default
+    - config:
+        oslist: macos
+      executable: "CZDD.app\\Contents\\MacOS\\Crush Zone Demolition Derby"
+    - config:
+        osarch: "64"
+        oslist: linux
+      executable: Crush Zone Demolition Derby.x86_64
 1249970:
   installDir: TDUSC
   launch:
@@ -577378,6 +577392,33 @@
         oslist: windows
       executable: BeautifulMysticDefenders.exe
       type: default
+1667490:
+  cloud:
+    saves:
+      - path: Incisor Studios/Fostering Apocalypse/Saves
+        pattern: "*.json"
+        platforms:
+          - Windows
+        recursive: true
+        root: WinAppDataLocalLow
+    overrides:
+      - os: MacOS
+        osCompare: "="
+        pathTransforms:
+          - find: Incisor Studios/Fostering Apocalypse/Saves
+            replace: unity.IncisorStudios.FosteringApocalypse
+        root: WinAppDataLocalLow
+        useInstead: MacAppSupport
+  installDir: Fostering Apocalypse
+  launch:
+    - config:
+        oslist: windows
+      executable: Fostering Apocalypse.exe
+      type: default
+    - config:
+        oslist: macos
+      executable: "Fostering Apocalypse.app\\Contents\\MacOS\\Fostering Apocalypse"
+      type: default
 1668080:
   installDir: Flåklypa Grand Prix
   launch:
@@ -616982,6 +617023,30 @@
   installDir: Lovely Crush
   launch:
     - executable: Lovely Crush.exe
+2249060:
+  cloud:
+    saves:
+      - path: Edenfall/Saved/SaveGames/EDF/
+        pattern: "*.sav"
+        recursive: true
+        root: WinAppDataLocal
+    overrides:
+      - os: Linux
+        osCompare: "="
+        pathTransforms:
+          - find: Edenfall/Saved/SaveGames/EDF/
+            replace: /home/deck/.local/share/Steam/steamapps/compatdata/2249060/pfx/drive_c/users/steamuser/AppData/Local/
+        root: WinAppDataLocal
+        useInstead: LinuxHome
+  installDir: Edenfall
+  launch:
+    - executable: Edenfall.exe
+      type: default
+    - arguments: "-dx11"
+      config:
+        oslist: linux
+      executable: Edenfall.exe
+      type: default
 2249160:
   installDir: September 7th
   launch:
@@ -668628,7 +668693,12 @@
     schinese: 西瓜游戏
     spanish: Suika Game
     tchinese: 西瓜遊戲
-4573410: {}
+4573410:
+  installDir: Apple Picker
+  launch:
+    - config:
+        oslist: windows
+      executable: Apple Picker.exe
 4576490:
   installDir: Casualties Unknown
   launch:
