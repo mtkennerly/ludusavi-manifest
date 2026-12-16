@@ -68599,13 +68599,16 @@ Ballionaire:
   cloud:
     steam: true
   files:
-    "<home>/.local/share/godot/app_userdata/Ballionaire/*.cloud.sav":
+    "<winAppData>/Godot/app_userdata/ballionaire/*settings*.sav":
+      tags:
+        - config
       when:
-        - os: linux
-          store: steam
-    "<winAppData>/Godot/app_userdata/ballionaire/*.cloud.sav":
+        - os: windows
+    "<winAppData>/Godot/app_userdata/ballionaire/profile*.sav":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   id:
     lutris: ballionaire
   installDir:
@@ -272846,6 +272849,8 @@ Final Fantasy VII:
       tags:
         - config
 Final Fantasy VII (2012):
+  cloud:
+    steam: true
   files:
     "<winDocuments>/Square Enix/FINAL FANTASY VII Steam/ff7*.cfg":
       tags:
@@ -429602,6 +429607,11 @@ Lost Borderline:
             store: steam
   steam:
     id: 837280
+Lost Boys of Mottistone:
+  cloud:
+    steam: true
+  steam:
+    id: 4265090
 Lost Bros:
   installDir:
     Lost Bros: {}
@@ -449347,12 +449357,17 @@ Marvel Rivals:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.ini":
+    "<winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.json":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.ini":
+    "<winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.json":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Marvel/Saved/user_configs/{id}/navigation_red_dot":
       tags:
         - config
       when:
@@ -449379,7 +449394,7 @@ Marvel Rivals:
     id: 2767030
 Marvel Snap:
   files:
-    "<home>/AppData/LocalLow/Second Dinner/SNAP":
+    "<home>/AppData/LocalLow/Second Dinner/SNAP/Standalone":
       tags:
         - save
       when:
@@ -454761,6 +454776,12 @@ Medieval Dynasty:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/packages/ToplitzProductionsGmbH.MedievalDynasty_xk3erba5yp89y/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
   gog:
     id: 1224667888
   id:
@@ -682750,6 +682771,10 @@ Squad Z:
   steam:
     id: 784030
 Squadron 42:
+  cloud:
+    steam: true
+  id:
+    lutris: squadron-42
   steam:
     id: 4045720
 Squadron 51:
@@ -729529,6 +729554,8 @@ Tekken 7:
         - save
       when:
         - os: windows
+  id:
+    lutris: tekken-7
   installDir:
     TEKKEN 7: {}
   launch:
@@ -743868,6 +743895,26 @@ The Dark Heart of Uukrul:
 The Dark Inside Me:
   cloud:
     steam: true
+  files:
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 1/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 1/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: the-dark-inside-me
+    steamExtra:
+      - 858230
   installDir:
     The Dark Inside Me: {}
   launch:
@@ -743877,6 +743924,27 @@ The Dark Inside Me:
             store: steam
   steam:
     id: 345230
+"The Dark Inside Me: Chapter II":
+  files:
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 2/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 2/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: the-dark-inside-me-chapter-ii
+  steam:
+    id: 1263750
 The Dark Legions:
   installDir:
     The Dark Legions: {}
@@ -800865,6 +800933,9 @@ Toxic Bunny HD:
   steam:
     id: 305010
 Toxic Crusaders:
+  id:
+    steamExtra:
+      - 4117350
   steam:
     id: 2303850
 Toxic Plumbing:
@@ -829326,6 +829397,7 @@ Vampire Survivors:
       - 3451100
       - 3929770
       - 4781330
+      - 5241360
   installDir:
     Vampire Survivors: {}
   launch:

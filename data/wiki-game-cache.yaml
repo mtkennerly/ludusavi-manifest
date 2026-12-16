@@ -22211,6 +22211,9 @@ Ballionaire:
   lutris: ballionaire
   pageId: 209710
   steam: 2667120
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\Godot\\app_userdata\\ballionaire\\*settings*.sav}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\Godot\\app_userdata\\ballionaire\\profile*.sav}}"
 Ballista Legend:
   cloud:
     steam: true
@@ -89282,6 +89285,8 @@ Final Fantasy VII:
     - "{{Game data/config|Windows|{{p|hklm}}\\SOFTWARE\\{{p|wow64}}\\Square Soft, Inc.\\Final Fantasy VII\\1.00\\}}"
     - "{{Game data/saves|Windows|{{p|game}}\\save\\}}"
 Final Fantasy VII (2012):
+  cloud:
+    steam: true
   lutris: final-fantasy-vii
   pageId: 1938
   steam: 39140
@@ -140637,6 +140642,11 @@ Lost Bitcoin:
 Lost Borderline:
   pageId: 92899
   steam: 837280
+Lost Boys of Mottistone:
+  cloud:
+    steam: true
+  pageId: 224217
+  steam: 4265090
 Lost Bros:
   pageId: 44451
   steam: 434390
@@ -147021,7 +147031,7 @@ Marvel Rivals:
     - 4406010
     - 5554080
   templates:
-    - "{{Game data/config|Windows\n|{{P|localappdata}}\\Marvel\\Saved\\Config\\Windows\\GameUserSettings.ini\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\MarvelUserSetting.ini\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\{id}\\MarvelUserSetting.ini\n|{{P|localappdata}}\\MarvelRivals_Launcher\\meta_info\n}}"
+    - "{{Game data/config|Windows\n|{{P|localappdata}}\\Marvel\\Saved\\Config\\Windows\\GameUserSettings.ini\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\MarvelUserSetting.json\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\{id}\\MarvelUserSetting.json\n|{{P|localappdata}}\\Marvel\\Saved\\user_configs\\{id}\\navigation_red_dot\n|{{P|localappdata}}\\MarvelRivals_Launcher\\meta_info\n}}"
 Marvel Snap:
   lutris: marvel-snap
   pageId: 189156
@@ -147036,7 +147046,7 @@ Marvel Snap:
     - 4465190
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\SOFTWARE\\Second Dinner\\SNAP}}"
-    - "{{Game data/saves|Windows|{{p|localappdata}}\\Second Dinner\\SNAP\\|{{P|userprofile\\appdata\\locallow}}\\Second Dinner\\SNAP\\}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Second Dinner\\SNAP\\|{{P|userprofile\\appdata\\locallow}}\\Second Dinner\\SNAP\\Standalone\\}}"
 Marvel Trading Card Game:
   pageId: 208441
 "Marvel Tōkon: Fighting Souls":
@@ -148810,6 +148820,7 @@ Medieval Dynasty:
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}\\Medieval_Dynasty\\Saved\\Config\\WindowsNoEditor\\}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}\\Medieval_Dynasty\\Saved\\SaveGames\\}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\packages\\ToplitzProductionsGmbH.MedievalDynasty_xk3erba5yp89y\\SystemAppData\\wgs\\}}"
 Medieval Engineers:
   pageId: 23414
   steam: 333950
@@ -223823,6 +223834,9 @@ Squad Z:
   pageId: 104243
   steam: 784030
 Squadron 42:
+  cloud:
+    steam: true
+  lutris: squadron-42
   pageId: 189862
   steam: 4045720
 "Squadron: Sky Guardians":
@@ -228954,8 +228968,6 @@ Stranger Maidens Please Protect Me!:
     - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Volcanic Good Boy\\Stranger Maidens\\NaninovelData\\Saves\\Settings.json}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Volcanic Good Boy\\Stranger Maidens\\NaninovelData\\Saves\\GlobalSave.nson}}"
 Stranger Than Heaven:
-  cloud:
-    xbox: true
   lutris: stranger-than-heaven
   pageId: 215812
   steam: 4260840
@@ -239048,6 +239060,7 @@ Teeworlds:
 Tekken 7:
   cloud:
     steam: true
+  lutris: tekken-7
   pageId: 33384
   steam: 389730
   templates:
@@ -243691,8 +243704,21 @@ The Dark Heart of Uukrul:
 The Dark Inside Me:
   cloud:
     steam: true
+  lutris: the-dark-inside-me
   pageId: 93265
   steam: 345230
+  steamSide:
+    - 858230
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\config.ini|{{p|localappdata}}\\Blue Arc Studios\\The Dark Inside Me - Chapter 1\\config.ini}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Blue Arc Studios\\The Dark Inside Me - Chapter 1\\Savegames\\}}"
+"The Dark Inside Me: Chapter II":
+  lutris: the-dark-inside-me-chapter-ii
+  pageId: 224221
+  steam: 1263750
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\config.ini|{{p|localappdata}}\\Blue Arc Studios\\The Dark Inside Me - Chapter 2\\config.ini}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Blue Arc Studios\\The Dark Inside Me - Chapter 2\\Savegames\\}}"
 The Dark Legions:
   pageId: 42459
   steam: 492530
@@ -262769,6 +262795,8 @@ Toxic Bunny HD:
 Toxic Crusaders:
   pageId: 210289
   steam: 2303850
+  steamSide:
+    - 4117350
 Toxic Plumbing:
   pageId: 79870
   steam: 777050
@@ -272933,6 +272961,7 @@ Vampire Survivors:
     - 3451100
     - 3929770
     - 4781330
+    - 5241360
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\poncle\\Vampire Survivors}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\Vampire_Survivors\\saves}}"

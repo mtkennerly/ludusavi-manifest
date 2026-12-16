@@ -2086,6 +2086,7 @@
         oslist: windows
       executable: Civilization4.exe
 3910:
+  state: outdated
   installDir: "Sid Meier's Civilization III Complete"
   launch:
     - executable: "Conquests\\Civ3Conquests.exe"
@@ -3391,6 +3392,7 @@
   launch:
     - executable: dosbox.exe
 7670:
+  state: outdated
   installDir: Bioshock
   launch:
     - executable: "Builds\\Release\\bioshock.exe"
@@ -9614,6 +9616,7 @@
       executable: GlyphClient.exe
       type: option2
 39140:
+  state: outdated
   installDir: FINAL FANTASY VII
   launch:
     - config:
@@ -16331,6 +16334,7 @@
         oslist: macos
       executable: Scoregasm.app
 202530:
+  state: outdated
   installDir: Sonic the Hedgehog 4 EP 1
   launch:
     - arguments: "-QuickBoot"
@@ -30268,6 +30272,7 @@
       description: Launch
       executable: Startopia
 243060:
+  state: outdated
   installDir: Urban Chaos
   launch:
     - description: Launch
@@ -31094,6 +31099,7 @@
       executable: Skullgirls.x86_64-pc-linux-gnu
       type: option1
 245280:
+  state: outdated
   installDir: Enslaved
   launch:
     - arguments: "-NOSPLASH"
@@ -31103,6 +31109,7 @@
       executable: "Binaries\\Win32\\Enslaved.exe"
       workingdir: Binaries
 245300:
+  state: outdated
   installDir: Disney Epic Mickey 2
   launch:
     - config:
@@ -40417,6 +40424,7 @@
       executable: Binary/Game
       workingdir: Binary/
 263940:
+  state: outdated
   installDir: Red Baron
   launch:
     - arguments: "-conf \"..\\dosboxred1.conf\" -conf \"..\\dosboxred1_single.conf\" -noconsole -c exit"
@@ -50720,6 +50728,7 @@
       description: Eidolon Launcher
       executable: EIDOLON.app
 286160:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Tabletop Simulator/Saves
@@ -52011,6 +52020,7 @@
       executable: linux/main/Binary64/SSZ
       workingdir: linux/main/Binary64/
 288470:
+  state: outdated
   cloud:
     saves:
       - path: my games/FableHD
@@ -59745,6 +59755,7 @@
     - description: Launch
       executable: dehon.exe
 300970:
+  state: outdated
   installDir: Fiesta Online NA
   launch:
     - description: Fiesta Online
@@ -87177,6 +87188,7 @@
       description: Launch
       executable: AgentA.app
 345230:
+  state: outdated
   installDir: The Dark Inside Me
   launch:
     - config:
@@ -118322,7 +118334,8 @@
         oslist: windows
       executable: cats.exe
       type: none
-388860: {}
+388860:
+  state: outdated
 388870: {}
 388880:
   cloud:
@@ -118919,6 +118932,7 @@
       description: Launch
       executable: My Bones.exe
 389730:
+  state: outdated
   cloud:
     saves:
       - path: "TekkenGame/Saved/SaveGames/TEKKEN7/{Steam3AccountID}"
@@ -132124,6 +132138,7 @@
     tchinese: 《生化奇兵：傳承版》
     turkish: "BioShock: Legacy Sürümü"
 409720:
+  state: outdated
   cloud:
     saves:
       - path: BioshockHD/BioShock2/SaveGames
@@ -232710,6 +232725,7 @@
       type: vr
 595480: {}
 595500:
+  state: outdated
   cloud:
     saves:
       - path: GalaxyTrail/Freedom Planet 2
@@ -346379,6 +346395,7 @@
       executable: FleetStarFive.exe
       type: default
 813780:
+  state: outdated
   installDir: AoE2DE
   launch:
     - config:
@@ -404826,6 +404843,7 @@
       type: default
 933090: {}
 933110:
+  state: outdated
   installDir: AoE3DE
   launch:
     - config:
@@ -443070,6 +443088,7 @@
   nameLocalized:
     russian: Темная сторона
 1017900:
+  state: outdated
   installDir: AoEDE
   launch:
     - config:
@@ -444357,7 +444376,8 @@
         oslist: macos
       executable: Wrecked Mac.app
       type: default
-1020670: {}
+1020670:
+  state: outdated
 1020730:
   cloud:
     saves:
@@ -448572,6 +448592,7 @@
       type: vr
 1030280: {}
 1030300:
+  state: outdated
   cloud:
     saves:
       - path: "Team Cherry/Hollow Knight Silksong/{Steam3AccountID}"
@@ -495538,6 +495559,7 @@
     german: Industrie Gigant 4.0
     schinese: 工业巨擘 - Industry Giant 4.0
 1129580:
+  state: outdated
   cloud:
     saves:
       - path: "Medieval_Dynasty\\Saved\\SaveGames"
@@ -498053,6 +498075,7 @@
     schinese: 空战猎鹰
     tchinese: 空戰獵鷹
 1135300:
+  state: outdated
   cloud:
     saves:
       - path: KingsBounty2/Saved/SaveGames
@@ -535020,6 +535043,7 @@
     schinese: 魔界战记DISGAEA４Return
     tchinese: 魔界戰記DISGAEA４ Return
 1234430:
+  state: outdated
   cloud:
     saves:
       - path: AdInfinitum/Saved/SaveGames
@@ -538693,6 +538717,8 @@
         oslist: windows
       executable: SeekGirlFogOne.exe
       type: default
+1263750:
+  state: outdated
 1263850:
   cloud:
     saves:
@@ -561480,6 +561506,7 @@
     schinese: 九十六号公路
     tchinese: 九十六號公路
 1466860:
+  state: outdated
   installDir: Age of Empires IV
   launch:
     - config:
@@ -573041,6 +573068,7 @@
     english: Sunny Cafe
     koreana: 써니 카페 Sunny Cafe
 1611430:
+  state: outdated
   cloud:
     saves:
       - path: TBC/Saved/SaveGames/
@@ -585929,6 +585957,7 @@
     schinese: 灵魂骇客2
     tchinese: 靈魂駭客2
 1778820:
+  state: outdated
   cloud:
     saves:
       - path: "TEKKEN 8/Saved/SaveGames/{64BitSteamID}"
@@ -586944,6 +586973,7 @@
     schinese: 拉莱耶的重生
     tchinese: 拉萊耶的重生
 1794680:
+  state: outdated
   cloud:
     saves:
       - path: resources/app/.webpack/renderer/
@@ -597302,6 +597332,7 @@
       type: option3
       workingdir: Midnight/Binaries/Win64
 1934680:
+  state: outdated
   installDir: Age of Mythology Retold
   launch:
     - config:
@@ -601304,6 +601335,7 @@
       executable: khnum_Shipping_Steam_x64.exe
       type: default
 1997040:
+  state: outdated
   installDir: MARVEL SNAP
   launch:
     - config:
@@ -619529,7 +619561,8 @@
   nameLocalized:
     schinese: 小小贴纸铺
     tchinese: 小小貼紙鋪
-2303850: {}
+2303850:
+  state: outdated
 2304440:
   cloud:
     saves:
@@ -634994,6 +635027,7 @@
     schinese: 剑魂
     tchinese: 劍魂
 2658450:
+  state: outdated
   cloud:
     saves:
       - path: lollipop/Saved/SaveGames
@@ -635352,6 +635386,7 @@
     russian: Building Relationships Построй свою любовь
     schinese: 美好家缘
 2667120:
+  state: outdated
   cloud:
     saves:
       - path: Godot/app_userdata/ballionaire
@@ -638553,6 +638588,7 @@
     - executable: Bloodshed.exe
       type: default
 2747660:
+  state: outdated
   installDir: Zombie Assault
   launch:
     - config:
@@ -639043,6 +639079,7 @@
         oslist: windows
       executable: Leaden_Sky-Nightmares.exe
 2767030:
+  state: outdated
   installDir: MarvelRivals
   launch:
     - config:
@@ -647459,6 +647496,7 @@
     japanese: Instinct インスティンクト
     russian: Инстинкт
 3061930:
+  state: outdated
   nameLocalized:
     schinese: CLUTCH 离合：红线
 3062610:
@@ -665110,7 +665148,8 @@
   launch:
     - executable: TheLastElixir.exe
       type: default
-4045720: {}
+4045720:
+  state: outdated
 4047270:
   cloud:
     saves:
@@ -666074,6 +666113,7 @@
 4148910: {}
 4149610: {}
 4150720:
+  state: outdated
   cloud:
     saves:
       - path: "AllianceArts\\PUKEY_GODDESS_SHOT_TRICK\\"
@@ -666752,7 +666792,8 @@
       type: default
   nameLocalized:
     japanese: むちむちポーク！＆ピンクスゥイーツ Boosted
-4231510: {}
+4231510:
+  state: outdated
 4231820:
   cloud:
     saves:
@@ -666988,7 +667029,8 @@
       description: Runes Card
       executable: CODES.BAT
 4259930: {}
-4260840: {}
+4260840:
+  state: outdated
 4262410:
   cloud:
     saves:
@@ -667057,6 +667099,8 @@
         oslist: windows
       executable: "Vampire's Fall 2.exe"
       type: default
+4265090:
+  state: outdated
 4266320:
   nameLocalized:
     japanese: インジャスティス™ 3
@@ -667772,6 +667816,7 @@
       executable: "FEED IT.app\\Contents\\MacOS\\FEED IT"
       type: default
 4372990:
+  state: outdated
   nameLocalized:
     english: EVO Card
     japanese: 最狂進化 EVOカード
