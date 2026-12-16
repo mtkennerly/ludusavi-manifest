@@ -4514,6 +4514,7 @@
   launch:
     - executable: compassw32.exe
 10460:
+  state: outdated
   installDir: The Club
   launch:
     - executable: launcher.exe
@@ -5174,6 +5175,7 @@
   launch:
     - executable: PrinceOfPersia.exe
 13510:
+  state: outdated
   installDir: Ghost Recon Advanced Warfighter 2
   launch:
     - executable: graw2.exe
@@ -5228,6 +5230,7 @@
     - arguments: "-uplay_steam_mode"
       executable: PrinceOfPersia.EXE
 13640:
+  state: outdated
   installDir: Ghost Recon Advanced Warfighter
   launch:
     - executable: graw.exe
@@ -16811,6 +16814,7 @@
       executable: "Max Payne 3\\PlayMaxPayne3.exe"
       type: none
 204120:
+  state: outdated
   installDir: LEGO Harry Potter Years 5-7
   launch:
     - executable: harry2.exe
@@ -19738,6 +19742,7 @@
       executable: ASMLauncher.exe
       workingdir: ""
 212630:
+  state: outdated
   installDir: "Tom Clancy's Ghost Recon Future Soldier"
   launch:
     - arguments: "-uplay_steam_mode"
@@ -19852,6 +19857,7 @@
   launch:
     - executable: "binaries\\TFOC.exe"
 213330:
+  state: outdated
   cloud:
     saves:
       - path: Warner Bros. Interactive Entertainment/LEGO Batman 2/SavedGames
@@ -20152,6 +20158,7 @@
       description: Launch
       executable: AlienIsolation.sh
 214510:
+  state: outdated
   installDir: LEGO Lord of the Rings
   launch:
     - description: Launch
@@ -25960,6 +25967,7 @@
       description: Play game
       executable: runme.sh
 232090:
+  state: outdated
   installDir: killingfloor2
   launch:
     - config:
@@ -30506,7 +30514,8 @@
       executable: Bin64/GGDedicatedServerLauncher.exe
       type: none
       workingdir: Bin64
-243870: {}
+243870:
+  state: outdated
 243930:
   cloud:
     saves:
@@ -49618,6 +49627,7 @@
       executable: "ScummVM_Linux\\launch_freddimazemadness.sh"
       workingdir: "ScummVM_Linux\\"
 284050:
+  state: outdated
   installDir: Sanitarium
   launch:
     - config:
@@ -50247,6 +50257,7 @@
     - description: Launch
       executable: BPACW.exe
 285160:
+  state: outdated
   installDir: LEGO - The Hobbit
   launch:
     - config:
@@ -78538,6 +78549,7 @@
       description: Launch
       executable: nekopara_vol1.exe
 333640:
+  state: outdated
   cloud:
     saves:
       - path: Freehold Games/CavesOfQud/Synced
@@ -132024,6 +132036,7 @@
       executable: PinkHeaven.app/Contents/MacOS/PinkHeaven
       workingdir: PinkHeaven.app/Contents/MacOS/
 409710:
+  state: outdated
   cloud:
     saves:
       - path: BioshockHD/BioShock/SaveGames
@@ -134342,6 +134355,7 @@
       type: default
 413120: {}
 413150:
+  state: outdated
   cloud:
     saves:
       - path: StardewValley/Saves
@@ -161594,6 +161608,7 @@
       executable: steep.exe
       type: default
 460930:
+  state: outdated
   installDir: Wildlands
   launch:
     - arguments: "-uplay_steam_mode"
@@ -230387,6 +230402,7 @@
       executable: Pixel Stories of Dungeon.exe
       type: default
 590830:
+  state: outdated
   cloud:
     saves:
       - path: config/convar
@@ -356493,6 +356509,7 @@
       executable: Nameless.exe
       type: none
 834450:
+  state: outdated
   installDir: Roarr!
   launch:
     - config:
@@ -363281,6 +363298,7 @@
     - executable: SLT.exe
       type: none
 847370:
+  state: outdated
   cloud:
     saves:
       - path: "Sunset/Saves/{Steam3AccountID}"
@@ -477156,6 +477174,7 @@
       executable: Put In Run Out.exe
       type: default
 1091500:
+  state: outdated
   cloud:
     saves:
       - path: CD Projekt Red/Cyberpunk 2077
@@ -535506,6 +535525,7 @@
     - executable: FLOWERS.exe
       type: none
 1238810:
+  state: outdated
   installDir: Battlefield V
   launch:
     - executable: "steam2ea://launchgame/1238810?platform=steam&theme=bfv"
@@ -535513,6 +535533,7 @@
     schinese: 战地风云 5
     tchinese: 戰地風雲 5
 1238820:
+  state: outdated
   installDir: Battlefield 3
   launch:
     - executable: "steam2ea://launchgame/1238820?platform=steam&theme=bf3"
@@ -541957,6 +541978,7 @@
       executable: "System\\MissionBiotech.exe"
       type: default
 1286830:
+  state: outdated
   installDir: Star Wars - The Old Republic
   launch:
     - config:
@@ -547284,6 +547306,7 @@
     spanish: Trae a papá a casa
     tchinese: 扶老豆回家
 1332720:
+  state: outdated
   cloud:
     saves:
       - path: CookieDev/Thief Simulator 2/
@@ -548784,6 +548807,7 @@
       type: default
       workingdir: bin/osx/
 1343400:
+  state: outdated
   installDir: RuneScape
   launch:
     - config:
@@ -552197,6 +552221,7 @@
       executable: darkdeity.exe
       type: default
 1374930:
+  state: outdated
   cloud:
     saves:
       - path: GrapeOcean/BlackGeyser/data/saves
@@ -572014,6 +572039,7 @@
     schinese: 多重人生
     tchinese: 多重人生
 1601580:
+  state: outdated
   cloud:
     saves:
       - path: 11bitstudios/Frostpunk2/Steam/Saved/SaveGames
@@ -605951,6 +605977,7 @@
   nameLocalized:
     schinese: 暗区突围：无限
 2073850:
+  state: outdated
   installDir: The Finals
   launch:
     - config:
@@ -616011,6 +616038,7 @@
     - executable: MagicalDelicacy.exe
       type: default
 2231380:
+  state: outdated
   installDir: Ghost Recon Breakpoint
   launch:
     - arguments: "-uplay_steam_mode"
@@ -651570,7 +651598,8 @@
     turkish: EA SPORTS™ Madden NFL 26
     ukrainian: EA SPORTS™ Madden NFL 26
 3230430: {}
-3230960: {}
+3230960:
+  state: outdated
 3230990:
   cloud:
     saves:
@@ -659746,6 +659775,7 @@
       executable: DFDT.exe
       type: default
 3639070:
+  state: outdated
   cloud:
     saves:
       - path: AttritoM7 Productions/Blackwood
@@ -662549,6 +662579,7 @@
     schinese: 你懂的钻头 You Know The Drill
     tchinese: 你懂的钻头 You Know The Drill
 3837340:
+  state: outdated
   cloud:
     saves:
       - path: "FINAL FANTASY VII Steam Edition/{64BitSteamID}"
@@ -669635,6 +669666,7 @@
       executable: Start_BLASTER.sh
       type: default
 4980620:
+  state: outdated
   cloud:
     saves:
       - path: "Ziggurat Interactive/Sanitarium/Steam/{Steam3AccountID}/"
@@ -670426,7 +670458,8 @@
 5527800: {}
 5528520: {}
 5582480: {}
-5636180: {}
+5636180:
+  state: outdated
 5660540:
   nameLocalized:
     japanese: ウィッチャー４

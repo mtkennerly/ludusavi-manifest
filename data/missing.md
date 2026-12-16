@@ -26007,7 +26007,6 @@
 * [Strawberry Magic](https://www.pcgamingwiki.com/wiki/?curid=177113)
 * [Strawberry Shortcake and Her Berry Best Friends](https://www.pcgamingwiki.com/wiki/?curid=166218)
 * [Strawberry Shortcake: Amazing Cookie Party](https://www.pcgamingwiki.com/wiki/?curid=166221)
-* [Strawberry Shortcake: The Sweet Dreams Game](https://www.pcgamingwiki.com/wiki/?curid=198949)
 * [Strawhart](https://www.pcgamingwiki.com/wiki/?curid=151123)
 * [Stray Blade](https://www.pcgamingwiki.com/wiki/?curid=170988)
 * [Stray Dog: Nobody Cares](https://www.pcgamingwiki.com/wiki/?curid=219671)

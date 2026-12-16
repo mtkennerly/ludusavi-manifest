@@ -27895,7 +27895,7 @@ BioShock Infinite:
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\BioShock Infinite\\XGame\\SaveData}}"
     - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/8870/}}"
     - "{{Game data/saves|Epic Games Launcher|{{p|userprofile\\Documents}}\\My Games\\BioShock Infinite Epic\\XGame\\SaveData}}"
-BioShock Remastered:
+"BioShock: Legacy Edition":
   cloud:
     discord: true
     gog: true
@@ -27903,6 +27903,8 @@ BioShock Remastered:
   gog: 1269268081
   lutris: bioshock-remastered
   pageId: 35048
+  renamedFrom:
+    - BioShock Remastered
   steam: 409710
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\BioshockHD\\Bioshock\\*.ini}}"
@@ -28637,6 +28639,7 @@ Black Forest:
 "Black Geyser: Couriers of Darkness":
   cloud:
     gog: true
+    steam: true
   gog: 1342464301
   pageId: 170042
   steam: 1374930
@@ -41599,11 +41602,11 @@ Caves of Qud:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Freehold Games\\CavesOfQud\\PlayerOptions.json}}"
     - "{{Game data/config|Steam|{{p|userprofile}}\\AppData\\LocalLow\\Freehold Games\\CavesOfQud\\Local\\PlayerOptions.json|{{p|xdgconfighome}}/unity3d/Freehold Games/CavesOfQud/Local/PlayerOptions.json}}"
-    - "{{Game data/config|OS X|{{p|osxhome}}/Library/Application Support/com.FreeholdGames.CavesOfQud/PlayerOptions.json}}"
+    - "{{Game data/config|OS X|{{p|osxhome}}/Library/Application Support/com.FreeholdGames.CavesOfQud/Local/PlayerOptions.json}}"
     - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Freehold Games/CavesOfQud/PlayerOptions.json}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Freehold Games\\CavesOfQud\\Saves\\}}"
     - "{{Game data/saves|Steam|{{p|userprofile}}\\AppData\\LocalLow\\Freehold Games\\CavesOfQud\\Synced\\Saves\\|{{p|xdgconfighome}}/unity3d/Freehold Games/CavesOfQud/Synced/Saves/}}"
-    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/com.FreeholdGames.CavesOfQud/Saves/}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/com.FreeholdGames.CavesOfQud/Synced/Saves/}}"
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/Freehold Games/CavesOfQud/Saves/}}"
 Caves!:
   pageId: 69502
@@ -205277,7 +205280,11 @@ Sanitarium:
     - "{{Game data/saves|Windows|{{P|game}}\\SAVES\\}}"
     - "{{Game data/saves|Steam|{{P|appdata}}\\DotEmu\\Sanitarium\\SAVES\\{{LocalizedPath|EN}}\\|{{P|steam}}\\userdata\\{{P|uid}}\\284050\\remote\\{{LocalizedPath|EN}}\\}}"
 Sanitarium Enhanced:
-  gog: 1517593592
+  cloud:
+    gog: true
+    steam: true
+  gogSide:
+    - 1904413710
   pageId: 219767
   steam: 4980620
 Sanitarium Rush:
@@ -229171,6 +229178,9 @@ Strawberry Shortcake and Her Berry Best Friends:
   pageId: 166221
 "Strawberry Shortcake: The Sweet Dreams Game":
   pageId: 198949
+  templates:
+    - "{{Game data/config|Windows|{{P|game}}\\general.cfg}}"
+    - "{{Game data/saves|Windows|{{P|game}}}}"
 Strawberry Vinegar:
   pageId: 33628
   steam: 407340
@@ -237077,6 +237087,7 @@ Tainted Fate:
 "Tainted Grail: A King Foretold":
   cloud:
     xbox: true
+  gog: 1998038420
   pageId: 224206
   steam: 5636180
 "Tainted Grail: Conquest":
@@ -245427,7 +245438,7 @@ The Finals:
   pageId: 181915
   steam: 2073850
   templates:
-    - "{{Game data/config|Windows|{{p|localappdata}}\\Discovery\\Saved{{Note|Microsoft Store and Steam versions}} | {{p|localappdata}}\\Discovery_Entrophy\\Saved{{Note|Tencent server version}} }}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\Discovery\\Saved\\Config\\WindowsClient\\|{{p|localappdata}}\\Discovery\\Saved\\SaveGames\\|{{p|localappdata}}\\Discovery_Entrophy\\Saved\\Config\\WindowsClient\\|{{p|localappdata}}\\Discovery_Entrophy\\Saved\\SaveGames\\}}"
 The Finnish Virtual Art Gallery:
   pageId: 121521
   steam: 745450
@@ -257009,9 +257020,11 @@ Thief Simulator:
 Thief Simulator 2:
   cloud:
     steam: true
+  lutris: thief-simulator-2
   pageId: 190867
   steam: 1332720
   steamSide:
+    - 2272420
     - 3027860
   templates:
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\CookieDev\\Thief Simulator 2\\}}"
@@ -260057,6 +260070,7 @@ Tom & Jerry:
 "Tom Clancy's Ghost Recon Breakpoint":
   cloud:
     uplay: true
+  lutris: ghost-recon-breakpoint
   pageId: 136144
   steam: 2231380
   steamSide:
@@ -260068,6 +260082,7 @@ Tom & Jerry:
 "Tom Clancy's Ghost Recon Frontline":
   pageId: 172059
 "Tom Clancy's Ghost Recon Phantoms":
+  lutris: tom-clancys-ghost-recon-phantoms-eu
   pageId: 4907
   steam: 243870
   steamSide:

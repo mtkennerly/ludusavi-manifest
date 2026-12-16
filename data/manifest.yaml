@@ -85271,6 +85271,8 @@ BioShock Infinite:
   steam:
     id: 8870
 BioShock Remastered:
+  alias: "BioShock: Legacy Edition"
+"BioShock: Legacy Edition":
   cloud:
     gog: true
     steam: true
@@ -87548,6 +87550,7 @@ Black Forest:
 "Black Geyser: Couriers of Darkness":
   cloud:
     gog: true
+    steam: true
   files:
     "<home>/.config/unity3d/GrapeOcean/BlackGeyser/data":
       tags:
@@ -127383,12 +127386,12 @@ Caves of Qud:
       when:
         - os: windows
           store: steam
-    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/PlayerOptions.json":
+    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Local/PlayerOptions.json":
       tags:
         - config
       when:
         - os: mac
-    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Saves":
+    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Synced/Saves":
       tags:
         - save
       when:
@@ -625146,12 +625149,16 @@ Sanitarium:
   steam:
     id: 284050
 Sanitarium Enhanced:
+  cloud:
+    gog: true
+    steam: true
   files:
     "<home>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<storeUserId>":
       when:
         - store: steam
-  gog:
-    id: 1517593592
+  id:
+    gogExtra:
+      - 1904413710
   installDir:
     Sanitarium Enhanced: {}
   launch:
@@ -698724,6 +698731,13 @@ Stratoscape:
             store: steam
   steam:
     id: 355490
+"Strawberry Shortcake: The Sweet Dreams Game":
+  files:
+    "<base>/general.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
 Strawberry Vinegar:
   files:
     "<base>/game/saves":
@@ -723291,6 +723305,8 @@ Tainted Fate:
 Tainted Grail:
   alias: "Tainted Grail: Conquest"
 "Tainted Grail: A King Foretold":
+  gog:
+    id: 1998038420
   steam:
     id: 5636180
 "Tainted Grail: Conquest":
@@ -749053,12 +749069,22 @@ The Final Take:
     id: 400510
 The Finals:
   files:
-    "<winLocalAppData>/Discovery/Saved":
+    "<winLocalAppData>/Discovery/Saved/Config/WindowsClient":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Discovery_Entrophy/Saved":
+    "<winLocalAppData>/Discovery/Saved/SaveGames":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Discovery_Entrophy/Saved/Config/WindowsClient":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Discovery_Entrophy/Saved/SaveGames":
       tags:
         - config
       when:
@@ -783590,7 +783616,9 @@ Thief Simulator 2:
       when:
         - os: windows
   id:
+    lutris: thief-simulator-2
     steamExtra:
+      - 2272420
       - 3027860
   installDir:
     Thief Simulator 2: {}
@@ -793248,6 +793276,7 @@ Toltec and the mysteries of the Secret Island:
       when:
         - os: windows
   id:
+    lutris: ghost-recon-breakpoint
     steamExtra:
       - 2231410
   installDir:
@@ -793277,6 +793306,7 @@ Toltec and the mysteries of the Secret Island:
       when:
         - os: windows
   id:
+    lutris: tom-clancys-ghost-recon-phantoms-eu
     steamExtra:
       - 272350
   steam:
