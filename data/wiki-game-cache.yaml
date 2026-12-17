@@ -5035,6 +5035,9 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! - A Reckless Disregard for Gravity:
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\AaaaaRecklessDisregard\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\AaaaaRecklessDisregard\\}}"
+AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
+  pageId: 224226
+  steam: 1372460
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
   pageId: 9654
   steam: 15560
@@ -21492,6 +21495,8 @@ Bad Ass Babes:
 Bad Billy 2D VR:
   pageId: 127997
   steam: 1026210
+Bad Blood:
+  pageId: 224229
 Bad Bots:
   pageId: 40622
   steam: 235070
@@ -68258,6 +68263,7 @@ Doki Doki Gravity Dive:
 Doki Doki Literature Club Plus!:
   cloud:
     steam: true
+    xbox: true
   pageId: 169212
   steam: 1388880
   templates:
@@ -147031,7 +147037,7 @@ Marvel Rivals:
     - 4406010
     - 5554080
   templates:
-    - "{{Game data/config|Windows\n|{{P|localappdata}}\\Marvel\\Saved\\Config\\Windows\\GameUserSettings.ini\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\MarvelUserSetting.json\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\{id}\\MarvelUserSetting.json\n|{{P|localappdata}}\\Marvel\\Saved\\user_configs\\{id}\\navigation_red_dot\n|{{P|localappdata}}\\MarvelRivals_Launcher\\meta_info\n}}"
+    - "{{Game data/config|Windows\n|{{P|localappdata}}\\Marvel\\Saved\\Config\\Windows\\GameUserSettings.ini\n|{{P|localappdata}}\\Marvel\\Saved\\Saved\\Config\\\n|{{P|localappdata}}\\Marvel\\Saved\\user_configs\\{{p|uid}}\\navigation_red_dot\n|{{P|localappdata}}\\MarvelRivals_Launcher\\meta_info\n}}"
 Marvel Snap:
   lutris: marvel-snap
   pageId: 189156
@@ -149112,6 +149118,8 @@ Mega Man Zero/ZX Legacy Collection:
 "Mega Man: 8-bit Deathmatch":
   pageId: 195839
 "Mega Man: Dual Override":
+  cloud:
+    xbox: true
   pageId: 211963
   steam: 4223290
 Mega Maze:
@@ -157481,8 +157489,12 @@ Moysenland:
   pageId: 149138
   steam: 1148110
 "Mozart: The Conspirators of Prague":
+  lutris: mozart-the-conspirators-of-prague
   pageId: 91330
   steam: 2116930
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\EXTDataSave}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\EXTDataSave}}"
 "Moékuri: Adorable + Tactical SRPG":
   pageId: 54647
   steam: 529160
@@ -171319,8 +171331,8 @@ Opus Mortem:
     - 743880
     - 1792990
   templates:
-    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\SIGONO\\OPUS_ Rocket of Whispers\\}}"
-    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\SIGONO\\OPUS_ Rocket of Whispers\\FogOfWarSaves\\FogOfWar_*.sav}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\SIGONO\\OPUS: Rocket of Whispers\\|{{p|hkcu}}\\Software\\SIGONO_GOG\\OPUS: Rocket of Whispers\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\SIGONO\\OPUS_Rocket of Whispers\\FogOfWarSaves\\FogOfWar_*.sav|{{p|userprofile\\appdata\\locallow}}\\SIGONO_GOG\\OPUS_Rocket of Whispers\\FogOfWarSaves\\FogOfWar_*.sav}}"
 "Opus: The Day We Found Earth":
   gog: 1578056130
   gogSide:
@@ -190800,6 +190812,8 @@ Rainbow Dreams:
 Rainbow Duck:
   pageId: 66121
   steam: 681150
+"Rainbow Fish: The Most Beautiful Fish in the Ocean":
+  pageId: 224245
 Rainbow Hero:
   cloud:
     steam: true
@@ -267104,6 +267118,14 @@ Tuebor:
 Tug:
   pageId: 50506
   steam: 277930
+"Tugboat's Boneventure":
+  cloud:
+    steam: true
+  pageId: 224237
+  steam: 1959420
+  templates:
+    - "{{Game data/config|Windows|{{p|steam}}\\userdata\\{{p|uid}}\\1959420\\remote\\options.txt}}"
+    - "{{Game data/saves|Windows|{{p|steam}}\\userdata\\{{p|uid}}\\1959420\\remote\\save.txt}}"
 Tuition:
   pageId: 135196
   steam: 1054460
@@ -273612,6 +273634,8 @@ Veggie Killer - Remastered:
 Veggie Menace:
   pageId: 180083
   steam: 2018490
+"VeggieTales: The Mystery of Veggie Island":
+  pageId: 224243
 VehiCraft:
   cloud:
     steam: true
@@ -284801,6 +284825,8 @@ Words for Evil:
   steam: 335790
 Words in Progress:
   pageId: 198917
+Wordtris:
+  pageId: 224231
 Work girl打工妹日记:
   pageId: 153056
   steam: 1159990

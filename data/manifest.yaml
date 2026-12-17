@@ -16098,6 +16098,9 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! - A Reckless Disregard for Gravity:
           - store: steam
   steam:
     id: 15520
+AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
+  steam:
+    id: 1372460
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
   files:
     "<home>/.config/unity3d/Dejobaan Games/Awesome":
@@ -449357,17 +449360,12 @@ Marvel Rivals:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.json":
+    "<winLocalAppData>/Marvel/Saved/Saved/Config":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.json":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Marvel/Saved/user_configs/{id}/navigation_red_dot":
+    "<winLocalAppData>/Marvel/Saved/user_configs/<storeUserId>/navigation_red_dot":
       tags:
         - config
       when:
@@ -480379,6 +480377,15 @@ Moysenland:
   steam:
     id: 1148110
 "Mozart: The Conspirators of Prague":
+  files:
+    "<base>/EXTDataSave":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: mozart-the-conspirators-of-prague
   installDir:
     Mozart Requiem: {}
   launch:
@@ -521840,7 +521847,12 @@ Opus Mortem:
   cloud:
     steam: true
   files:
-    "<home>/AppData/LocalLow/SIGONO/OPUS_ Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav":
+    "<home>/AppData/LocalLow/SIGONO/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/SIGONO_GOG/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav":
       tags:
         - save
       when:
@@ -521868,7 +521880,10 @@ Opus Mortem:
           - os: windows
             store: steam
   registry:
-    HKEY_CURRENT_USER/Software/SIGONO/OPUS_ Rocket of Whispers:
+    "HKEY_CURRENT_USER/Software/SIGONO/OPUS: Rocket of Whispers":
+      tags:
+        - config
+    "HKEY_CURRENT_USER/Software/SIGONO_GOG/OPUS: Rocket of Whispers":
       tags:
         - config
   steam:
@@ -812032,6 +812047,24 @@ Tug:
             store: steam
   steam:
     id: 277930
+"Tugboat's Boneventure":
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/1959420/remote/options.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: steam
+    "<root>/userdata/<storeUserId>/1959420/remote/save.txt":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
+  steam:
+    id: 1959420
 Tuition:
   installDir:
     Tuition: {}

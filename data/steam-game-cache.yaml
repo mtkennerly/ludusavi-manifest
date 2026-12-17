@@ -3154,6 +3154,7 @@
     - description: "Hitman: Codename 47 Configuration"
       executable: setup.exe
 6910:
+  state: outdated
   installDir: Deus Ex
   launch:
     - executable: "System\\DeusEx.exe"
@@ -4439,6 +4440,7 @@
   launch:
     - executable: MGA.exe
 10150:
+  state: outdated
   installDir: Prototype
   launch:
     - executable: prototypef.exe
@@ -9466,6 +9468,7 @@
       description: Play Windowed (Workaround for Windows 8)
       executable: tacticslauncher.exe
 38430:
+  state: outdated
   installDir: Kingpin
   launch:
     - executable: Kingpin.exe
@@ -16513,6 +16516,7 @@
       description: Launch Mac
       executable: Hitman Absolution.app
 203160:
+  state: outdated
   installDir: Tomb Raider
   launch:
     - config:
@@ -23731,6 +23735,7 @@
       executable: RunGame
       type: default
 224920:
+  state: outdated
   installDir: Legacy of Kain Soul Reaver
   launch:
     - description: Plau
@@ -30214,6 +30219,7 @@
       description: Launch
       executable: Application-steam-x64.exe
 242940:
+  state: outdated
   cloud:
     saves:
       - path: "anoxdata\\SAVE"
@@ -68386,6 +68392,7 @@
       executable: TetrisUltimate.exe
       type: none
 316790:
+  state: outdated
   cloud:
     saves:
       - path: Saves
@@ -104194,6 +104201,7 @@
       description: View Walkthrough
       executable: "Guide\\Valiant-Strategy-Guide.pdf"
 368260:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/Marvel's Midnight Suns/Saved_Steam_{64BitSteamID}/SaveGames"
@@ -213943,6 +213951,7 @@
     - executable: SierraLauncher.exe
       type: none
 560370:
+  state: outdated
   installDir: SWAT 3 Tactical Game of the Year Edition
   launch:
     - executable: swat.exe
@@ -223634,6 +223643,7 @@
     - executable: demolish.exe
       type: none
 577690:
+  state: outdated
   cloud:
     saves:
       - path: Albino Moose Games/SpookyHD
@@ -233597,6 +233607,7 @@
       executable: HyperKnights.x86
       type: default
 597170:
+  state: outdated
   cloud:
     saves:
       - path: Doborog/Clone Drone in the Danger Zone/
@@ -239096,6 +239107,7 @@
       executable: Ecchi_Sketch.sh
       type: default
 606710:
+  state: outdated
   cloud:
     saves:
       - path: Sphinx
@@ -309789,6 +309801,7 @@
       executable: A Day For A Kitten.exe
       type: default
 742250:
+  state: outdated
   cloud:
     saves:
       - path: SIGONO/OPUS_ Rocket of Whispers
@@ -318601,6 +318614,7 @@
       executable: Last Rose.exe
       type: default
 758470:
+  state: outdated
   installDir: Africa Hunting
   launch:
     - config:
@@ -346621,6 +346635,7 @@
       executable: OceanGods.exe
       type: default
 814370:
+  state: outdated
   cloud:
     saves:
       - path: "Monster Sanctuary/{64BitSteamID}"
@@ -457030,7 +457045,8 @@
       type: option1
   nameLocalized:
     french: La derniere aventure de Latangerine
-1048250: {}
+1048250:
+  state: outdated
 1048260:
   installDir: Super Catscape
   launch:
@@ -551912,6 +551928,8 @@
       executable: Cloud Gardens.app
       type: default
 1372450: {}
+1372460:
+  state: outdated
 1372810:
   installDir: Teamfight Manager
   launch:
@@ -553671,6 +553689,7 @@
       executable: ArcadeParadise.exe
       type: default
 1388880:
+  state: outdated
   cloud:
     saves:
       - path: Team Salvato/Doki Doki Literature Club Plus
@@ -578312,6 +578331,7 @@
       executable: MyStepmomIsAFutanari-32.exe
       type: default
 1676840:
+  state: outdated
   cloud:
     saves:
       - path: IronOak Games/For The King II
@@ -591675,6 +591695,7 @@
   launch:
     - executable: SpacePrison.exe
 1865960:
+  state: outdated
   cloud:
     saves:
       - path: Sunny Peak/Symphonia/
@@ -593923,6 +593944,7 @@
     - description: Launch Configuration Tool
       executable: winsetup.exe
 1902960:
+  state: outdated
   cloud:
     saves:
       - path: UNI/Saved/SaveGames
@@ -599130,6 +599152,8 @@
         oslist: linux
       description: Linux Executable
       executable: Fear The Spotlight.x64
+1959420:
+  state: outdated
 1959580:
   cloud:
     saves:
@@ -602836,6 +602860,7 @@
       executable: Parallel Experiment.app
       type: default
 2012510:
+  state: outdated
   installDir: Stormgate
   launch:
     - arguments: "-dx12 -login steam"
@@ -609537,6 +609562,7 @@
     - executable: Test_C.exe
 2116200: {}
 2116930:
+  state: outdated
   installDir: Mozart Requiem
   launch:
     - executable: Mozart Requiem.exe
@@ -636785,6 +636811,7 @@
     schinese: 勇者斗恶龙III HD-2D Remake
     tchinese: 勇者鬥惡龍III HD-2D Remake
 2701700:
+  state: outdated
   cloud:
     saves:
       - path: Maestro/Saved/SaveGames/
@@ -637361,6 +637388,7 @@
     schinese: 隔壁的美艳人妻
     tchinese: 隔壁的美豔人妻
 2710920:
+  state: outdated
   cloud:
     saves:
       - path: Aeternum Game Studios/Aeterna Lucis
@@ -644763,6 +644791,7 @@
   nameLocalized:
     schinese: 暗黑潜水员
 2963950:
+  state: outdated
   nameLocalized:
     japanese: ペルソナ４ リバイバル
     koreana: 페르소나4 리바이벌
@@ -651916,6 +651945,7 @@
       description: Launch with OpenGL (Not Recommended)
       executable: Psychopomp GOLD.exe
 3244220:
+  state: outdated
   cloud:
     saves:
       - path: "DiggingGame\\Saved\\SaveGames"
@@ -666734,6 +666764,7 @@
         oslist: macos
       executable: Fishlab.app
 4223290:
+  state: outdated
   nameLocalized:
     japanese: "ロックマン: デュアル オーバーライド"
     koreana: "록맨: 듀얼 오버라이드"
@@ -669389,7 +669420,8 @@
   installDir: Soldiers at War
   launch:
     - executable: SAW_Game.exe
-4834830: {}
+4834830:
+  state: outdated
 4834840:
   cloud:
     saves:
@@ -670048,7 +670080,8 @@
         oslist: macos
       executable: Kritsana.app/Contents/MacOS/Kritsana
       type: default
-5093680: {}
+5093680:
+  state: outdated
 5095280:
   cloud:
     saves:
@@ -670211,6 +670244,7 @@
     schinese: 翠域之风
     tchinese: 翡芮迪亞之風
 5189500:
+  state: outdated
   cloud:
     saves:
       - path: CubeQuad/A Place for Every Potion
@@ -670294,9 +670328,12 @@
       description: Croc Classic PC
       executable: croc.exe
       type: default
-5227630: {}
-5233100: {}
-5244970: {}
+5227630:
+  state: outdated
+5233100:
+  state: outdated
+5244970:
+  state: outdated
 5254020: {}
 5257930:
   installDir: Heartfall — A Tale in Three Lives
@@ -670471,16 +670508,22 @@
         oslist: windows
       executable: Lost Bitcoin.exe
       type: default
-5442080: {}
-5450950: {}
+5442080:
+  state: outdated
+5450950:
+  state: outdated
 5459380:
   installDir: GRASS.EXE
   launch:
     - executable: GRASS.exe
-5460730: {}
-5460970: {}
-5461430: {}
-5464760: {}
+5460730:
+  state: outdated
+5460970:
+  state: outdated
+5461430:
+  state: outdated
+5464760:
+  state: outdated
 5474400: {}
 5480400: {}
 5480410:
