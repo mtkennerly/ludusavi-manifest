@@ -45573,6 +45573,15 @@ Apple Jack 1&2:
 Apple Knight:
   alias: Apple Slash
 Apple Picker:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/4573410/remote/ApplePicker_SaveData.json":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
   id:
     steamExtra:
       - 4715760
@@ -136785,6 +136794,8 @@ Chronology:
   steam:
     id: 269330
 Chronomaster:
+  cloud:
+    gog: true
   files:
     "<base>/GAME.OPT":
       tags:
@@ -223394,6 +223405,8 @@ Drusilla Dreams:
         - save
       when:
         - os: windows
+  id:
+    lutris: druuna-morbus-gravis
 Dry Drowning:
   cloud:
     steam: true
@@ -306444,6 +306457,28 @@ Ghosts and Dragons:
     Ghosts and Dragons: {}
   steam:
     id: 460730
+"Ghosts of Bookland: A Book Adventure":
+  files:
+    "<base>/Profiles":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/autoexec.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/display.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
 Ghosts of Miami:
   cloud:
     steam: true
@@ -559728,6 +559763,8 @@ Prehistoric Tales:
   steam:
     id: 466780
 Prehistorik:
+  cloud:
+    gog: true
   files:
     "<base>/GRAWAGA.CFG":
       tags:
@@ -559774,6 +559811,8 @@ Prehistorik (2014):
   steam:
     id: 331660
 Prehistorik 2:
+  cloud:
+    gog: true
   gog:
     id: 1430913246
   id:

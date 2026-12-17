@@ -14639,10 +14639,14 @@ Apple Jack 1&2:
   steamSide:
     - 629470
 Apple Picker:
+  cloud:
+    steam: true
   pageId: 216987
   steam: 4573410
   steamSide:
     - 4715760
+  templates:
+    - "{{Game data/saves|Windows|{{p|steam}}\\userdata\\{{p|uid}}\\4573410\\remote\\ApplePicker_SaveData.json}}"
 Apple Pop:
   pageId: 144025
   steam: 1136030
@@ -44487,6 +44491,8 @@ Chronology:
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\RFSaveData*.rfo}}"
 Chronomaster:
+  cloud:
+    gog: true
   gog: 1093622919
   pageId: 54245
   steam: 1734350
@@ -72713,6 +72719,7 @@ Drusilla Dreams:
   pageId: 43408
   steam: 458060
 "Druuna: Morbus Gravis":
+  lutris: druuna-morbus-gravis
   pageId: 35272
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\SaveGame}}"
@@ -90086,6 +90093,8 @@ Firestone Idle RPG:
     - "{{Game data/saves|Windows|Stored on the developer's servers.}}"
     - "{{Game data/saves|OS X|Stored on the developer's servers.}}"
     - "{{Game data/saves|Linux|Stored on the developer's servers.}}"
+Firestorm:
+  pageId: 224256
 "Firestorm: Thunderhawk 2":
   pageId: 223040
 "Firewall: Man vs. Machine":
@@ -100096,6 +100105,11 @@ Ghosts and Dragons:
   renamedFrom:
     - Draco Dux
   steam: 460730
+"Ghosts of Bookland: A Book Adventure":
+  pageId: 224252
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\autoexec.cfg|{{p|game}}\\display.cfg|{{p|game}}\\Profiles\\}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Save\\}}"
 Ghosts of Miami:
   cloud:
     steam: true
@@ -183827,6 +183841,8 @@ Prehistoric Tales:
   pageId: 42906
   steam: 466780
 Prehistorik:
+  cloud:
+    gog: true
   gog: 1430912792
   gogSide:
     - 1430913339
@@ -183839,6 +183855,8 @@ Prehistorik (2014):
   pageId: 34364
   steam: 331660
 Prehistorik 2:
+  cloud:
+    gog: true
   gog: 1430913246
   gogSide:
     - 1430913339

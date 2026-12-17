@@ -1833,6 +1833,7 @@
     - executable: "bin\\Overdose.exe"
       workingdir: bin
 3300:
+  state: outdated
   installDir: Bejeweled 2 Deluxe
   launch:
     - config:
@@ -3746,6 +3747,7 @@
       description: Dedicated server
       executable: sudo.exe
 8850:
+  state: outdated
   installDir: BioShock 2
   launch:
     - config:
@@ -5796,6 +5798,7 @@
   nameLocalized:
     tchinese: 《絕命異次元》 (2008年)
 17480:
+  state: outdated
   cloud:
     saves:
       - path: Red Alert 3/Profiles
@@ -6514,6 +6517,7 @@
       description: Mac Launch
       executable: LEGO Batman.app
 21010:
+  state: outdated
   installDir: Watchmen
   launch:
     - arguments: "-enginedir=exe"
@@ -6942,6 +6946,7 @@
   launch:
     - executable: Yosumin.exe
 23310:
+  state: outdated
   installDir: The Last Remnant
   launch:
     - executable: "Binaries\\TLR.exe"
@@ -17241,6 +17246,7 @@
       description: Mac Launch
       executable: BIT.TRIP.FLUX.app
 205100:
+  state: outdated
   installDir: Dishonored
   launch:
     - config:
@@ -28894,6 +28900,7 @@
       executable: SamuraiGunn.app
       type: none
 239120:
+  state: outdated
   installDir: Final Fantasy III
   launch:
     - config:
@@ -36476,6 +36483,7 @@
     - executable: gl.exe
       type: default
 254920:
+  state: outdated
   installDir: Lords of the Realm I
   launch:
     - config:
@@ -49122,6 +49130,7 @@
       executable: Incoming/incoming.exe
       workingdir: Incoming
 283410:
+  state: outdated
   cloud:
     saves:
       - path: Savegame/
@@ -51431,6 +51440,7 @@
       description: Launch
       executable: Cmr.app
 287390:
+  state: outdated
   cloud:
     saves:
       - path: 4A Games/Metro Last Light
@@ -75286,6 +75296,7 @@
       executable: "dosbox_linux\\daum\\launch_F117A_game_daum.sh"
       workingdir: "dosbox_linux\\daum\\"
 328930:
+  state: outdated
   installDir: Fleet Defender
   launch:
     - arguments: "-conf dosbox_fleetdefender.conf -conf dosbox_fleetdefender_launch_windows.conf -noconsole"
@@ -124189,6 +124200,7 @@
       executable: SimplePlanes.app
       type: default
 397350:
+  state: outdated
   installDir: Lords of the Realm II
   launch:
     - description: Main Game
@@ -247072,6 +247084,7 @@
       type: none
 622820: {}
 622830:
+  state: outdated
   installDir: Battle Chess
   launch:
     - arguments: "-conf \"config/dosboxBC.conf\" -conf \"config/dosboxBC_single.conf\" -noconsole"
@@ -293907,6 +293920,7 @@
       executable: StepX.exe
       type: none
 711230:
+  state: outdated
   installDir: Titus the Fox
   launch:
     - arguments: "-conf \"./dosbox_titus.conf\" -conf \"./dosbox_titus_single.conf\" -noconsole"
@@ -311689,6 +311703,7 @@
     - executable: KARAKARA2.exe
       type: none
 745870:
+  state: outdated
   installDir: Prehistorik
   launch:
     - config:
@@ -313518,6 +313533,7 @@
       executable: SK8.exe
       type: none
 749140:
+  state: outdated
   installDir: Prehistorik 2
   launch:
     - config:
@@ -346907,6 +346923,7 @@
       executable: Caveman Stories.exe
       type: none
 814600:
+  state: outdated
   installDir: TunnelB1
   launch:
     - config:
@@ -444273,6 +444290,7 @@
       executable: ThereWillBeInk.exe
       type: default
 1020470:
+  state: outdated
   cloud:
     saves:
       - path: save
@@ -474413,6 +474431,7 @@
       executable: ENG/Game.exe
       type: option2
 1084600:
+  state: outdated
   cloud:
     saves:
       - path: Pathea Games/My Time at Sandrock
@@ -520402,6 +520421,7 @@
     - executable: HEAVY LOAD.exe
       type: none
 1184370:
+  state: outdated
   cloud:
     saves:
       - path: Owlcat Games/Pathfinder Wrath Of The Righteous/Saved Games
@@ -533647,6 +533667,7 @@
   launch:
     - executable: "steam2ea://launchgame/1222700?platform=steam&theme=awo"
 1222730:
+  state: outdated
   cloud:
     saves:
       - path: STAR WARS Squadrons Steam/settings
@@ -534990,6 +535011,7 @@
     schinese: 火箭竞技场
     tchinese: 火箭競技場
 1233570:
+  state: outdated
   installDir: Mirrors Edge Catalyst
   launch:
     - executable: "steam2ea://launchgame/1233570?platform=steam&theme=mec"
@@ -537476,6 +537498,7 @@
       description: Play (Updated SDL)
       executable: "./RogueLegacy2"
 1254120:
+  state: outdated
   installDir: Bless Unleashed
   launch:
     - config:
@@ -542684,6 +542707,7 @@
       executable: MissileCommandRecharged.x86_64
       type: none
 1292170:
+  state: outdated
   cloud:
     saves:
       - path: savegame
@@ -542695,6 +542719,7 @@
     - executable: kknd.exe
       type: default
 1292180:
+  state: outdated
   cloud:
     saves:
       - path: savegame
@@ -546936,6 +546961,7 @@
       executable: "Nexagon Deathmatch\\pit.app\\Contents\\windows\\pit_release.exe"
       type: default
 1329880:
+  state: outdated
   installDir: Wild West Dynasty
   launch:
     - config:
@@ -581200,6 +581226,7 @@
     - executable: motogp22.exe
       type: none
 1710820:
+  state: outdated
   cloud:
     saves:
       - path: "Not Knowing Corporation\\Cleared Hot"
@@ -582946,6 +582973,7 @@
       executable: BrutalOrchestra.x86_64
       type: default
 1734350:
+  state: outdated
   installDir: Chronomaster
   launch:
     - config:
@@ -607533,6 +607561,7 @@
     english: Shooting Game KARI
     japanese: Shooting Game (仮)
 2088550:
+  state: outdated
   cloud:
     saves:
       - path: Sarnayer/Dying Breed
@@ -611641,6 +611670,7 @@
     schinese: "兄弟：双子传说 重制版（Brothers: A Tale of Two Sons Remake）"
     tchinese: "《兄弟：雙子傳說》重製版（Brothers: A Tale of Two Sons Remake）"
 2153760:
+  state: outdated
   nameLocalized:
     koreana: Stronghold 4 스트롱홀드 4
     schinese: Stronghold 4 要塞4
@@ -630816,6 +630846,7 @@
     schinese: 方块公国 (Drop Duchy)
     tchinese: 疊疊樂公國 (Drop Duchy)
 2525380:
+  state: outdated
   cloud:
     saves:
       - path: "TRX2/{64BitSteamID}"
@@ -647286,6 +647317,7 @@
       executable: Bible Trivia.app
       type: default
 3058630:
+  state: outdated
   installDir: Assetto Corsa EVO
   launch:
     - config:
@@ -647683,6 +647715,7 @@
     english: "Wing Commander™: Academy"
     tchinese: 銀河飛將：學院
 3067100:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -653486,6 +653519,7 @@
       executable: "The Third Pig\\TheThirdPig.exe"
       type: default
 3316350:
+  state: outdated
   cloud:
     saves:
       - path: Flesh_Made_Fear/Saved/SaveGames
@@ -655068,6 +655102,7 @@
     english: Call of Clans
     tchinese: 部落召喚
 3384600:
+  state: outdated
   cloud:
     saves:
       - path: "LEVEL5 Inc_/Professor Layton and the New World of Steam/Remote/Users/{64BitSteamID}/"
@@ -661316,6 +661351,7 @@
       type: default
 3734010: {}
 3734220:
+  state: outdated
   cloud:
     saves:
       - path: DG/Saved/SaveGames
@@ -668803,6 +668839,7 @@
     spanish: Suika Game
     tchinese: 西瓜遊戲
 4573410:
+  state: outdated
   installDir: Apple Picker
   launch:
     - config:
@@ -669026,6 +669063,7 @@
   nameLocalized:
     schinese: 穿越火线：潜伏
 4691270:
+  state: outdated
   nameLocalized:
     schinese: 英雄连：决定版 Company of Heroes - Definitive Edition
 4693030:
