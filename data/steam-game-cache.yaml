@@ -16683,6 +16683,7 @@
     - description: Configure Binary Domain
       executable: BinaryDomainConfiguration.exe
 203770:
+  state: outdated
   installDir: Crusader Kings II
   launch:
     - config:
@@ -72935,6 +72936,7 @@
       description: Launch
       executable: MTD.x86_64
 324770:
+  state: outdated
   installDir: Experience112
   launch:
     - config:
@@ -178488,6 +178490,7 @@
       executable: Ruction_linux.x86
       type: none
 496850:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -377721,6 +377724,7 @@
       executable: GOINUNDR.exe
       type: default
 874780:
+  state: outdated
   installDir: Brick Breaker Premium
   launch:
     - config:
@@ -424325,6 +424329,7 @@
     - executable: game.exe
       type: none
 975370:
+  state: outdated
   installDir: Dwarf Fortress
   launch:
     - config:
@@ -615364,6 +615369,7 @@
   nameLocalized:
     english: Rice Bowl Restaurant
 2224640:
+  state: outdated
   cloud:
     saves:
       - path: "Unexpected/Artisan TD/Saves/{64BitSteamID}"
@@ -628680,6 +628686,7 @@
     schinese: "小小梦魇VR: 异境回响"
     tchinese: "小小夢魘VR: 異境迴響"
 2483190:
+  state: outdated
   installDir: ForzaHorizon6
   launch:
     - config:
@@ -668462,6 +668469,8 @@
       executable: Sexking.app
       type: default
 4475520: {}
+4483800:
+  state: outdated
 4484200: {}
 4485020:
   installDir: The Crimson Hunt
@@ -668798,6 +668807,7 @@
         oslist: linux
       executable: ttt.sh
 4570720:
+  state: outdated
   cloud:
     saves:
       - path: "DS/Saved/SaveGames/{Steam3AccountID}"
@@ -670424,6 +670434,7 @@
         oslist: windows
       executable: PotatoPlease.exe
 5275590:
+  state: outdated
   cloud:
     saves:
       - path: "Dirt Town/{Steam3AccountID}/saves"
@@ -670616,5 +670627,7 @@
 5785190:
   nameLocalized:
     japanese: 逆転裁判：新章
+5829510:
+  state: outdated
 34004563: {}
 3221903386: {}

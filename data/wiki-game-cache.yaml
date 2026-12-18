@@ -160531,6 +160531,8 @@ NBA Jam Tournament Edition:
   pageId: 176676
 NBA Live 06:
   pageId: 195662
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\NBA LIVE 06}}"
 NBA Live 07:
   pageId: 190660
   templates:
@@ -167577,6 +167579,18 @@ Nuts:
     steam: true
   pageId: 44633
   steam: 431680
+Nuvereth:
+  cloud:
+    steam: true
+  pageId: 224266
+  steam: 5829510
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\nomorevalid\\Nuvereth\\}}"
+    - "{{Game data/config|OS X|{{p|osxhome}}/Library/Preferences/unity.nomorevalid.Nuvereth.plist}}"
+    - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/nomorevalid/Nuvereth/}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\nomorevalid\\Nuvereth\\}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/nomorevalid/Nuvereth/}}"
+    - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/nomorevalid/Nuvereth/}}"
 Nux:
   pageId: 49753
   steam: 307350
@@ -168958,6 +168972,13 @@ Office Run:
 "Office Space: Idle Profits":
   pageId: 72927
   steam: 626010
+Office chair curling:
+  lutris: office-chair-curling
+  pageId: 224264
+  steam: 4483800
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\OfficeChairCurling\\datastore.json}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\OfficeChairCurling\\datastore.json}}"
 Office lovers:
   pageId: 41773
   steam: 494450

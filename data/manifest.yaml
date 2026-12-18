@@ -489637,6 +489637,13 @@ NBA Hangtime:
 NBA Jam Extreme:
   id:
     lutris: nba-jam-extreme
+NBA Live 06:
+  files:
+    "<winDocuments>/NBA LIVE 06":
+      tags:
+        - save
+      when:
+        - os: windows
 NBA Live 07:
   files:
     "<winDocuments>/NBA LIVE 07":
@@ -510502,6 +510509,37 @@ Nuts:
             store: steam
   steam:
     id: 431680
+Nuvereth:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/nomorevalid/Nuvereth":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/Library/Application Support/nomorevalid/Nuvereth":
+      tags:
+        - save
+      when:
+        - os: mac
+    "<home>/Library/Preferences/unity.nomorevalid.Nuvereth.plist":
+      tags:
+        - config
+      when:
+        - os: mac
+    "<xdgConfig>/unity3d/nomorevalid/Nuvereth":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid/Nuvereth:
+      tags:
+        - config
+  steam:
+    id: 5829510
 Nux:
   installDir:
     Nux: {}
@@ -514684,6 +514722,18 @@ Office Run:
             store: steam
   steam:
     id: 626010
+Office chair curling:
+  files:
+    "<winAppData>/OfficeChairCurling/datastore.json":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: office-chair-curling
+  steam:
+    id: 4483800
 Office lovers:
   installDir:
     Office lovers: {}

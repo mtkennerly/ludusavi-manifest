@@ -18472,7 +18472,6 @@
 * [NBA Inside Drive 2000](https://www.pcgamingwiki.com/wiki/?curid=194780)
 * [NBA Jam Extreme](https://www.pcgamingwiki.com/wiki/?curid=194855)
 * [NBA Jam Tournament Edition](https://www.pcgamingwiki.com/wiki/?curid=176676)
-* [NBA Live 06](https://www.pcgamingwiki.com/wiki/?curid=195662)
 * [NBA Live 2000](https://www.pcgamingwiki.com/wiki/?curid=175923)
 * [NBA Live 2001](https://www.pcgamingwiki.com/wiki/?curid=195659)
 * [NBA Live 2003](https://www.pcgamingwiki.com/wiki/?curid=195660)
