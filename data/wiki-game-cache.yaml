@@ -72182,6 +72182,14 @@ Drink More Glurp:
 Drink Pro Tycoon:
   pageId: 87311
   steam: 804430
+Drink the Ocean:
+  cloud:
+    steam: true
+  pageId: 224260
+  steam: 3498670
+  templates:
+    - "{{Game data/config|Windows|{{P|game}}\\saves\\save.dat}}"
+    - "{{Game data/saves|Windows|{{P|game}}\\saves\\save.dat}}"
 Drinks With Abbey:
   pageId: 154026
   steam: 1201870
@@ -276399,6 +276407,7 @@ WAKFU:
 WALL-E:
   cloud:
     steam: true
+  lutris: wall-e
   pageId: 48615
   steam: 331750
   templates:

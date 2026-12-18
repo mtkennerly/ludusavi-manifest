@@ -1177,6 +1177,7 @@
     - description: Launch Master Levels (Original)
       executable: master.bat
 2310:
+  state: outdated
   cloud:
     saves:
       - path: Id1
@@ -1401,6 +1402,7 @@
   launch:
     - executable: gun.exe
 2620:
+  state: outdated
   installDir: Call of Duty
   launch:
     - config:
@@ -1419,6 +1421,7 @@
       description: Launch Call of Duty Multiplayer
       executable: Call of Duty MP.app
 2630:
+  state: outdated
   installDir: Call of Duty 2
   launch:
     - config:
@@ -3114,6 +3117,7 @@
     - description: "Hitman 2: Silent Assassin Configuration"
       executable: config.exe
 6860:
+  state: outdated
   cloud:
     saves:
       - path: Hitman Blood Money
@@ -4810,6 +4814,7 @@
   launch:
     - executable: gta-sa.exe
 12130:
+  state: outdated
   installDir: Manhunt
   launch:
     - executable: manhunt.exe
@@ -7691,6 +7696,7 @@
         oslist: linux
       executable: Osmos
 29500:
+  state: outdated
   installDir: City of Heroes
   launch:
     - arguments: /InstallOrRun=CityOfHeroes
@@ -21414,6 +21420,7 @@
       description: Digital Deluxe Content
       executable: ddc.xdg
 218620:
+  state: outdated
   installDir: PAYDAY 2
   launch:
     - config:
@@ -77375,6 +77382,7 @@
       executable: thank_you2/ThankYou_TheGame2.x86
       type: none
 331750:
+  state: outdated
   cloud:
     saves:
       - path: /WALL-E
@@ -254380,6 +254388,7 @@
       executable: SkyFront.exe
       type: vr
 640820:
+  state: outdated
   installDir: Pathfinder Kingmaker
   launch:
     - config:
@@ -352627,6 +352636,7 @@
     - executable: game.exe
       type: none
 824600:
+  state: outdated
   cloud:
     saves:
       - path: HROT
@@ -426679,6 +426689,7 @@
       executable: inyourshadow.exe
       type: default
 979690:
+  state: outdated
   cloud:
     saves:
       - path: TheAscent/Saved/SaveGames
@@ -570606,6 +570617,7 @@
     schinese: "东方夜雀食堂 - Touhou Mystia's Izakaya"
     tchinese: "東方夜雀食堂 - Touhou Mystia's Izakaya"
 1585180:
+  state: outdated
   cloud:
     saves:
       - path: "Just2D\\Drova\\Sprint_24"
@@ -641297,6 +641309,7 @@
     schinese: 深夏时光！　二十世纪的暑假
     tchinese: 深夏時光！　二十世紀的暑假
 2840000:
+  state: outdated
   cloud:
     saves:
       - path: EternalTerror/Saved/SaveGames
@@ -657079,6 +657092,8 @@
       executable: SelectQuiz.exe
       type: default
 3495990: {}
+3498670:
+  state: outdated
 3498700:
   cloud:
     saves:
@@ -660333,6 +660348,7 @@
     schinese: 戰鎚倖存者
     tchinese: 战锤幸存者
 3669870:
+  state: outdated
   installDir: CONTROL Resonant
   launch:
     - config:

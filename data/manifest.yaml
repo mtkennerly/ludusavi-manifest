@@ -221712,6 +221712,18 @@ Drink Pro Tycoon:
             store: steam
   steam:
     id: 804430
+Drink the Ocean:
+  cloud:
+    steam: true
+  files:
+    "<base>/saves/save.dat":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 3498670
 Drinks With Abbey:
   installDir:
     Drinks With Abbey: {}
@@ -839860,6 +839872,8 @@ WALL-E:
         - save
       when:
         - os: windows
+  id:
+    lutris: wall-e
   installDir:
     WALL E: {}
   launch:
