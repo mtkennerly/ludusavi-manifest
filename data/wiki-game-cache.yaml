@@ -10438,8 +10438,8 @@ Aliens versus Predator 2:
     - Aliens versus Predator 2
     - Aliens Versus Predator 2
   templates:
-    - "{{Game data/config|Windows|{{p|game}}\\autoexec.cfg}}"
-    - "{{Game data/saves|Windows|{{p|game}}\\Save\\Player_0}}"
+    - "{{Game data/config|Windows|{{p|game}}\\autoexec.cfg|{{p|game}}\\Profiles\\*.txt}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Save}}"
 Aliens vs. Predator (2010):
   lutris: aliens-vs-predator
   pageId: 4437
@@ -15897,10 +15897,10 @@ Arkhelom 3D:
   pageId: 47713
   steam: 373670
 Arkheron:
-  cloud:
-    xbox: true
   pageId: 223857
   steam: 3333850
+  templates:
+    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\Bonfire Studios\\Torch}}"
 Arknights:
   pageId: 218538
 "Arknights: Endfield":
@@ -79157,15 +79157,21 @@ Ender:
   cloud:
     epic: true
     steam: true
+  lutris: ender-lilies-quietus-of-the-knights
   pageId: 169181
   steam: 1369630
+  steamSide:
+    - 1658570
   templates:
     - "{{Game data/saves|Windows|{{p|localappdata}}\\EnderLilies\\Saved\\SaveGames}}"
 "Ender Magnolia: Bloom in the Mist":
   cloud:
     steam: true
+  lutris: ender-magnolia-bloom-in-the-mist
   pageId: 200442
   steam: 2725260
+  steamSide:
+    - 3424640
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\EnderMagnolia\\Saved\\Config\\Windows\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\EnderMagnolia\\Saved\\SaveGames\\}}"
@@ -121309,6 +121315,14 @@ Incremental Epic Hero 2:
   templates:
     - "{{Game data/saves|Windows|{{p|appdata}}\\LocalLow\\HapiwakuProject\\Incremental Epic Hero 2}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/HapiwakuProject/Incremental Epic Hero 2}}"
+Incremental Factory:
+  cloud:
+    steam: true
+  pageId: 224277
+  steam: 2449430
+  templates:
+    - "{{Game data/config|Windows|%AppData%\\incremental-factory}}"
+    - "{{Game data/saves|Windows|%AppData%\\incremental-factory}}"
 "Incubation: Time Is Running Out":
   gog: 1207661123
   gogSide:

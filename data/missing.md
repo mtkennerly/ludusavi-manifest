@@ -1774,7 +1774,6 @@
 * [Arkham Horror: Mother's Embrace](https://www.pcgamingwiki.com/wiki/?curid=93355)
 * [Arkham Nightmares](https://www.pcgamingwiki.com/wiki/?curid=41635)
 * [Arkhelom 3D](https://www.pcgamingwiki.com/wiki/?curid=47713)
-* [Arkheron](https://www.pcgamingwiki.com/wiki/?curid=223857)
 * [Arknights](https://www.pcgamingwiki.com/wiki/?curid=218538)
 * [Arlo The Rabbit](https://www.pcgamingwiki.com/wiki/?curid=94545)
 * [Armada Skies](https://www.pcgamingwiki.com/wiki/?curid=80895)

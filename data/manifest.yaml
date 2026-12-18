@@ -32553,7 +32553,12 @@ Aliens versus Predator:
     id: 3730
 Aliens versus Predator 2:
   files:
-    "<base>/Save/Player_0":
+    "<base>/Profiles/*.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
       tags:
         - save
       when:
@@ -49218,6 +49223,10 @@ Arkheron:
           - bit: 64
             os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bonfire Studios/Torch:
+      tags:
+        - config
   steam:
     id: 3333850
 "Arknights: Endfield":
@@ -243115,6 +243124,10 @@ Ender:
         - save
       when:
         - os: windows
+  id:
+    lutris: ender-lilies-quietus-of-the-knights
+    steamExtra:
+      - 1658570
   installDir:
     ENDER LILIES: {}
   launch:
@@ -243144,6 +243157,10 @@ Ender:
         - save
       when:
         - os: windows
+  id:
+    lutris: ender-magnolia-bloom-in-the-mist
+    steamExtra:
+      - 3424640
   installDir:
     ENDER MAGNOLIA: {}
   launch:
@@ -371234,6 +371251,18 @@ Incremental Epic Hero 2:
             store: steam
   steam:
     id: 1690710
+Incremental Factory:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/incremental-factory":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2449430
 "Incubation: Time Is Running Out":
   files:
     "<base>/DATA":

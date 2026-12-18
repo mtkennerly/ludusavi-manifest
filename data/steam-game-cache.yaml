@@ -2660,6 +2660,7 @@
     - executable: engine.exe
       type: default
 4850:
+  state: outdated
   installDir: Cossacks Back to War
   launch:
     - executable: "bin\\csbtw.exe"
@@ -8821,6 +8822,7 @@
   launch:
     - executable: ninja.exe
 35010:
+  state: outdated
   installDir: Batman Arkham Asylum
   launch:
     - executable: "Binaries\\BmLauncher.exe"
@@ -143577,6 +143579,7 @@
       executable: Squirbs.exe
       type: none
 429720:
+  state: outdated
   installDir: Imscared
   launch:
     - config:
@@ -551592,6 +551595,7 @@
       executable: "./winsetup"
       type: config
 1369630:
+  state: outdated
   cloud:
     saves:
       - path: EnderLilies/Saved/SaveGames
@@ -559284,6 +559288,7 @@
       type: default
       workingdir: macOS
 1449110:
+  state: outdated
   cloud:
     saves:
       - path: Arkansas
@@ -617870,6 +617875,7 @@
       executable: FMF2.exe
       type: default
 2272360:
+  state: outdated
   cloud:
     saves:
       - path: DawnOfWar4/Savegames
@@ -626870,6 +626876,8 @@
         oslist: windows
       executable: Dungeonborne.exe
       type: default
+2449430:
+  state: outdated
 2449800: {}
 2450040:
   installDir: Aftershock Coastline
@@ -637876,6 +637884,7 @@
       description: The Art of inKONBINI
       executable: The_Art_of_inKONBINI.pdf
 2725260:
+  state: outdated
   cloud:
     saves:
       - path: EnderMagnolia/Saved/SaveGames
@@ -654065,6 +654074,7 @@
     schinese: 国王的新牌
     tchinese: 國王的新牌
 3333850:
+  state: outdated
   installDir: Arkheron
   launch:
     - arguments: "-platform=steam"
