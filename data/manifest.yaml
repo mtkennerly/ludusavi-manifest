@@ -87589,6 +87589,8 @@ Black Forest:
         - os: windows
   gog:
     id: 1342464301
+  id:
+    lutris: black-geyser-couriers-of-darkness
   installDir:
     Black Geyser Couriers of Darkness: {}
   launch:
@@ -172122,6 +172124,11 @@ Cyberpunk 2077:
     gog: true
     steam: true
   files:
+    "<base>/r6/config":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/Library/Application Support/CD Projekt Red/Cyberpunk 2077":
       tags:
         - config
@@ -215877,6 +215884,24 @@ Drag Star!:
             store: steam
   steam:
     id: 1016630
+Draggable:
+  files:
+    "<home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable/progress.json":
+      tags:
+        - config
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid_cherrybyte/DRAGGABLE:
+      tags:
+        - config
+  steam:
+    id: 5786220
 Draggo:
   files:
     "<base>/Game.ini":

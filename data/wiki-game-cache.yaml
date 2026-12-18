@@ -28653,6 +28653,7 @@ Black Forest:
     gog: true
     steam: true
   gog: 1342464301
+  lutris: black-geyser-couriers-of-darkness
   pageId: 170042
   steam: 1374930
   templates:
@@ -55952,7 +55953,7 @@ Cyberpunk 2077:
     - 2138330
     - 2441600
   templates:
-    - "{{Game data/config|Windows|{{P|localappdata}}\\CD Projekt Red\\Cyberpunk 2077}}"
+    - "{{Game data/config|Windows|{{P|localappdata}}\\CD Projekt Red\\Cyberpunk 2077|{{p|game}}\\r6\\config}}"
     - "{{Game data/config|OS X|{{P|osxhome}}/Library/Application Support/CD Projekt Red/Cyberpunk 2077}}"
     - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\CD Projekt Red\\Cyberpunk 2077}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\CD Projekt Red\\Cyberpunk 2077}}"
@@ -70297,6 +70298,12 @@ Drag Star!:
     steam: true
   pageId: 132130
   steam: 1016630
+Draggable:
+  pageId: 224268
+  steam: 5786220
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\nomorevalid_cherrybyte\\DRAGGABLE\\|{{p|userprofile\\appdata\\locallow}}\\nomorevalid_cherrybyte\\DRAGGABLE\\Draggable\\progress.json}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\nomorevalid_cherrybyte\\DRAGGABLE\\Draggable\\}}"
 Draggo:
   pageId: 159166
   templates:

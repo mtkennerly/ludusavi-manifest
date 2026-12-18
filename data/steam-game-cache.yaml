@@ -5120,6 +5120,7 @@
   launch:
     - executable: OFDR.exe
 12840:
+  state: outdated
   installDir: Dirt 2
   launch:
     - executable: dirt2.exe
@@ -5177,6 +5178,7 @@
     - executable: "system\\UnrealTournament.exe"
       workingdir: system
 13250:
+  state: outdated
   installDir: Unreal Gold
   launch:
     - executable: "system\\Unreal.exe"
@@ -6180,6 +6182,7 @@
     - description: "Launch Eternity's Child MapEditor"
       executable: MapEditor.exe
 19680:
+  state: outdated
   installDir: Alice Madness Returns
   launch:
     - executable: "Binaries\\Win32\\AliceMadnessReturns.exe"
@@ -17022,6 +17025,7 @@
         oslist: macos
       executable: Pickers.app
 204450:
+  state: outdated
   installDir: CoJ Gunslinger
   launch:
     - config:
@@ -48440,6 +48444,7 @@
       executable: "DOSBOX\\dosbox.exe"
       workingdir: "DOSBOX\\"
 282030:
+  state: outdated
   installDir: Carmageddon2
   launch:
     - config:
@@ -251652,6 +251657,7 @@
       executable: May16_v2DaliVR.exe
       type: vr
 632950:
+  state: outdated
   cloud:
     saves:
       - path: Nightdive Studios/SiN Reloaded/base/save
@@ -291923,6 +291929,7 @@
       executable: WTL.exe
       type: default
 707030:
+  state: outdated
   cloud:
     saves:
       - path: Postal4/Saved/SaveGames
@@ -491433,6 +491440,7 @@
       executable: DrumsOfWarVR.exe
       type: vr
 1121420:
+  state: outdated
   installDir: KUF Crusader
   launch:
     - config:
@@ -567260,6 +567268,7 @@
       executable: Overboard!.app
       type: default
 1546970:
+  state: outdated
   installDir: GTA III - The Definitive Edition
   launch:
     - config:
@@ -567269,6 +567278,7 @@
       executable: PlayGTA3.exe
       type: none
 1546990:
+  state: outdated
   installDir: GTA Vice City - The Definitive Edition
   launch:
     - config:
@@ -567278,6 +567288,7 @@
       executable: PlayGTAViceCity.exe
       type: default
 1547000:
+  state: outdated
   installDir: GTA San Andreas - The Definitive Edition
   launch:
     - config:
@@ -571967,6 +571978,7 @@
         oslist: windows
       executable: "Binaries\\Win64\\start_protected_game.exe"
 1599600:
+  state: outdated
   cloud:
     saves:
       - path: "It's Happening/PlateUp"
@@ -634247,6 +634259,7 @@
   launch:
     - executable: MarvelVsCapcomFightingCollection.exe
 2634950:
+  state: outdated
   cloud:
     saves:
       - path: "TokyoXtremeRacer/Saved/SaveGames/{64BitSteamID}"
@@ -661608,6 +661621,7 @@
     schinese: 超级枪弹辩驳２×２
     tchinese: 超級槍彈辯駁２×２
 3751260:
+  state: outdated
   cloud:
     saves:
       - path: Dawnwalker/Saved/SaveGames
@@ -670627,6 +670641,8 @@
 5785190:
   nameLocalized:
     japanese: 逆転裁判：新章
+5786220:
+  state: outdated
 5829510:
   state: outdated
 34004563: {}
