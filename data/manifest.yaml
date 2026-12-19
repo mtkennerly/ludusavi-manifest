@@ -35128,6 +35128,9 @@ Alum:
             store: steam
   steam:
     id: 338420
+Alundra:
+  steam:
+    id: 5678890
 Alvarok:
   installDir:
     Alvarok: {}
@@ -613458,6 +613461,25 @@ Rubico:
 "Rubik's Cube VR":
   steam:
     id: 948940
+Rubinite:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/Library/Application Support/Cup Dog Games/Rubinite/Release":
+      tags:
+        - save
+      when:
+        - os: mac
+  id:
+    steamExtra:
+      - 4854050
+  steam:
+    id: 1845250
 "Ruby & Majesty: Treasure Team":
   cloud:
     steam: true

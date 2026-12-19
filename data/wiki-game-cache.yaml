@@ -11306,6 +11306,9 @@ Alum:
     - 372100
   templates:
     - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\Alum}}"
+Alundra:
+  pageId: 224286
+  steam: 5678890
 Alvarok:
   pageId: 74502
   steam: 729270
@@ -69313,7 +69316,6 @@ Doom of the Clawn:
     steam: true
     xbox: true
   lutris: doom-the-dark-ages
-  malformed: true
   pageId: 195569
   steam: 3017860
   steamSide:
@@ -127490,6 +127492,10 @@ Jurassic Park Classic Games Collection:
     steam: true
   pageId: 191392
   steam: 2673080
+"Jurassic Park III: Danger Zone!":
+  pageId: 224282
+"Jurassic Park III: Dino Defender":
+  pageId: 224284
 "Jurassic Park: Operation Genesis":
   lutris: jurassic-park-operation-genesis
   pageId: 131686
@@ -201455,6 +201461,16 @@ Rubico:
   steam: 948940
 "Rubik's Games":
   pageId: 210575
+Rubinite:
+  cloud:
+    steam: true
+  pageId: 224287
+  steam: 1845250
+  steamSide:
+    - 4854050
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Cup Dog Games\\Rubinite\\Release\\}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Cup Dog Games/Rubinite/Release/}}"
 "Ruby & Majesty: Treasure Team":
   cloud:
     steam: true

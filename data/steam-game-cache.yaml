@@ -7960,6 +7960,7 @@
   launch:
     - executable: MISE.exe
 32370:
+  state: outdated
   cloud:
     saves:
       - path: Saves
@@ -107528,6 +107529,7 @@
       executable: TumbleweedExpress.x86
       type: default
 372360:
+  state: outdated
   installDir: Tales of Symphonia
   launch:
     - config:
@@ -159386,6 +159388,7 @@
     - executable: The Orphan Dreams.exe
       type: default
 456540:
+  state: outdated
   cloud:
     saves:
       - path: REBEL
@@ -183801,6 +183804,7 @@
       executable: Glaive.exe
       type: vr
 505700:
+  state: outdated
   installDir: Anyland
   launch:
     - config:
@@ -364695,6 +364699,7 @@
       type: default
       workingdir: EMERGENCY-Mac-Shipping.app/Contents/MacOS
 850190:
+  state: outdated
   cloud:
     saves:
       - path: Goat2/Saved/SaveGames
@@ -546511,6 +546516,7 @@
       executable: ShootasBloodAndTeef.app
       type: none
 1324780:
+  state: outdated
   cloud:
     saves:
       - path: CorvoStudio/Easy Red 2
@@ -590465,6 +590471,8 @@
     english: Rasetsu Fumaden
     japanese: らせつ封魔伝
     schinese: 罗刹封魔传
+1845250:
+  state: outdated
 1845630:
   installDir: Aim Lab VR
   launch:
@@ -590934,6 +590942,7 @@
       executable: "Build\\SexWithHitler.exe"
       type: default
 1849250:
+  state: outdated
   installDir: EA SPORTS WRC
   launch:
     - config:
@@ -621156,6 +621165,7 @@
       executable: Beyond Shadowgate.exe
       type: default
 2333000:
+  state: outdated
   cloud:
     saves:
       - path: "Wych Elm/Silver Pines/{64BitSteamID}"
@@ -643402,6 +643412,7 @@
   launch:
     - executable: Fast Food Simulator.exe
 2916700:
+  state: outdated
   cloud:
     saves:
       - path: "KoeiTecmo/AOT3/{64BitSteamID}/AUTOSAVE"
@@ -646138,6 +646149,7 @@
   launch:
     - executable: Unbox the Room.exe
 3017860:
+  state: outdated
   installDir: DOOMTheDarkAges
   launch:
     - config:
@@ -670647,6 +670659,8 @@
     tchinese: 《巫師 4》
     ukrainian: Відьмак 4
 5669760: {}
+5678890:
+  state: outdated
 5685410: {}
 5785190:
   nameLocalized:
