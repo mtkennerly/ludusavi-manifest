@@ -519848,6 +519848,19 @@ Onigiri:
             store: steam
   steam:
     id: 290470
+Onigotchi:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/Onigotchi/save.ini":
+      tags:
+        - save
+      when:
+        - os: windows
+  gog:
+    id: 1143940010
+  steam:
+    id: 4184190
 Onii-Chan:
   installDir:
     Onii-Chan: {}

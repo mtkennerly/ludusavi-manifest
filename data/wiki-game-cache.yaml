@@ -170660,6 +170660,14 @@ OniBushi VR:
 Onigiri:
   pageId: 130003
   steam: 290470
+Onigotchi:
+  cloud:
+    steam: true
+  gog: 1143940010
+  pageId: 221646
+  steam: 4184190
+  templates:
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Onigotchi\\save.ini}}"
 Onii-Chan:
   pageId: 88762
   steam: 807920

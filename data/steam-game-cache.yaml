@@ -3770,6 +3770,7 @@
       description: Launch
       executable: BioShock 2.app
 8870:
+  state: outdated
   installDir: BioShock Infinite
   launch:
     - config:
@@ -5230,6 +5231,7 @@
     schinese: 细胞分裂：混沌理论
     tchinese: 《縱橫諜海：混沌理論》
 13580:
+  state: outdated
   installDir: Splinter Cell - Double Agent
   launch:
     - executable: SCDALauncher.exe
@@ -5778,6 +5780,7 @@
     - description: View Support Information
       executable: "Support\\EA Help\\Electronic_Arts_Technical_Support.htm"
 17410:
+  state: outdated
   installDir: mirrors edge
   launch:
     - executable: "Binaries\\MirrorsEdge.exe"
@@ -7128,6 +7131,7 @@
     - description: View Support Information
       executable: ".\\Support\\EA Help\\Electronic_Arts_Technical_Support.htm"
 24780:
+  state: outdated
   installDir: SimCity 4 Deluxe
   launch:
     - config:
@@ -27367,6 +27371,7 @@
         oslist: macos
       executable: BadBots.app
 235210:
+  state: outdated
   installDir: Strider
   launch:
     - config:
@@ -27449,6 +27454,7 @@
         oslist: macos
       executable: KingsBounty.app
 235460:
+  state: outdated
   cloud:
     saves:
       - path: MGR/SaveData
@@ -51175,6 +51181,7 @@
       description: Launch
       executable: avoid.app
 286690:
+  state: outdated
   cloud:
     saves:
       - path: "4A Games/Metro 2033/{64BitSteamID}"
@@ -51618,6 +51625,7 @@
     - description: Launch
       executable: PES2015.exe
 287700:
+  state: outdated
   installDir: MGS_TPP
   launch:
     - description: Launch
@@ -53086,6 +53094,7 @@
     schinese: 刺客信条：大革命
     tchinese: 《刺客教條：大革命》
 289690:
+  state: outdated
   installDir: Lara Croft and the Temple of Osiris
   launch:
     - config:
@@ -62404,6 +62413,7 @@
       description: Launch Servo
       executable: Servo.app
 305620:
+  state: outdated
   cloud:
     saves:
       - path: Hinterland/TheLongDark/
@@ -80357,6 +80367,7 @@
       executable: AGSTool.app/Contents/MacOS/bash.command
       type: config
 336140:
+  state: outdated
   cloud:
     saves:
       - path: Unavowed
@@ -103421,6 +103432,7 @@
       type: option1
 366890: {}
 366910:
+  state: outdated
   cloud:
     saves:
       - path: tljh/Saved/SaveGames
@@ -128090,6 +128102,7 @@
       executable: Klepto.exe
       type: othervr
 403640:
+  state: outdated
   cloud:
     saves:
       - path: Arkane Studios/Dishonored2/base/savegame
@@ -181425,6 +181438,7 @@
       type: default
 502250: {}
 502280:
+  state: outdated
   cloud:
     saves:
       - path: KoeiTecmo/BERSERK and the Band of the Hawk/SAVEDATA
@@ -209255,6 +209269,7 @@
       executable: "binaries_dx12\\vermintide2_dx12.exe"
       workingdir: "binaries_dx12\\"
 552520:
+  state: outdated
   installDir: FarCry5
   launch:
     - arguments: "-uplay_steam_mode"
@@ -219422,6 +219437,7 @@
       executable: CrazyMaxVR.exe
       type: vr
 570940:
+  state: outdated
   cloud:
     saves:
       - path: "NBGI/570940/{Steam3AccountID}"
@@ -240218,6 +240234,7 @@
       type: vr
 609180: {}
 609320:
+  state: outdated
   cloud:
     saves:
       - path: Okomotive/FarLoneSails
@@ -242999,6 +243016,7 @@
       executable: Battleship_Bishojo-1.0.sh
       type: default
 614570:
+  state: outdated
   cloud:
     saves:
       - path: Arkane Studios/Dishonored_DO/base/savegame
@@ -440088,6 +440106,7 @@
     - executable: Banzai Hentai!.exe
       type: default
 1012110:
+  state: outdated
   installDir: Military Conflict - Vietnam
   launch:
     - config:
@@ -448844,6 +448863,7 @@
     spanish: "Mafia II: Edición Definitiva"
     tchinese: 四海兄弟II 決定版
 1030840:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/Mafia Definitive Edition/Data/{64BitSteamID}"
@@ -487677,6 +487697,7 @@
       executable: SAMOSBOR 2D.exe
       type: none
 1113560:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/NieR Replicant ver.1.22474487139/Steam/{64BitSteamID}"
@@ -558456,6 +558477,7 @@
       executable: GachiRun.exe
       type: default
 1436700:
+  state: outdated
   installDir: Trine 5
   launch:
     - config:
@@ -559918,6 +559940,7 @@
       executable: ghost.exe
       type: default
 1449320:
+  state: outdated
   cloud:
     saves:
       - path: PenduloStudios/Vertigo/
@@ -569217,6 +569240,7 @@
   nameLocalized:
     schinese: 蓝途王子
 1570010:
+  state: outdated
   cloud:
     saves:
       - path: Okomotive/FarChangingTides/Steam
@@ -570264,6 +570288,7 @@
     koreana: 로스트 아이돌론스
     schinese: 幻灵降世录
 1580780:
+  state: outdated
   cloud:
     saves:
       - path: "KoeiTecmo/NINJAGAIDENSIGMA/{64BitSteamID}/SYSTEM"
@@ -579389,6 +579414,7 @@
   launch:
     - executable: Exos Heroes.exe
 1687950:
+  state: outdated
   cloud:
     saves:
       - path: "SEGA/P5R/Steam/{64BitSteamID}/savedata"
@@ -621096,6 +621122,7 @@
         oslist: linux
       executable: cataclysm-tiles
 2331020:
+  state: outdated
   installDir: Tales of Berseria Remastered
   launch:
     - executable: Tales of Berseria Remastered.exe
@@ -626832,6 +626859,7 @@
     schinese: 尤卡莱莉：回归
     tchinese: 尤卡萊莉：回歸
 2448570:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -629330,6 +629358,7 @@
   nameLocalized:
     japanese: METAL GEAR SOLID PEACE WALKER (MASTER COLLECTION版)
 2492670:
+  state: outdated
   cloud:
     saves:
       - path: "mgs4_savedata_win/{64BitSteamID}"
@@ -638806,6 +638835,7 @@
     schinese: 工人物语：新兴同盟
     tchinese: 工人物語：新同盟
 2751000:
+  state: outdated
   installDir: Prince of Persia The Lost Crown
   launch:
     - arguments: "-upc_ucs_mode -uplay_steam_mode EnableAlternateAppId"
@@ -665790,6 +665820,7 @@
         oslist: windows
       executable: chakana.exe
 4108000:
+  state: outdated
   installDir: party project
   launch:
     - config:
@@ -666519,6 +666550,8 @@
     schinese: 狐狸饺子
     tchinese: 狐狸餃子
     thai: เกี๊ยวจิ้งจอก
+4184190:
+  state: outdated
 4184360: {}
 4184400: {}
 4184420: {}
@@ -666710,6 +666743,7 @@
         oslist: macos
       executable: Reclaim! Azhe-Giiwewining.app
 4200960:
+  state: outdated
   cloud:
     saves:
       - path: Nightdive Studios/Thief Remastered/saves/
@@ -666956,7 +666990,8 @@
         oslist: windows
       executable: Legacy of Kain Ascendance.exe
       type: default
-4234320: {}
+4234320:
+  state: outdated
 4241920:
   installDir: AviaoPre4
   launch:
@@ -669657,7 +669692,8 @@
     schinese: Hexzen 六角禅
     tchinese: Hexzen 六角禪
 4886790: {}
-4894750: {}
+4894750:
+  state: outdated
 4899790:
   installDir: Neuro Hunter
   launch:
@@ -669921,6 +669957,7 @@
       type: default
 5036490: {}
 5037200:
+  state: outdated
   cloud:
     saves:
       - path: Godot/app_userdata/volleyball/data
