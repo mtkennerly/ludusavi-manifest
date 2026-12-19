@@ -6950,6 +6950,7 @@
   launch:
     - executable: Fluttabyes.exe
 23200:
+  state: outdated
   installDir: I-Fluid
   launch:
     - executable: I-Fluid.exe
@@ -11980,6 +11981,7 @@
   launch:
     - executable: PrimeSuspects.exe
 50990:
+  state: outdated
   installDir: Mystery Case Files Ravenhearst
   launch:
     - executable: Ravenhearst.exe
@@ -108215,6 +108217,7 @@
       executable: L2.exe
       type: none
 373720:
+  state: outdated
   installDir: Ryzom
   launch:
     - config:
@@ -147354,6 +147357,7 @@
       executable: MedievalPlayground.exe
       type: default
 435250:
+  state: outdated
   installDir: Deadhunt
   launch:
     - executable: Deadhunt.exe
@@ -149267,6 +149271,7 @@
       executable: "Gifts\\Burning Skies Neon\\Burning Skies Neon.exe"
       type: option2
 438490:
+  state: outdated
   installDir: GOD EATER 2 Rage Burst
   launch:
     - executable: GE2RB.exe
@@ -218759,6 +218764,7 @@
       type: default
 569540: {}
 569570:
+  state: outdated
   installDir: Light Apprentice
   launch:
     - config:
@@ -254373,6 +254379,7 @@
       type: default
 640430: {}
 640590:
+  state: outdated
   cloud:
     saves:
       - path: "Warner Bros. Interactive Entertainment/The LEGO Ninjago Movie Video Game\\SAVEDGAMES\\CONTENT"
@@ -504291,6 +504298,7 @@
       executable: runLegend.sh
       type: none
 1148350:
+  state: outdated
   cloud:
     saves:
       - path: userdata
@@ -543440,6 +543448,7 @@
       type: default
       workingdir: bin64
 1295500:
+  state: outdated
   cloud:
     saves:
       - path: "Black Lab Games/Warhammer 40,000 Battlesector/Saves"
@@ -577853,6 +577862,7 @@
     schinese: 斗技场的阿利娜 Alina of the Arena
     tchinese: 鬥技場的阿利娜
 1669000:
+  state: outdated
   installDir: Age of Wonders 4
   launch:
     - arguments: "--pdxlEnableSteamDeckCompatibilityMode"
@@ -582824,6 +582834,7 @@
   nameLocalized:
     japanese: 絶対ヒーロー改造計画
 1732190:
+  state: outdated
   cloud:
     saves:
       - path: "\\KoeiTecmo\\FATAL FRAME MOBW\\SAVEDATA"
@@ -589368,6 +589379,7 @@
         oslist: windows
       executable: Koa.exe
 1819460:
+  state: outdated
   cloud:
     saves:
       - path: Chibig/Mika/Save/Game
@@ -593798,6 +593810,7 @@
     schinese: 化妆镜～黄金之梦
     tchinese: 化妝鏡～黃金之夢
 1899290:
+  state: outdated
   installDir: Gems_of_Destiny_Homeless_Dwarf
   launch:
     - executable: Gems_Of_Destiny.exe
@@ -598192,6 +598205,7 @@
         oslist: windows
       executable: "WindowsNoEditor\\TS2Prototype.exe"
 1944850:
+  state: outdated
   installDir: DC Justice League
   launch:
     - executable: DCJLCC.exe
@@ -602870,6 +602884,7 @@
   nameLocalized:
     schinese: 的士快跑
 2011900:
+  state: outdated
   cloud:
     saves:
       - path: "Zero Wing/{64BitSteamID}"
@@ -618786,6 +618801,7 @@
     schinese: 三国志8  REMAKE
     tchinese: 三國志8  REMAKE
 2288340:
+  state: outdated
   cloud:
     saves:
       - path: BANDAI NAMCO Entertainment/ACE COMBAT 8/Saved/SaveGames
@@ -622112,6 +622128,7 @@
     english: FANTAVISION 202X
     japanese: ファンタビジョン202X
 2354000:
+  state: outdated
   installDir: Slackers - Carts of Glory
   launch:
     - config:
@@ -624050,6 +624067,7 @@
         oslist: windows
       executable: hollow-win64vc14-release.exe
 2397250:
+  state: outdated
   cloud:
     saves:
       - path: BigHelmetHeroes/Saved/SaveGames/
@@ -630651,6 +630669,7 @@
   launch:
     - executable: Lingo2.exe
 2523720:
+  state: outdated
   cloud:
     saves:
       - path: Coalition/WarGame/SaveData
@@ -631544,6 +631563,7 @@
         oslist: windows
       executable: FourAM.exe
 2537590:
+  state: outdated
   installDir: MSFS2024
   launch:
     - config:
@@ -631699,6 +631719,7 @@
       executable: Duskfade.exe
       type: default
 2542120:
+  state: outdated
   cloud:
     saves:
       - path: "The Game Kitchen/NINJA GAIDEN Ragebound/SteamUser_{64BitSteamID}"
@@ -632257,6 +632278,7 @@
     tchinese: Horizon Zero Dawn™重製版
     vietnamese: Horizon Zero Dawn™ Cải tiến
 2564520:
+  state: outdated
   installDir: TheEternalDie
   launch:
     - config:
@@ -634053,6 +634075,7 @@
     - arguments: "-FeatureLevelES31 -azure_pc_mode"
       executable: Azure.exe
 2627260:
+  state: outdated
   cloud:
     saves:
       - path: NINJAGAIDEN4
@@ -641098,6 +641121,7 @@
         oslist: linux
       executable: high-seas.x86_64
 2828710:
+  state: outdated
   cloud:
     saves:
       - path: ValorMortis/Saved/SaveGames
@@ -645840,6 +645864,7 @@
   nameLocalized:
     schinese: 林间暖巢 Winter Burrow
 3010850:
+  state: outdated
   cloud:
     saves:
       - path: "Microsoft\\Gears of War E-Day\\Saves\\{64BitSteamID}"
@@ -645949,6 +645974,7 @@
     schinese: 百日战纪 -最终防卫学园-
     tchinese: 百日戰記 -最終防衛學園-
 3014320:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/Octopath_Traveler0/Steam/{64BitSteamID}/SaveGames"
@@ -650023,6 +650049,7 @@
       executable: Skatehouse.exe
       type: default
 3155730:
+  state: outdated
   cloud:
     saves:
       - path: "KoeiTecmo\\Venus Vacation PRISM - DEAD OR ALIVE Xtreme -\\Savedata\\{Steam3AccountID}"
@@ -652005,6 +652032,7 @@
       executable: GeorgieYolkie.app
       type: default
 3241660:
+  state: outdated
   cloud:
     saves:
       - path: semiwork/Repo
@@ -652018,6 +652046,7 @@
   launch:
     - executable: REPO.exe
 3242750:
+  state: outdated
   cloud:
     saves:
       - path: leveldevil
@@ -661954,6 +661983,7 @@
       type: default
 3775210: {}
 3776680:
+  state: outdated
   installDir: Sunfluffs
   launch:
     - config:
@@ -667423,6 +667453,7 @@
     - executable: Warhammer.exe
       type: default
 4289030:
+  state: outdated
   cloud:
     saves:
       - path: Saves
@@ -667984,6 +668015,7 @@
     schinese: 最狂進化 EVO Card
     tchinese: 最狂進化 EVO Card
 4377440:
+  state: outdated
   nameLocalized:
     schinese: 双人成行2
     tchinese: 雙人成行 2
@@ -668504,6 +668536,7 @@
 4461560: {}
 4462580: {}
 4465790:
+  state: outdated
   nameLocalized:
     schinese: 死域 Rogue 2
     tchinese: 死域 Rogue 2
@@ -668704,6 +668737,8 @@
   launch:
     - executable: Volvys_Adventure_6.exe
       type: default
+4525800:
+  state: outdated
 4527520: {}
 4530370:
   cloud:
@@ -669994,7 +670029,8 @@
       description: "compatibility mode (low-end pcs and integrated graphics, the game will look render inaccurately to how it was intended to look.)"
       executable: volleyball.exe
 5037250: {}
-5043840: {}
+5043840:
+  state: outdated
 5051080:
   cloud:
     saves:

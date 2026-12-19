@@ -2180,6 +2180,7 @@
 * [Avalon Legends Solitaire 3](https://www.pcgamingwiki.com/wiki/?curid=94449)
 * [Avalon Lords: Dawn Rises](https://www.pcgamingwiki.com/wiki/?curid=43325)
 * [Avalon: The Journey Begins](https://www.pcgamingwiki.com/wiki/?curid=51959)
+* [Avaria: Iron Rule](https://www.pcgamingwiki.com/wiki/?curid=224291)
 * [AVARIAvs](https://www.pcgamingwiki.com/wiki/?curid=122672)
 * [Avaris 2: The Return of the Empress](https://www.pcgamingwiki.com/wiki/?curid=45292)
 * [Avast Ye](https://www.pcgamingwiki.com/wiki/?curid=140938)

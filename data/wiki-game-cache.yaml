@@ -6476,7 +6476,7 @@ Adastra:
   pageId: 202344
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\RenPy\\Adastra-1513063297\\persistent}}"
-    - "{{Game data/saves|OS X|{{p|machome}}/Library/RenPy/Adastra-1513063297/persistent}}"
+    - "{{Game data/config|OS X|{{p|machome}}/Library/RenPy/Adastra-1513063297/persistent}}"
     - "{{Game data/config|Linux|{{p|linuxhome}}/.renpy/Adastra-1513063297/persistent}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\RenPy\\Adastra-1513063297}}"
     - "{{Game data/saves|OS X|{{p|machome}}/Library/RenPy/Adastra-1513063297}}"
@@ -19803,6 +19803,10 @@ Avalon Legends Solitaire 3:
 "Avaria: Chains of Lust":
   pageId: 164448
   steam: 1224690
+"Avaria: Iron Rule":
+  gog: 1599488943
+  pageId: 224291
+  steam: 4525800
 "Avaris 2: The Return of the Empress":
   pageId: 45292
   steam: 421890
@@ -27417,9 +27421,9 @@ Big Helmet Heroes:
   pageId: 218666
   steam: 2397250
   templates:
-    - "{{Game data/saves|Windows|{{p|localappdata}}\\BigHelmetHeroes\\Saved\\Config}}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\BigHelmetHeroes\\Saved\\Config}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\BigHelmetHeroes\\Saved\\SaveGames}}"
-    - "{{Game data/config|Steam|{{p|steam}}/userdata/{{p|uid}}/2397250/ac/WinAppDataLocal/BigHelmetHeroes/}}"
+    - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/2397250/ac/WinAppDataLocal/BigHelmetHeroes/}}"
 Big Hit VR Baseball:
   pageId: 61323
   steam: 620800
@@ -51329,7 +51333,7 @@ Country Girl Keiko:
 "Country Justice: Revenge of the Rednecks":
   pageId: 83086
   templates:
-    - "{{Game data/saves|Windows|{{p|game}}\\System\\Redneck.ini}}"
+    - "{{Game data/config|Windows|{{p|game}}\\System\\Redneck.ini}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Save\\}}"
 Country Park:
   pageId: 103113
@@ -56343,7 +56347,7 @@ DC Universe Online:
   steam: 1944850
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\PHL Collective\\DCJLCC}}"
-    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\PHL Collective\\DCJLCC}}"
+    - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\PHL Collective\\DCJLCC}}"
 DCL - The Game:
   pageId: 126452
   steam: 964570
@@ -60586,7 +60590,7 @@ Deadhunt:
   pageId: 45010
   steam: 435250
   templates:
-    - "{{Game data/saves|Windows|{{p|game}}\\GtEngine.ini}}"
+    - "{{Game data/config|Windows|{{p|game}}\\GtEngine.ini}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Profiles\\}}"
 Deadlands Noir - That Old Time Religion:
   pageId: 47387
@@ -60904,7 +60908,7 @@ Deadweight:
   pageId: 216591
   steam: 4465790
   templates:
-    - "{{Game data/saves|Steam|{{p|localappdata}}\\Oak\\Saved\\Config\\Windows\\}}"
+    - "{{Game data/config|Steam|{{p|localappdata}}\\Oak\\Saved\\Config\\Windows\\}}"
     - "{{Game data/saves|Steam|{{p|localappdata}}\\Oak\\Saved\\SaveGames\\}}"
 Deal or No Deal:
   pageId: 90806
@@ -98808,8 +98812,8 @@ Gears of War 4:
   templates:
     - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Microsoft\\Gears of War E-Day\\WinGDK\\{{P|uid}}\\Saved\\Config\\WinGDK}}"
     - "{{Game data/config|Steam|{{P|localappdata}}\\Microsoft\\Gears of War E-Day\\Steam\\{{P|uid}}\\Saved\\Config\\Windows\\}}"
-    - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Packages\\Microsoft.Fairlightbasegame_8wekyb3d8bbwe\\SystemAppData\\wgs}}"
-    - "{{Game data/config|Steam|{{P|localappdata}}\\Microsoft\\Gears of War E-Day\\Saves\\}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\Microsoft.Fairlightbasegame_8wekyb3d8bbwe\\SystemAppData\\wgs}}"
+    - "{{Game data/saves|Steam|{{P|localappdata}}\\Microsoft\\Gears of War E-Day\\Saves\\}}"
 "Gears of War: Reloaded":
   cloud:
     steam: true
@@ -98820,7 +98824,7 @@ Gears of War 4:
   templates:
     - "{{Game data/config|Microsoft Store|{{p|localappdata}}\\Microsoft.Pender\\WarGame\\Config}}"
     - "{{Game data/config|Windows|{{p|localappdata}}\\Coalition\\WarGame\\Config}}"
-    - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Packages\\Microsoft.Pender_8wekyb3d8bbwe\\SystemAppData}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\Microsoft.Pender_8wekyb3d8bbwe\\SystemAppData}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Coalition\\WarGame\\SaveData}}"
 "Gears of War: Ultimate Edition":
   cloud:
@@ -98994,7 +98998,7 @@ Gems Kingdom:
   pageId: 218522
   steam: 1899290
   templates:
-    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Graphium_Studio\\Gems_Of_Destiny\\SaveData\\Settings.dat}}"
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Graphium_Studio\\Gems_Of_Destiny\\SaveData\\Settings.dat}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Graphium_Studio\\Gems_Of_Destiny\\SaveData\\Player.dat}}"
 "Gems of Magic: Lost Family":
   pageId: 132262
@@ -119150,7 +119154,7 @@ I-Fluid:
   steam: 23200
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\Res\\DriverFonc.dlu}}"
-    - "{{Game data/config|Windows|{{P|game}}\\Res\\driverEvas.dlu}}"
+    - "{{Game data/saves|Windows|{{P|game}}\\Res\\driverEvas.dlu}}"
 I-Ninja:
   pageId: 33055
   templates:
@@ -137370,7 +137374,7 @@ Level Devil:
   pageId: 211540
   steam: 3242750
   templates:
-    - "{{Game data/config|Linux|{{p|xdgdatahome}}/leveldevil/}}"
+    - "{{Game data/saves|Linux|{{p|xdgdatahome}}/leveldevil/}}"
 Level Up!:
   pageId: 49265
   steam: 332150
@@ -137984,7 +137988,7 @@ Light Apprentice:
   pageId: 57466
   steam: 569570
   templates:
-    - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Amazu Media\\Light Apprentice\\}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Amazu Media\\Light Apprentice\\}}"
     - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Amazu Media\\Light Apprentice\\}}"
 Light Bearers:
   cloud:
@@ -141101,6 +141105,7 @@ Lost Railway:
     - 3500970
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Bloom&Rage\\Saved\\Config\\Windows\\}}"
+    - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Bloom&Rage\\Saved\\Config\\WinGDK\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Bloom&Rage\\Saved\\SaveGames}}"
     - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\DONTNODEntertainment.ReunionUNI_1t8sv8k1cftdw\\SystemAppData\\wgs\\}}"
 Lost Region:
@@ -141300,7 +141305,7 @@ Lost in Random:
     - 3573930
     - 3639340
   templates:
-    - "{{Game data/saves|Steam|{{p|Steam}}\\userdata\\{{p|UID}}\\2564520\\remote\\settingsSave}}"
+    - "{{Game data/config|Steam|{{p|Steam}}\\userdata\\{{p|UID}}\\2564520\\remote\\settingsSave}}"
     - "{{Game data/saves|Steam|{{p|Steam}}\\userdata\\{{p|UID}}\\2564520\\remote\\}}"
 "Lost in Reefs: Antarctic":
   pageId: 51710
@@ -152218,7 +152223,7 @@ Migrate:
   steam: 1819460
   templates:
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Chibig\\Mika\\Save}}"
-    - "{{Game data/config|Steam|{{p|steam}}/userdata/{{p|uid}}/1819460/ac/WinAppDataLocalLow/Chibig/Mika/}}"
+    - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/1819460/ac/WinAppDataLocalLow/Chibig/Mika/}}"
 Mikapyon:
   pageId: 128001
   steam: 969060
@@ -159744,7 +159749,7 @@ Mysterium:
   pageId: 41149
   steam: 50990
   templates:
-    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Big Fish Games\\Games\\Mystery Case Files - Ravenhearst}}"
+    - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Big Fish Games\\Games\\Mystery Case Files - Ravenhearst}}"
 "Mystery Case Files: Ravenhearst Unlocked":
   pageId: 148747
   steam: 1168830
@@ -165448,8 +165453,8 @@ Ninja Gaiden Σ2:
     - 3853890
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\systems.bin}}"
-    - "{{Game data/saves|GOG.com|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\GOGUser_{{p|uid}}\\systems.bin}}"
-    - "{{Game data/saves|Steam|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\SteamUser_{{p|uid}}\\systems.bin}}"
+    - "{{Game data/config|GOG.com|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\GOGUser_{{p|uid}}\\systems.bin}}"
+    - "{{Game data/config|Steam|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\SteamUser_{{p|uid}}\\systems.bin}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\Savegames\\|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\*.bin}}"
     - "{{Game data/saves|GOG.com|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\GOGUser_{{p|uid}}\\}}"
     - "{{Game data/saves|Steam|{{p|userprofile\\appdata\\locallow}}\\The Game Kitchen\\NINJA GAIDEN Ragebound\\SteamUser_{{p|uid}}\\}}"
@@ -182133,7 +182138,7 @@ Pokris:
   pageId: 222850
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\settings.ini{{note|Launcher settings}}}}"
-    - "{{Game data/saves|Windows|{{P|game}}\\R8AE01\\nand\\title\\00010000\\52384145\\data\\GD0{{note|Game settings}}}}"
+    - "{{Game data/config|Windows|{{P|game}}\\R8AE01\\nand\\title\\00010000\\52384145\\data\\GD0{{note|Game settings}}}}"
     - "{{Game data/saves|Windows|{{P|game}}\\R8AE01\\nand\\title\\00010000\\52384145\\data\\}}"
 PokéROM:
   pageId: 207053
@@ -212567,7 +212572,7 @@ SiN Reloaded:
   steamSide:
     - 4679680
   templates:
-    - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\Nightdive Studios\\SiN Reloaded\\}}"
+    - "{{Game data/config|Windows|{{p|userprofile}}\\Saved Games\\Nightdive Studios\\SiN Reloaded\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\Nightdive Studios\\SiN Reloaded\\base\\save\\*.pak.zst}}"
 SiNKR:
   cloud:
@@ -215383,7 +215388,7 @@ Slackers Carts of Glory:
   pageId: 197948
   steam: 2354000
   templates:
-    - "{{Game data/saves|Windows|{{p|localappdata}}\\CartOfGlory\\Saved\\Config\\WindowsNoEditor\\GameUserSettings.ini}}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\CartOfGlory\\Saved\\Config\\WindowsNoEditor\\GameUserSettings.ini}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\CartOfGlory\\Saved\\SaveGames\\MySlot.sav}}"
 "Slain: Back from Hell":
   gog: 1458053826
@@ -231480,7 +231485,7 @@ Sunfluffs:
   steam: 3776680
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\Sunfluffs\\}}"
-    - "{{Game data/config|Windows|{{P|appdata}}\\Sunfluffs\\}}"
+    - "{{Game data/saves|Windows|{{P|appdata}}\\Sunfluffs\\}}"
 Sunken:
   pageId: 42888
   steam: 405960
@@ -251969,8 +251974,8 @@ The Powder Toy:
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\userdata}}"
     - "{{Game data/config|Linux|{{P|game}}/userdata}}"
-    - "{{Game data/config|Windows|{{P|game}}\\userdata}}"
-    - "{{Game data/config|Linux|{{P|game}}/userdata}}"
+    - "{{Game data/saves|Windows|{{P|game}}\\userdata}}"
+    - "{{Game data/saves|Linux|{{P|game}}/userdata}}"
 The Power Factory:
   pageId: 69874
   steam: 707860
@@ -272951,7 +272956,7 @@ Valor Mortis:
     - 4641840
     - 5250300
   templates:
-    - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\ValorMortisMSG\\Saved\\Config\\Windows}}"
+    - "{{Game data/config|Microsoft Store|{{p|localappdata}}\\ValorMortisMSG\\Saved\\Config\\Windows}}"
     - "{{Game data/config|Windows|{{p|localappdata}}\\ValorMortis\\Saved\\Config\\Windows}}"
     - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\LyricalGamesLLC.ValorMortis_72fag5ekhk96y\\SystemAppData\\wgs\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\ValorMortis\\Saved\\SaveGames}}"
@@ -273995,7 +274000,7 @@ Venus Hostage:
   steam: 3155730
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\KoeiTecmo\\Venus Vacation PRISM - DEAD OR ALIVE Xtreme -\\Savedata\\}}"
-    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\KoeiTecmo\\Venus Vacation PRISM - DEAD OR ALIVE Xtreme -\\Savedata\\{{p|uid}}\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\KoeiTecmo\\Venus Vacation PRISM - DEAD OR ALIVE Xtreme -\\Savedata\\{{p|uid}}\\}}"
 Venus the Flytrap:
   cloud:
     steam: true
@@ -278327,7 +278332,7 @@ Warhalla:
     - 3577690
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Black Lab Games\\Warhammer 40,000 Battlesector\\}}"
-    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Black Lab Games\\Warhammer 40,000 Battlesector\\Saves\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Black Lab Games\\Warhammer 40,000 Battlesector\\Saves\\}}"
 "Warhammer 40,000: Boltgun":
   cloud:
     epic: true
@@ -289937,7 +289942,7 @@ Zero Wing:
   pageId: 180851
   steam: 2011900
   templates:
-    - "{{Game data/saves|Steam|{{p|userprofile}}\\Saved Games\\Zero Wing\\{{p|uid}}\\settings.cfg}}"
+    - "{{Game data/config|Steam|{{p|userprofile}}\\Saved Games\\Zero Wing\\{{p|uid}}\\settings.cfg}}"
     - "{{Game data/config|GOG.com|{{p|userprofile}}\\Saved Games\\Zero Wing GoG\\settings.cfg}}"
     - "{{Game data/saves|Steam|{{p|userprofile}}\\Saved Games\\Zero Wing\\{{p|uid}}\\SaveGames\\|{{p|userprofile}}\\Saved Games\\Zero Wing\\{{p|uid}}\\hiscore.bin|{{p|userprofile}}\\Saved Games\\Zero Wing 2P\\{{p|uid}}\\}}"
     - "{{Game data/saves|GOG.com|{{p|userprofile}}\\Saved Games\\Zero Wing GoG\\|{{p|userprofile}}\\Saved Games\\Zero Wing 2P GoG\\}}"

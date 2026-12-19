@@ -20328,7 +20328,7 @@ Adastra:
         - os: mac
     "<home>/Library/RenPy/Adastra-1513063297/persistent":
       tags:
-        - save
+        - config
       when:
         - os: mac
     "<winAppData>/RenPy/Adastra-1513063297":
@@ -61000,6 +61000,11 @@ Avalon Legends Solitaire 3:
           - store: steam
   steam:
     id: 1224690
+"Avaria: Iron Rule":
+  gog:
+    id: 1599488943
+  steam:
+    id: 4525800
 "Avaris 2: The Return of the Empress":
   installDir:
     Avaris 2: {}
@@ -83782,12 +83787,12 @@ Big Helmet Heroes:
   files:
     "<root>/userdata/<storeUserId>/2397250/ac/WinAppDataLocal/BigHelmetHeroes":
       tags:
-        - config
+        - save
       when:
         - store: steam
     "<winLocalAppData>/BigHelmetHeroes/Saved/Config":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<winLocalAppData>/BigHelmetHeroes/Saved/SaveGames":
@@ -157975,7 +157980,7 @@ Country Girl Keiko:
         - os: windows
     "<base>/System/Redneck.ini":
       tags:
-        - save
+        - config
       when:
         - os: windows
 Country Park:
@@ -173264,6 +173269,7 @@ DC Universe Online:
     HKEY_CURRENT_USER/Software/PHL Collective/DCJLCC:
       tags:
         - config
+        - save
   steam:
     id: 1944850
 DCL - The Game:
@@ -186089,7 +186095,7 @@ Deadhunt:
   files:
     "<base>/GtEngine.ini":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<base>/Profiles":
@@ -187140,7 +187146,7 @@ Deadweight:
   files:
     "<winLocalAppData>/Oak/Saved/Config/Windows":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: steam
@@ -302381,7 +302387,7 @@ Gears of War 4:
   files:
     "<winLocalAppData>/Microsoft/Gears of War E-Day/Saves":
       tags:
-        - config
+        - save
       when:
         - os: windows
           store: steam
@@ -302399,7 +302405,7 @@ Gears of War 4:
           store: microsoft
     "<winLocalAppData>/Packages/Microsoft.Fairlightbasegame_8wekyb3d8bbwe/SystemAppData/wgs":
       tags:
-        - config
+        - save
       when:
         - os: windows
           store: microsoft
@@ -302436,7 +302442,7 @@ Gears of War 4:
           store: microsoft
     "<winLocalAppData>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData":
       tags:
-        - config
+        - save
       when:
         - os: windows
           store: microsoft
@@ -302987,7 +302993,7 @@ Gems Kingdom:
         - os: windows
     "<home>/AppData/LocalLow/Graphium_Studio/Gems_Of_Destiny/SaveData/Settings.dat":
       tags:
-        - save
+        - config
       when:
         - os: windows
   installDir:
@@ -364346,7 +364352,7 @@ I-Fluid:
         - os: windows
     "<base>/Res/driverEvas.dlu":
       tags:
-        - config
+        - save
       when:
         - os: windows
   installDir:
@@ -419580,7 +419586,7 @@ Level Devil:
   files:
     "<xdgData>/leveldevil":
       tags:
-        - config
+        - save
       when:
         - os: linux
   installDir:
@@ -421565,6 +421571,7 @@ Light Apprentice:
   registry:
     HKEY_CURRENT_USER/Software/Amazu Media/Light Apprentice:
       tags:
+        - config
         - save
   steam:
     id: 569570
@@ -430936,6 +430943,12 @@ Lost Railway:
     gog: true
     steam: true
   files:
+    "<winLocalAppData>/Bloom&Rage/Saved/Config/WinGDK":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Bloom&Rage/Saved/Config/Windows":
       tags:
         - config
@@ -431524,7 +431537,7 @@ Lost in Random:
         - store: steam
     "<root>/userdata/<storeUserId>/2564520/remote/settingsSave":
       tags:
-        - save
+        - config
       when:
         - store: steam
   gog:
@@ -464309,7 +464322,7 @@ Migrate:
         - os: windows
     "<root>/userdata/<storeUserId>/1819460/ac/WinAppDataLocalLow/Chibig/Mika":
       tags:
-        - config
+        - save
       when:
         - store: steam
   id:
@@ -487361,7 +487374,7 @@ Mysterium:
   registry:
     HKEY_CURRENT_USER/Software/Big Fish Games/Games/Mystery Case Files - Ravenhearst:
       tags:
-        - config
+        - save
   steam:
     id: 50990
 "Mystery Case Files: Ravenhearst Unlocked":
@@ -504182,7 +504195,7 @@ Ninja Gaiden Σ2:
           store: gog
     "<home>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/GOGUser_<storeUserId>/systems.bin":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: gog
@@ -504199,7 +504212,7 @@ Ninja Gaiden Σ2:
           store: steam
     "<home>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/SteamUser_<storeUserId>/systems.bin":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: steam
@@ -554245,7 +554258,7 @@ Pokris:
         - os: windows
     "<base>/R8AE01/nand/title/00010000/52384145/data/GD0":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<base>/settings.ini":
@@ -647577,7 +647590,7 @@ SiN Reloaded:
   files:
     "<home>/Saved Games/Nightdive Studios/SiN Reloaded":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<home>/Saved Games/Nightdive Studios/SiN Reloaded/base/save/*.pak.zst":
@@ -656212,7 +656225,7 @@ Slackers Carts of Glory:
   files:
     "<winLocalAppData>/CartOfGlory/Saved/Config/WindowsNoEditor/GameUserSettings.ini":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<winLocalAppData>/CartOfGlory/Saved/SaveGames/MySlot.sav":
@@ -705784,6 +705797,7 @@ Sunfluffs:
     "<winAppData>/Sunfluffs":
       tags:
         - config
+        - save
       when:
         - os: windows
   id:
@@ -768631,6 +768645,7 @@ The Powder Toy:
     "<base>/userdata":
       tags:
         - config
+        - save
       when:
         - os: windows
         - os: linux
@@ -829270,7 +829285,7 @@ Valor Mortis:
         - os: windows
     "<winLocalAppData>/ValorMortisMSG/Saved/Config/Windows":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: microsoft
@@ -832371,7 +832386,7 @@ Venture Seas:
         - os: windows
     "<winDocuments>/KoeiTecmo/Venus Vacation PRISM - DEAD OR ALIVE Xtreme -/Savedata/<storeUserId>":
       tags:
-        - config
+        - save
       when:
         - os: windows
   installDir:
@@ -845155,7 +845170,7 @@ Warhalla:
         - os: windows
     "<winDocuments>/Black Lab Games/Warhammer 40,000 Battlesector/Saves":
       tags:
-        - config
+        - save
       when:
         - os: windows
   gog:
@@ -879918,7 +879933,7 @@ Zero Wing:
           store: steam
     "<home>/Saved Games/Zero Wing/<storeUserId>/settings.cfg":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: steam
