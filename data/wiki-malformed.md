@@ -26,7 +26,6 @@
 * [Nova Roma](https://www.pcgamingwiki.com/wiki/?curid=214061)
 * [Omega Labyrinth Life](https://www.pcgamingwiki.com/wiki/?curid=153458)
 * [Phineas and Ferb: New Inventions](https://www.pcgamingwiki.com/wiki/?curid=48629)
-* [Pilot Down: Behind Enemy Lines](https://www.pcgamingwiki.com/wiki/?curid=192491)
 * [Playboy: The Mansion](https://www.pcgamingwiki.com/wiki/?curid=75395)
 * [RetroSpace](https://www.pcgamingwiki.com/wiki/?curid=217010)
 * [Riddle Tower](https://www.pcgamingwiki.com/wiki/?curid=217157)

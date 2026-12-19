@@ -4943,6 +4943,7 @@
   launch:
     - executable: ja2ub.exe
 12390:
+  state: outdated
   installDir: Exodus from the Earth
   launch:
     - arguments: "-data ..\\single"
@@ -36948,6 +36949,7 @@
       executable: "Bin32\\DedicatedServer.exe"
       workingdir: Bin32
 256290:
+  state: outdated
   installDir: Child of Light
   launch:
     - arguments: uplay= -uplay_steam_mode
@@ -179873,6 +179875,7 @@
       executable: "OperatorOverload.app\\Contents\\MacOS\\OperatorOverload"
       type: default
 499170:
+  state: outdated
   cloud:
     saves:
       - path: Order of the Sinking Star
@@ -357178,6 +357181,7 @@
       executable: Transpose.exe
       type: vr
 835960:
+  state: outdated
   cloud:
     saves:
       - path: Talos2/Saved/SaveGames
@@ -533724,6 +533728,7 @@
     schinese: 《龙腾世纪审判》
     tchinese: 《闇龍紀元異端審判》
 1222700:
+  state: outdated
   installDir: AWayOut
   launch:
     - executable: "steam2ea://launchgame/1222700?platform=steam&theme=awo"
@@ -540498,6 +540503,7 @@
       executable: SFL/Binaries/Win64/SFL.exe
       type: default
 1275890:
+  state: outdated
   installDir: "Baldi's Basics Plus"
   launch:
     - config:
@@ -560641,6 +560647,7 @@
       type: default
 1455720: {}
 1455840:
+  state: outdated
   cloud:
     saves:
       - path: Toukana Interactive/Dorfromantik
@@ -578284,6 +578291,7 @@
     tchinese: 主權辛迪加：霧都疑案
 1675680: {}
 1675830:
+  state: outdated
   cloud:
     saves:
       - path: "Sunset Visitor Studios/1000xRESIST/{64BitSteamID}/cloud"
@@ -580104,6 +580112,7 @@
     schinese: 绝世好武功
     tchinese: 絕世好武功
 1696770:
+  state: outdated
   cloud:
     saves:
       - path: Saves/
@@ -605801,6 +605810,7 @@
     spanish: Mi gran comisión de abejas 3
     swedish: Jag anlitade några bin 3
 2069250:
+  state: outdated
   cloud:
     saves:
       - path: HighOnLife2/Saved/SaveGames
@@ -633969,6 +633979,7 @@
       executable: Nonograms.exe
       type: default
 2623190:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Oblivion Remastered/Saved/SaveGames
@@ -657706,6 +657717,8 @@
         oslist: windows
       executable: ToyFactory.exe
       type: default
+3521810:
+  state: outdated
 3522140:
   cloud:
     saves:
@@ -658991,6 +659004,7 @@
     schinese: 生死深潜：雨之子民
     tchinese: 生死深潛：雨之子民
 3592020:
+  state: outdated
   installDir: Sparky Rush Purrils in Pawsville!
   launch:
     - executable: Vapor Snake.exe
@@ -661914,6 +661928,7 @@
       executable: betterfortress_win64.exe
       type: default
 3768760:
+  state: outdated
   installDir: 007 First Light
   launch:
     - executable: Retail/007FirstLight.exe
@@ -668882,6 +668897,7 @@
       executable: TheBlackwoodProject.exe
       type: default
 4570530:
+  state: outdated
   cloud:
     saves:
       - path: ttt

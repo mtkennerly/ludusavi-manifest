@@ -489284,6 +489284,23 @@ NASCAR Racers:
 NASCAR Racing:
   id:
     lutris: nascar-racing
+NASCAR Racing 2002 Season:
+  files:
+    "<base>/core.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/players/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/players/<storeUserId>/player.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 NASCAR Racing 2003 Season:
   files:
     "<base>/core.ini":
@@ -676447,6 +676464,8 @@ Sparkour:
   steam:
     id: 2449800
 "Sparky Rush: Purrils in Pawsville!":
+  cloud:
+    steam: true
   installDir:
     Sparky Rush Purrils in Pawsville!: {}
   launch:
@@ -728664,6 +728683,11 @@ Team A.R.G. Anthology:
             store: steam
   steam:
     id: 893490
+Team Buddies:
+  cloud:
+    steam: true
+  steam:
+    id: 3521810
 Team Fortress:
   id:
     lutris: team-fortress

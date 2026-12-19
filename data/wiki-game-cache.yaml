@@ -160373,6 +160373,9 @@ NASCAR Racing 2:
   pageId: 189554
 NASCAR Racing 2002 Season:
   pageId: 107150
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\players\\{{p|uid}}\\player.ini|{{p|game}}\\core.ini}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\players\\{{p|uid}}\\}}"
 NASCAR Racing 2003 Season:
   pageId: 107142
   templates:
@@ -179310,7 +179313,6 @@ Pilot Crusader:
   pageId: 47313
   steam: 384930
 "Pilot Down: Behind Enemy Lines":
-  malformed: true
   pageId: 192491
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\options.wiv}}"
@@ -221814,6 +221816,8 @@ Sparkour:
   pageId: 195361
   steam: 2449800
 "Sparky Rush: Purrils in Pawsville!":
+  cloud:
+    steam: true
   pageId: 210883
   steam: 3592020
 "Sparky's Hunt":
@@ -238787,6 +238791,11 @@ Teal:
 Team A.R.G. Anthology:
   pageId: 102551
   steam: 893490
+Team Buddies:
+  cloud:
+    steam: true
+  pageId: 224295
+  steam: 3521810
 Team Fortress:
   lutris: team-fortress
   pageId: 6576
