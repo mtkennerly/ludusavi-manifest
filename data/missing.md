@@ -30601,6 +30601,7 @@
 * [Vampire Legends: The True Story of Kisilova](https://www.pcgamingwiki.com/wiki/?curid=38244)
 * [Vampire Martina: Bloody Day 2.28](https://www.pcgamingwiki.com/wiki/?curid=182493)
 * [Vampire of the Sands](https://www.pcgamingwiki.com/wiki/?curid=47215)
+* [Vampire Party](https://www.pcgamingwiki.com/wiki/?curid=224305)
 * [Vampire Slave 1: A Yaoi Visual Novel](https://www.pcgamingwiki.com/wiki/?curid=179000)
 * [Vampire: The Masquerade - Eternal Whispers](https://www.pcgamingwiki.com/wiki/?curid=217460)
 * [Vampire: The Masquerade - Justice](https://www.pcgamingwiki.com/wiki/?curid=193164)

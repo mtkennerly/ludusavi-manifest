@@ -31276,6 +31276,11 @@ Bloodville:
   lutris: bloodville
   pageId: 211062
   steam: 3802770
+Bloodwash:
+  pageId: 224306
+  steam: 1598160
+  templates:
+    - "{{Game data/saves|Windows| %USERPROFILE%\\AppData\\LocalLow\\Black Eyed Priest Games and Henry Hoare\\Bloodwash}}"
 "Bloodwings: Pumpkinhead's Revenge":
   lutris: bloodwings-pumpkinheads-revenge
   pageId: 152570
@@ -148498,6 +148503,7 @@ Meawja:
 Meccha Chameleon:
   cloud:
     steam: true
+  lutris: meccha-chameleon--1
   pageId: 218238
   renamedFrom:
     - MECCHA CHAMELEON
@@ -164674,6 +164680,11 @@ Night & Day:
     steam: true
   pageId: 141675
   steam: 1097340
+Night At the Gates of Hell:
+  pageId: 224311
+  steam: 2026870
+  templates:
+    - "{{Game data/saves|Windows| %USERPROFILE%\\AppData\\LocalLow\\Black Eyed Priest Games\\Night at the Gates of Hell\\*.sav}}"
 Night Blights:
   pageId: 43574
   steam: 446910
@@ -196709,6 +196720,11 @@ Revulsion:
 Rewind:
   pageId: 43861
   steam: 438260
+Rewind Or Die:
+  pageId: 224309
+  steam: 2329130
+  templates:
+    - "{{Game data/saves|Windows| HKEY_CURRENT_USER\\SOFTWARE\\Comp-3 Interactive\\Rewind or Die}}"
 Rewinding Cadence:
   pageId: 206881
 Rewrite+:
@@ -273084,6 +273100,11 @@ Vampire Hunters:
 "Vampire Martina: Bloody Day 2.28":
   pageId: 182493
   steam: 1060360
+Vampire Party:
+  cloud:
+    steam: true
+  pageId: 224305
+  steam: 5711280
 "Vampire Slave 1: A Yaoi Visual Novel":
   pageId: 179000
   steam: 1658830

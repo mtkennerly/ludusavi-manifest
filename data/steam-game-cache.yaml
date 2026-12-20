@@ -727,6 +727,7 @@
   launch:
     - executable: SinEpisodes.exe
 1313:
+  state: outdated
   installDir: SiN 1
   launch:
     - config:
@@ -3149,6 +3150,7 @@
     - description: Just Cause Setup
       executable: JCSetup.exe
 6900:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -4461,6 +4463,7 @@
     - description: Launch Wolfenstein Server
       executable: server.bat
 10180:
+  state: outdated
   installDir: Call of Duty Modern Warfare 2
   launch:
     - config:
@@ -5222,6 +5225,7 @@
     schinese: 细胞分裂
     tchinese: 《縱橫諜海》
 13570:
+  state: outdated
   installDir: Splintercell Chaos Theory
   launch:
     - executable: "system\\splintercell3.exe"
@@ -6206,6 +6210,7 @@
     - description: "Launch Rainbow Six 3: Raven Shield"
       executable: "system\\ravenshield.exe"
 19900:
+  state: outdated
   installDir: Far Cry 2
   launch:
     - executable: "bin\\FarCry2.exe"
@@ -30658,6 +30663,7 @@
       description: Launch
       executable: AcePatrol2.exe
 244160:
+  state: outdated
   cloud:
     saves:
       - path: HomeworldRM/bin/Profiles
@@ -38576,6 +38582,7 @@
       description: Launch
       executable: the last tinker.x86
 260190:
+  state: outdated
   installDir: "Marc Ecko's Getting Up 2"
   launch:
     - config:
@@ -153759,6 +153766,7 @@
       executable: Farming Simulator 2017.app
       type: default
 447040:
+  state: outdated
   installDir: Watch_Dogs2
   launch:
     - arguments: "-uplay_steam_mode"
@@ -512521,6 +512529,7 @@
       executable: LostInTransit.exe
       type: default
 1165610:
+  state: outdated
   installDir: Titeuf Mega Party
   launch:
     - config:
@@ -555058,6 +555067,7 @@
     tchinese: 租戶賭財運
     vietnamese: Đánh Cược với Chủ Nhà
 1405440:
+  state: outdated
   cloud:
     saves:
       - path: Maldo19/The Horror of Salazar House
@@ -571908,6 +571918,8 @@
         oslist: macos
       executable: Movie Actor Trivia.app
       type: default
+1598160:
+  state: outdated
 1598230:
   installDir: KILLER INN
   launch:
@@ -604062,6 +604074,8 @@
   nameLocalized:
     koreana: "Our Adventurer Guild: 우리 모험가 길드"
     schinese: 我们的冒险者公会
+2026870:
+  state: outdated
 2027000:
   installDir: ICommissionedSomeBees2
   launch:
@@ -609437,6 +609451,7 @@
       executable: ClientLauncherR64.exe
       type: editor
 2109430:
+  state: outdated
   cloud:
     saves:
       - path: Bithell Games/identity
@@ -621094,6 +621109,8 @@
         oslist: windows
       executable: PinballFX.exe
       type: default
+2329130:
+  state: outdated
 2329690: {}
 2330110:
   cloud:
@@ -643259,6 +643276,7 @@
       executable: NuclearNightmare.exe
       type: default
 2909400:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/FINAL FANTASY VII REBIRTH/Steam/{64BitSteamID}/"
@@ -647734,6 +647752,7 @@
   nameLocalized:
     english: Reimu Needs Help!? Aunn-chan to the Rescue!
 3064040:
+  state: outdated
   cloud:
     saves:
       - path: "BMC\\Saved\\SaveGames\\{64BitSteamID}"
@@ -657148,6 +657167,7 @@
     tchinese: 螻蟻之城
 3489490: {}
 3489700:
+  state: outdated
   cloud:
     saves:
       - path: "Documents/StellarBlade/{64BitSteamID}"
@@ -667836,6 +667856,7 @@
       executable: "dosbox\\dosbox"
       type: default
 4354570:
+  state: outdated
   nameLocalized:
     english: FINAL FANTASY VII REVELATION
 4355110:
@@ -669245,6 +669266,7 @@
       executable: qwakreborn-steam.app/Contents/MacOS/qwakreborn-steam
       type: default
 4704690:
+  state: outdated
   installDir: MECCHA CHAMELEON
   launch:
     - executable: PenguinHotel.exe
@@ -670761,6 +670783,8 @@
 5678890:
   state: outdated
 5685410: {}
+5711280:
+  state: outdated
 5785190:
   nameLocalized:
     japanese: 逆転裁判：新章

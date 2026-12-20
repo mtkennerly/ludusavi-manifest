@@ -95426,6 +95426,15 @@ Bloodville:
             store: steam
   steam:
     id: 3802770
+Bloodwash:
+  files:
+    "<home>/AppData/LocalLow/Black Eyed Priest Games and Henry Hoare/Bloodwash":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1598160
 "Bloodwings: Pumpkinhead's Revenge":
   files:
     "<base>/*.PHS":
@@ -453741,6 +453750,8 @@ Meccha Chameleon:
         - config
       when:
         - os: windows
+  id:
+    lutris: meccha-chameleon--1
   installDir:
     MECCHA CHAMELEON: {}
   launch:
@@ -501828,6 +501839,15 @@ Night & Day:
             store: steam
   steam:
     id: 1097340
+Night At the Gates of Hell:
+  files:
+    "<home>/AppData/LocalLow/Black Eyed Priest Games/Night at the Gates of Hell/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2026870
 Night Blights:
   installDir:
     Night Blights: {}
@@ -599123,6 +599143,15 @@ Rewind:
             store: steam
   steam:
     id: 438260
+Rewind Or Die:
+  files:
+    HKEY_CURRENT_USER/SOFTWARE/Comp-3 Interactive/Rewind or Die:
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2329130
 Rewrite:
   alias: Rewrite+
 Rewrite+:
@@ -829619,6 +829648,11 @@ Vampire Hunters:
     Vampire_Martina-Bloody_Day_228: {}
   steam:
     id: 1060360
+Vampire Party:
+  cloud:
+    steam: true
+  steam:
+    id: 5711280
 "Vampire Slave 1: A Yaoi Visual Novel":
   installDir:
     Vampire Slave 1: {}
