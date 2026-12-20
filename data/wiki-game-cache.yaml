@@ -25735,6 +25735,15 @@ BeatShips:
     steam: true
   pageId: 134837
   steam: 1019400
+Beatblock:
+  cloud:
+    steam: true
+  lutris: beatblock
+  pageId: 224303
+  steam: 3045200
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\beatblock\\}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\beatblock\\}}"
 "Beatbuddy: On Tour":
   pageId: 35102
   steam: 412970
@@ -249530,7 +249539,14 @@ The Liar Princess and the Blind Prince:
     - "{{Game data/saves|Windows|{{P|appdata}}\\Nippon Ichi Software, Inc\\PrincessAndPrince\\{{P|uid}}\\}}"
 The Life and Suffering of Prince Jerian:
   cloud:
+    gog: true
     steam: true
+  gog: 1194008123
+  gogSide:
+    - 1290498090
+    - 1311063219
+    - 1432406750
+    - 2026920740
   lutris: the-life-and-suffering-of-prince-jerian
   pageId: 218484
   steam: 2936290

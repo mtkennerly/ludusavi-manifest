@@ -78270,6 +78270,20 @@ BeatShips:
           - store: steam
   steam:
     id: 1019400
+Beatblock:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/beatblock":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: beatblock
+  steam:
+    id: 3045200
 "Beatbuddy: On Tour":
   files:
     "<home>/AppData/LocalLow/Threaks/Beatbuddy Music Mix/PlayerPrefs.txt":
@@ -761146,6 +761160,7 @@ The Liar Princess and the Blind Prince:
     id: 3901910
 The Life and Suffering of Prince Jerian:
   cloud:
+    gog: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Schisma/The Life and Suffering of Prince Jerian/Saves/**/*.dat":
@@ -761162,7 +761177,14 @@ The Life and Suffering of Prince Jerian:
       when:
         - os: mac
           store: steam
+  gog:
+    id: 1194008123
   id:
+    gogExtra:
+      - 1290498090
+      - 1311063219
+      - 1432406750
+      - 2026920740
     lutris: the-life-and-suffering-of-prince-jerian
     steamExtra:
       - 3131940

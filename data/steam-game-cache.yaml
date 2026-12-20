@@ -15314,6 +15314,7 @@
   launch:
     - executable: MutantStormReloaded.exe
 110800:
+  state: outdated
   installDir: L.A.Noire
   launch:
     - executable: PlayLAN.exe
@@ -18633,6 +18634,7 @@
   launch:
     - executable: MadRidersGame_x86.exe
 209000:
+  state: outdated
   installDir: Batman Arkham Origins
   launch:
     - description: Single-Player
@@ -59758,6 +59760,7 @@
     - description: Launch
       executable: EPSILON.exe
 300820:
+  state: outdated
   cloud:
     saves:
       - path: Disney Interactive Studios/Toy Story 3/savedata
@@ -253240,6 +253243,7 @@
       executable: EndOfTheRoadVR.exe
       type: vr
 637090:
+  state: outdated
   installDir: BATTLETECH
   launch:
     - arguments: "-useCurrentSettings"
@@ -425811,6 +425815,7 @@
       executable: balsa.exe
       type: othervr
 977950:
+  state: outdated
   cloud:
     saves:
       - path: User
@@ -611195,6 +611200,7 @@
     schinese: 浮城
     tchinese: 浮城
 2141910:
+  state: outdated
   installDir: MTGA
   launch:
     - config:
@@ -644188,6 +644194,7 @@
   launch:
     - executable: ReSetna.exe
 2936290:
+  state: outdated
   cloud:
     saves:
       - path: "Schisma\\The Life and Suffering of Prince Jerian\\Saves\\"
@@ -647123,6 +647130,8 @@
         oslist: windows
       executable: "Riddle Tower\\Riddle Tower.exe"
       type: default
+3045200:
+  state: outdated
 3045520:
   nameLocalized:
     japanese: シー スニッファーズ
@@ -670640,6 +670649,7 @@
       executable: Dementium II.exe
 5346150: {}
 5349950:
+  state: outdated
   cloud:
     saves:
       - path: ""
