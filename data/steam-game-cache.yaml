@@ -65745,6 +65745,7 @@
       description: Launch
       executable: Agarest2.exe
 312840:
+  state: outdated
   cloud:
     saves:
       - path: Saves/
@@ -177176,6 +177177,7 @@
       type: none
 495120: {}
 495140:
+  state: outdated
   installDir: QWANT
   launch:
     - config:
@@ -234871,6 +234873,7 @@
 599090: {}
 599100: {}
 599140:
+  state: outdated
   cloud:
     saves:
       - path: Lazy Bear Games/Graveyard Keeper
@@ -299470,6 +299473,7 @@
       executable: BounceBall.exe
       type: none
 721180:
+  state: outdated
   cloud:
     saves:
       - path: Red Thread Games/Dustborn/SaveGames
@@ -336020,6 +336024,7 @@
 792280: {}
 792290: {}
 792300:
+  state: outdated
   cloud:
     saves:
       - path: "TheBeastInside\\Saved\\SaveGames"
@@ -375584,6 +375589,7 @@
       executable: SMASH IT.exe
       type: default
 870780:
+  state: outdated
   installDir: Control
   launch:
     - config:
@@ -554247,6 +554253,7 @@
     japanese: "不良少女 Detained: Too Good for School"
     schinese: 不良少女：留级生
 1394930:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -576695,6 +576702,7 @@
       executable: SlimeRancher2.exe
       type: default
 1657740:
+  state: outdated
   cloud:
     saves:
       - path: Devin Santi/Mr Sleepy Man
@@ -640162,6 +640170,7 @@
       type: default
       workingdir: launcher
 2799860:
+  state: outdated
   installDir: INAZUMA ELEVEN Victory Road
   launch:
     - config:
@@ -665656,7 +665665,8 @@
       type: default
 4058000: {}
 4061090: {}
-4062420: {}
+4062420:
+  state: outdated
 4064510:
   cloud:
     saves:
