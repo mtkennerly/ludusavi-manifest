@@ -3393,10 +3393,12 @@ A Normal Lost Phone:
     - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Accidental Queens/A Normal Lost Phone/}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Accidental Queens\\A Normal Lost Phone\\save}}"
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/Accidental Queens/A Normal Lost Phone/save}}"
-A Normal Quiz Game where you try to solve questions but the questions have tricks and gimmicks and if you get them wrong you have to beat a wacky punishment but they are kinda fun so you lowkey wanna do them even if it means getting the question wrong.:
+A Normal Quiz Game:
   cloud:
     steam: true
   pageId: 220500
+  renamedFrom:
+    - A Normal Quiz Game where you try to solve questions but the questions have tricks and gimmicks and if you get them wrong you have to beat a wacky punishment but they are kinda fun so you lowkey wanna do them even if it means getting the question wrong.
   steam: 5109940
 A Nova Califórnia:
   pageId: 70379
@@ -20520,13 +20522,17 @@ Aztez:
     - "{{Game data/saves|Windows|{{P|userprofile}}/AppData/LocalLow/TeamColorblind/Aztez/Campaign}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/com.TeamColorblind.Aztez/Campaign\n}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.config/unity3d/Team Colorblind/Aztez/Campaign}}"
-Aztlan Uncovered:
+"Aztlan Uncovered: Prologue":
   cloud:
     steam: true
+  lutris: aztlan-uncovered
   pageId: 180089
+  renamedFrom:
+    - Aztlan Uncovered
   steam: 1873510
   templates:
-    - "{{Game data/saves|Windows|{{p|localappdata}}\\AztlanUncovered\\Saved\\SaveGames}}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\AztlanUncovered\\Saved\\SaveGames\\settings.sav}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\AztlanUncovered\\Saved\\SaveGames\\saveGame.sav}}"
 Azur & Asmar:
   lutris: azur-and-asmar
   pageId: 202447
@@ -44666,6 +44672,11 @@ Chuzzle:
     - "{{Game data/config|Steam|{{p|steam}}\\steamapps\\common\\Chuzzle Deluxe\\Profiles}}"
     - "{{Game data/saves|Windows|{{p|programdata}}\\PopCap Games\\Chuzzle\\Profiles|{{p|game}}\\Profiles}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\steamapps\\common\\Chuzzle Deluxe\\Profiles}}"
+Chuzzle 2:
+  cloud:
+    steam: true
+  pageId: 224314
+  steam: 4157840
 Cibele:
   pageId: 45803
   steam: 408120
@@ -76576,6 +76587,7 @@ Echoes of Mystralia:
   steam: 2776940
 Echoes of the End:
   cloud:
+    gog: true
     steam: true
   gog: 1674598037
   lutris: echoes-of-the-end
@@ -88311,6 +88323,13 @@ Femdemic:
 Femida:
   pageId: 153981
   steam: 1167640
+Femidko Puzzle:
+  pageId: 224315
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Femidko's Studio\\Femidko Puzzle}}"
+    - "{{Game data/config|Linux|{{p|xdgconfighome}}/unity3d/Femidko's Studio/Femidko Puzzle/}}"
+    - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Femidko's Studio\\Femidko Puzzle}}"
+    - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/Femidko's Studio/Femidko Puzzle/}}"
 "Feminazi: 3000":
   pageId: 70124
   steam: 705070
@@ -128080,6 +128099,11 @@ KO Mech:
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\MAGES. Inc\\KONOSUBA_LFD}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\mages_steam\\KONOSUBA_LFD}}"
+KOTAMON:
+  cloud:
+    steam: true
+  pageId: 224317
+  steam: 4294490
 KRUM - Edge of Darkness:
   pageId: 45493
   steam: 420210
@@ -216615,6 +216639,11 @@ Smogpunk 湮霾之地:
 Smoke Town:
   pageId: 218189
   steam: 4624100
+Smoke a Billion Cigarettes:
+  cloud:
+    steam: true
+  pageId: 224320
+  steam: 5839530
 Smoke and Sacrifice:
   cloud:
     steam: true

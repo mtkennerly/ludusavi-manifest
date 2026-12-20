@@ -10866,11 +10866,13 @@ A Normal Lost Phone:
         - config
   steam:
     id: 523210
-A Normal Quiz Game where you try to solve questions but the questions have tricks and gimmicks and if you get them wrong you have to beat a wacky punishment but they are kinda fun so you lowkey wanna do them even if it means getting the question wrong.:
+A Normal Quiz Game:
   cloud:
     steam: true
   steam:
     id: 5109940
+A Normal Quiz Game where you try to solve questions but the questions have tricks and gimmicks and if you get them wrong you have to beat a wacky punishment but they are kinda fun so you lowkey wanna do them even if it means getting the question wrong.:
+  alias: A Normal Quiz Game
 A Nova Califórnia:
   installDir:
     The New California: {}
@@ -63328,14 +63330,23 @@ Aztez:
   steam:
     id: 244750
 Aztlan Uncovered:
+  alias: "Aztlan Uncovered: Prologue"
+"Aztlan Uncovered: Prologue":
   cloud:
     steam: true
   files:
-    "<winLocalAppData>/AztlanUncovered/Saved/SaveGames":
+    "<winLocalAppData>/AztlanUncovered/Saved/SaveGames/saveGame.sav":
       tags:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/AztlanUncovered/Saved/SaveGames/settings.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: aztlan-uncovered
   installDir:
     Aztlan Uncovered: {}
   launch:
@@ -137372,6 +137383,11 @@ Chuzzle:
             store: steam
   steam:
     id: 3310
+Chuzzle 2:
+  cloud:
+    steam: true
+  steam:
+    id: 4157840
 Cibele:
   id:
     steamExtra:
@@ -235224,6 +235240,7 @@ Echoes of Mystralia:
     id: 2776940
 Echoes of the End:
   cloud:
+    gog: true
     steam: true
   files:
     "<base>/TheDarken/Saved/SaveGames/*.sav":
@@ -270039,6 +270056,19 @@ Femida:
             store: steam
   steam:
     id: 1167640
+Femidko Puzzle:
+  files:
+    "<xdgConfig>/unity3d/Femidko's Studio/Femidko Puzzle":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+  registry:
+    "HKEY_CURRENT_USER/Software/Femidko's Studio/Femidko Puzzle":
+      tags:
+        - config
+        - save
 "Feminazi: 3000":
   installDir:
     FEMINAZI 3000: {}
@@ -391687,6 +391717,11 @@ KO Mech:
         - config
   steam:
     id: 2349140
+KOTAMON:
+  cloud:
+    steam: true
+  steam:
+    id: 4294490
 KRUM - Edge of Darkness:
   installDir:
     KRUM - Edge Of Darkness: {}
@@ -660490,6 +660525,11 @@ Smogpunk 湮霾之地:
 Smoke Town:
   steam:
     id: 4624100
+Smoke a Billion Cigarettes:
+  cloud:
+    steam: true
+  steam:
+    id: 5839530
 Smoke and Sacrifice:
   cloud:
     steam: true

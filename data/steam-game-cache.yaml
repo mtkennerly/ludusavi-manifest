@@ -1847,6 +1847,7 @@
         oslist: macos
       executable: Bejeweled 2 Deluxe.app
 3310:
+  state: outdated
   installDir: Chuzzle Deluxe
   launch:
     - config:
@@ -16729,6 +16730,7 @@
       executable: ck2.app
       type: option1
 203810:
+  state: outdated
   installDir: Dear Esther
   launch:
     - config:
@@ -19391,6 +19393,7 @@
         oslist: macos
       executable: Offspring Fling.app
 211400:
+  state: outdated
   cloud:
     saves:
       - path: "My Games\\Deadlight"
@@ -26020,6 +26023,7 @@
       description: Launch
       executable: Binaries/Win64/KFGame.exe
 232430:
+  state: outdated
   cloud:
     saves:
       - path: The Fullbright Company/Gone Home
@@ -433227,6 +433231,7 @@
       executable: Kaidi.exe
       type: none
 996580:
+  state: outdated
   installDir: Spyro Reignited Trilogy
   launch:
     - executable: Spyro.exe
@@ -465214,6 +465219,7 @@
       executable: BL00 (Mac).app
       type: default
 1064460:
+  state: outdated
   installDir: Murder House
   launch:
     - config:
@@ -538000,6 +538006,7 @@
       executable: skrotd3d.exe
       type: default
 1257360:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -541555,6 +541562,7 @@
       executable: restored.exe
       type: option2
 1284080:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Legion/Saves
@@ -552865,6 +552873,7 @@
       executable: Indoorlands.x86_64
       type: default
 1378990:
+  state: outdated
   cloud:
     saves:
       - path: CrashBandicoot4/Saved/SaveGames
@@ -572351,6 +572360,7 @@
       type: option1
       workingdir: "DOSBox\\Configuration"
 1601970:
+  state: outdated
   cloud:
     saves:
       - path: RotoristWorkshop/Tunguska/
@@ -592436,6 +592446,7 @@
   launch:
     - executable: et.exe
 1873510:
+  state: outdated
   cloud:
     saves:
       - path: AztlanUncovered/Saved/SaveGames
@@ -616262,6 +616273,7 @@
   nameLocalized:
     schinese: 幽灵行动：断点
 2231450:
+  state: outdated
   cloud:
     saves:
       - path: PizzaTower_GM2
@@ -640854,6 +640866,7 @@
   launch:
     - executable: hotwheels3.exe
 2821610:
+  state: outdated
   cloud:
     saves:
       - path: TheDarken/Saved/SaveGames
@@ -652593,6 +652606,7 @@
     tchinese: "吸血鬼爬行者: 屠戮地牢的吸血鬼倖存者"
 3267460: {}
 3268150:
+  state: outdated
   cloud:
     saves:
       - path: Peregrino/Saved/SaveGames
@@ -654223,6 +654237,7 @@
     schinese: 摔跤擂台物语 (Pro Wrestler Story)
     tchinese: 摔角擂臺物語 (Pro Wrestler Story)
 3335310:
+  state: outdated
   cloud:
     saves:
       - path: Remothered3/Saved/SaveGames
@@ -662489,6 +662504,7 @@
       description: "Habbo Hotel: Origins [Spanish - XL Client]"
       executable: HabboHotel-oes-xl.exe
 3810510:
+  state: outdated
   cloud:
     saves:
       - path: Visuwyg/DERELIKT/PersistentData/Release
@@ -663057,6 +663073,7 @@
     schinese: 猿公剑
     tchinese: 猿公劍
 3849000:
+  state: outdated
   cloud:
     saves:
       - path: The_Holy_Fool/Saved/SaveGames
@@ -663283,6 +663300,7 @@
       executable: "Avernum 4 Greed and Glory.app\\Contents\\MacOS\\Avernum 4 Greed and Glory"
       type: default
 3882410:
+  state: outdated
   cloud:
     saves:
       - path: "Qliphah/Saved/SaveGames/{Steam3AccountID}"
@@ -666403,6 +666421,8 @@
       executable: The5thFloor.exe
   nameLocalized:
     schinese: 黑暗密友：望升院
+4157840:
+  state: outdated
 4158610:
   cloud:
     saves:
@@ -667511,6 +667531,8 @@
   installDir: Wet Wealth
   launch:
     - executable: Wet Wealth.exe
+4294490:
+  state: outdated
 4295810:
   nameLocalized:
     english: "A Whisper of Fall: Jinyiwei"
@@ -670348,7 +670370,8 @@
   installDir: Penis Bird
   launch:
     - executable: Penis_Bird.exe
-5109940: {}
+5109940:
+  state: outdated
 5131800:
   nameLocalized:
     russian: "Герой Королевства: Отголоски"
@@ -670762,6 +670785,7 @@
       executable: NORTHMEN.exe
       type: default
 5503620:
+  state: outdated
   nameLocalized:
     schinese: 炸了还是烟花
 5511700: {}
@@ -670791,6 +670815,8 @@
 5786220:
   state: outdated
 5829510:
+  state: outdated
+5839530:
   state: outdated
 34004563: {}
 3221903386: {}
