@@ -43071,6 +43071,7 @@ Chessmaster Challenge:
     - "{{Game data/config|Windows|{{P|appdata}}\\Chessmaster Challenge\\}}"
     - "{{Game data/saves|Windows|{{P|appdata}}\\Chessmaster Challenge\\}}"
 "Chessmaster: Grandmaster Edition":
+  lutris: chessmaster-grandmaster-edition
   pageId: 6186
   steam: 15260
   templates:
@@ -70213,6 +70214,7 @@ Draconic Route:
   gog: 1207664273
   gogSide:
     - 1207659250
+  lutris: dracula-4-shadow-of-the-dragon
   pageId: 50186
   steam: 279560
   templates:
@@ -70222,6 +70224,7 @@ Draconic Route:
   gog: 1207664283
   gogSide:
     - 1207659250
+  lutris: dracula-5-the-blood-legacy
   pageId: 50977
   steam: 279560
   templates:
@@ -94093,9 +94096,14 @@ Foxus:
 Foxy Dumplings:
   cloud:
     steam: true
+  gog: 1832049867
+  gogSide:
+    - 2095469364
+  lutris: foxy-dumplings
   pageId: 212223
   steam: 4184130
   steamSide:
+    - 4454370
     - 4731190
 FoxyLand:
   pageId: 73248
@@ -187738,6 +187746,7 @@ Puzzle Pelago - A Drag & Drop Economy:
   pageId: 135703
   steam: 1064540
 Puzzle Pirates:
+  lutris: puzzle-pirates
   pageId: 40916
   steam: 99910
 "Puzzle Pirates: Dark Seas":
@@ -206546,8 +206555,11 @@ Scions of Fate:
   pageId: 78431
   steam: 747970
 "Scooby Doo! & Looney Tunes Cartoon Universe: Adventure":
+  malformed: true
   pageId: 49919
   steam: 294280
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\Saved Games\\}}"
 "Scooby-Doo 2: Monsters Unleashed":
   pageId: 90732
   templates:
@@ -207346,6 +207358,11 @@ Seals of the Bygone:
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\Config.dat}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Pilots.dat}}"
+Search Party:
+  pageId: 224340
+  steam: 1418540
+  templates:
+    - "{{Game data/saves|Windows| %USERPROFILE%\\AppData\\LocalLow\\games by lum\\SEARCH PARTY DIRECTORS CUT\\saveData}}"
 Search and Rescue:
   pageId: 223652
 Search and Rescue 2:
@@ -217126,6 +217143,12 @@ Sniper Fury:
 Sniper Hunter Adventure 3D:
   pageId: 72808
   steam: 723190
+Sniper Killer:
+  lutris: sniper-killer
+  pageId: 224342
+  steam: 2389570
+  templates:
+    - "{{Game data/saves|Windows| %USERPROFILE%\\AppData\\LocalLow\\Black Eyed Priest Games\\Sniper Killer}}"
 Sniper Rust VR:
   pageId: 72969
   steam: 710740
@@ -275582,6 +275605,7 @@ Visions of Mana:
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\Documents}}\\My Games\\VisionsofMana\\Steam\\{{P|uid}}\\Saved\\SaveGames\\|{{P|localappdata}}\\VisionsofMana\\Saved\\Config\\WindowsNoEditor}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\Documents}}\\My Games\\VisionsofMana\\Steam\\{{P|uid}}\\Saved\\SaveGames\\}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\39EA002F.VSIONSofMANA_n746a19ndrrjg\\SystemAppData\\wgs\\}}"
 Visions of Zosimos:
   pageId: 69212
   steam: 602600

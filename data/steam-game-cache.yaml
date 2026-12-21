@@ -2098,6 +2098,7 @@
     - executable: "Conquests\\Civ3Conquests.exe"
       workingdir: Conquests
 3920:
+  state: outdated
   installDir: "Sid Meier's Pirates!"
   launch:
     - executable: Pirates!.exe
@@ -5216,6 +5217,7 @@
       type: none
       workingdir: Binaries
 13560:
+  state: outdated
   installDir: Splinter Cell
   launch:
     - executable: "system\\splintercell.exe"
@@ -5329,6 +5331,7 @@
   launch:
     - executable: commonplayer.exe
 15170:
+  state: outdated
   installDir: Heroes of Might and Magic 5
   launch:
     - executable: "bin\\H5_Game.exe"
@@ -5356,6 +5359,7 @@
     - executable: "bin\\BA2.exe"
       workingdir: bin
 15260:
+  state: outdated
   installDir: Chessmaster Grandmaster Edition
   launch:
     - executable: gu.exe
@@ -9090,6 +9094,7 @@
       description: Launch Aztaka!
       executable: Aztaka
 37200:
+  state: outdated
   installDir: Chessmaster
   launch:
     - executable: chess.exe
@@ -14822,6 +14827,7 @@
         oslist: linux
       executable: "java_vm\\bin\\java"
 99910:
+  state: outdated
   installDir: Puzzle Pirates
   launch:
     - arguments: "-Dsun.java2d.d3d=false -jar getdown-dop.jar . client"
@@ -47329,6 +47335,7 @@
       executable: pretentiousgame.app
       type: option1
 279560:
+  state: outdated
   installDir: Dracula 5 The Blood Legacy
   launch:
     - config:
@@ -53184,6 +53191,7 @@
       description: Launch
       executable: Dracula The Last Sanctuary.app
 289840:
+  state: outdated
   installDir: Dracula The Path of the Dragon
   launch:
     - config:
@@ -56270,6 +56278,7 @@
       description: Launch
       executable: Millie.x86
 294280:
+  state: outdated
   installDir: Scooby-Doo! & Looney Tunes Cartoon Universe Adventure
   launch:
     - config:
@@ -239544,6 +239553,7 @@
     schinese: 战律
     tchinese: 戰律
 607080:
+  state: outdated
   cloud:
     saves:
       - path: Psychonauts2/Saved/SaveGames
@@ -489248,6 +489258,7 @@
 1116560: {}
 1116570: {}
 1116580:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/Shady Part of Me/{Steam3AccountID}"
@@ -553410,6 +553421,7 @@
       type: none
 1384070: {}
 1384160:
+  state: outdated
   cloud:
     saves:
       - path: "GGST/Saved/SaveGames/{Steam3AccountID}"
@@ -556282,6 +556294,8 @@
         oslist: windows
       executable: Lonesome Village.exe
       type: default
+1418540:
+  state: outdated
 1418990:
   installDir: Unicorns on Unicycles
   launch:
@@ -558178,6 +558192,7 @@
   nameLocalized:
     schinese: 爱与战争：天选英雄
 1433500:
+  state: outdated
   installDir: Hotel Transylvania 4
   launch:
     - executable: Hotel Transylvania 4.exe
@@ -582789,6 +582804,7 @@
       executable: Hunkenstein.exe
       type: default
 1731070:
+  state: outdated
   cloud:
     saves:
       - path: AcmeGS/Asterigos/Saved/SaveGames
@@ -587861,6 +587877,7 @@
   nameLocalized:
     japanese: レイヤーセクション™ & ギャラクティックアタック™ Sトリビュート
 1805480:
+  state: outdated
   cloud:
     saves:
       - path: "Sega/LikeADragonIshin/{Steam3AccountID}"
@@ -623836,6 +623853,8 @@
         oslist: linux
       executable: 2Volt.x86_64
       type: default
+2389570:
+  state: outdated
 2389830:
   cloud:
     saves:
@@ -629380,6 +629399,7 @@
       executable: All We Need.exe
       type: default
 2490990:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/VisionsofMana/Steam/{64BitSteamID}/Saved/SaveGames/"
@@ -650919,6 +650939,7 @@
   launch:
     - executable: SpeedRunners 2.exe
 3183970:
+  state: outdated
   cloud:
     saves:
       - path: Limited Run Games/Gex Trilogy/
@@ -665133,6 +665154,7 @@
       executable: sgre_steam_d.exe
       type: option3
 4013150:
+  state: outdated
   nameLocalized:
     japanese: Ondeh Ondeh カヤのうまみ大冒険
     koreana: Ondeh Ondeh 카야의 달짝 쿵짝 대모험
@@ -666680,6 +666702,7 @@
   nameLocalized:
     schinese: 辐城：末日余生
 4184130:
+  state: outdated
   nameLocalized:
     japanese: キツネの餃子
     koreana: 폭시 덤플링
