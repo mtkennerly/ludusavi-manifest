@@ -38840,6 +38840,12 @@ Ancient Abyss:
   steam:
     id: 973450
 "Ancient Aliens: The Game":
+  files:
+    "C:/Users/<storeUserId>/AppData/Roaming/com.c5games.AncientAliens/Local Store/userData.txt":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Ancient Aliens: {}
   launch:
@@ -353762,6 +353768,18 @@ Hoops VR:
     Hoops VR: {}
   steam:
     id: 487770
+"Hooters: Road Trip":
+  files:
+    "<base>/SAVE/<storeUserId>/<storeUserId>.PLR":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/VIDEO.CFG":
+      tags:
+        - config
+      when:
+        - os: windows
 Hop Step Sing! Astral Piece:
   installDir:
     Hop Step Sing! Astral Piece: {}
@@ -357052,6 +357070,10 @@ House of Velez Part 1:
         - save
       when:
         - os: windows
+  id:
+    lutris: house-of-velez-part-1
+    steamExtra:
+      - 1061740
   installDir:
     House of Velez part 1: {}
   launch:
@@ -790513,7 +790535,23 @@ Tiny Force Deluxe:
   steam:
     id: 688620
 Tiny Fortress:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/4352900/remote/tiny_fortress_v1_0_save.dat":
+      tags:
+        - config
+        - save
+      when:
+        - store: steam
+    "<winAppData>/Godot/app_userdata/Tiny Fortress/Tiny Fortress v1.0.save":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   id:
+    lutris: tiny-fortress
     steamExtra:
       - 4613880
   installDir:

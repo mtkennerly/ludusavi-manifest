@@ -12572,6 +12572,8 @@ Ancient Abyss:
 "Ancient Aliens: The Game":
   pageId: 201728
   steam: 1998260
+  templates:
+    - "{{Game data/saves|Windows|C:\\Users\\{{P|uid}}\\AppData\\Roaming\\com.c5games.AncientAliens\\Local Store\\userData.txt}}"
 Ancient Amuletor VR:
   pageId: 64592
   steam: 665340
@@ -115699,6 +115701,9 @@ Hoops VR:
   steam: 487770
 "Hooters: Road Trip":
   pageId: 90845
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\VIDEO.CFG}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\SAVE\\{{p|uid}}\\{{p|uid}}.PLR}}"
 Hop Step Sing! Astral Piece:
   pageId: 156183
   steam: 1204930
@@ -116875,8 +116880,11 @@ House of Snark 6-in-1 Bundle:
   pageId: 42227
   steam: 486810
 House of Velez Part 1:
+  lutris: house-of-velez-part-1
   pageId: 72973
   steam: 724010
+  steamSide:
+    - 1061740
   templates:
     - "{{Game data/saves|Windows|{{p|localappdata}}\\HouseofVelez_Pt1\\User Data\\Default}}"
 House of the Dying Sun:
@@ -259303,12 +259311,20 @@ Tiny Force Deluxe:
   pageId: 72246
   steam: 688620
 Tiny Fortress:
+  cloud:
+    steam: true
+  lutris: tiny-fortress
   pageId: 216381
   renamedFrom:
     - Tiny Towers
   steam: 4352900
   steamSide:
     - 4613880
+  templates:
+    - "{{Game data/config|Windows|{{P|appdata}}\\Godot\\app_userdata\\Tiny Fortress\\Tiny Fortress v1.0.save}}"
+    - "{{Game data/config|Steam|{{P|steam}}\\userdata\\{{p|uid}}\\4352900\\remote\\tiny_fortress_v1_0_save.dat}}"
+    - "{{Game data/saves|Windows|{{P|appdata}}\\Godot\\app_userdata\\Tiny Fortress\\Tiny Fortress v1.0.save}}"
+    - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{p|uid}}\\4352900\\remote\\tiny_fortress_v1_0_save.dat}}"
 Tiny Garden:
   cloud:
     steam: true

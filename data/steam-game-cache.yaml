@@ -179,6 +179,7 @@
         oslist: linux
       executable: hl.sh
 220:
+  state: outdated
   cloud:
     saves:
       - path: hl2/save
@@ -2646,6 +2647,7 @@
       description: Configure
       executable: Config.exe
 4730:
+  state: outdated
   installDir: Outrun2006 Coast 2 Coast
   launch:
     - executable: OR2006C2C.EXE
@@ -4826,6 +4828,7 @@
   launch:
     - executable: manhunt.exe
 12140:
+  state: outdated
   installDir: Max Payne
   launch:
     - executable: maxpayne.exe
@@ -8192,6 +8195,7 @@
   launch:
     - executable: Df.exe
 32630:
+  state: outdated
   installDir: Delta Force 2
   launch:
     - executable: Df2.exe
@@ -11379,6 +11383,7 @@
     - description: Play Wasteland Angel
       executable: "./bin/x86/dx9/Angel.exe"
 46540:
+  state: outdated
   installDir: Trapped Dead
   launch:
     - executable: "bin\\TrappedDead.exe"
@@ -16692,6 +16697,7 @@
       description: Play Q.U.B.E. Mac
       executable: Q.U.B.E.app
 203750:
+  state: outdated
   cloud:
     saves:
       - path: savedata
@@ -25534,6 +25540,7 @@
     - description: Launch FINAL FANTASY XI Config Utility
       executable: "SquareEnix\\FINAL FANTASY XI\\ToolsUS\\FINAL FANTASY XI Config.exe"
 230410:
+  state: outdated
   installDir: Warframe
   launch:
     - arguments: "-cluster:public -registry:Steam"
@@ -35467,6 +35474,7 @@
       description: Scenario Editor
       executable: Editor.exe
 253230:
+  state: outdated
   cloud:
     saves:
       - path: HatinTimeGame/SaveData
@@ -53526,6 +53534,7 @@
       description: Launch
       executable: volt.app
 290300:
+  state: outdated
   cloud:
     saves:
       - path: /my games/double damage games/rebelgalaxy/
@@ -65006,6 +65015,7 @@
       description: Config
       executable: startup_setting.exe
 311770:
+  state: outdated
   cloud:
     saves:
       - path: "DisneyInteractiveStudios\\LEGOPirates\\SavedGames"
@@ -103833,6 +103843,7 @@
     - description: Launch
       executable: DDDA.exe
 367520:
+  state: outdated
   cloud:
     saves:
       - path: Team Cherry/Hollow Knight
@@ -224058,6 +224069,7 @@
     - executable: DarkParables_JackAndTheSkyKingdom_CE.exe
       type: none
 578330:
+  state: outdated
   installDir: LEGO City Undercover
   launch:
     - config:
@@ -247071,6 +247083,7 @@
       executable: NA_The_Turning_Thorn.exe
       type: default
 622650:
+  state: outdated
   cloud:
     saves:
       - path: Joey Drew Studios/Bendy and the Ink Machine/Saves
@@ -300825,6 +300838,7 @@
   launch:
     - executable: Uragun.exe
 724010:
+  state: outdated
   installDir: House of Velez part 1
   launch:
     - config:
@@ -390296,6 +390310,7 @@
       executable: Her.exe
       type: default
 899770:
+  state: outdated
   cloud:
     saves:
       - path: Eleventh Hour Games/Last Epoch/Saves
@@ -436363,6 +436378,7 @@
       executable: CrumblingWorld.x86_64
       type: default
 1003590:
+  state: outdated
   cloud:
     saves:
       - path: "TetrisEffect/Saved/SaveGames/{Steam3AccountID}"
@@ -436939,6 +436955,7 @@
     schinese: 乌龙功夫球
     tchinese: 烏龍功夫球
 1004640:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/FINAL FANTASY TACTICS - The Ivalice Chronicles/Steam/{64BitSteamID}"
@@ -535471,6 +535488,7 @@
     schinese: "秋叶脱物语: Hellbound & Debriefed"
     tchinese: "秋葉脫物語: Hellbound & Debriefed"
 1237320:
+  state: outdated
   cloud:
     saves:
       - path: "SEGA/SonicFrontiers/steam/{64BitSteamID}"
@@ -553776,6 +553794,7 @@
     schinese: 人类一败涂地2
     tchinese: 人類一敗塗地2
 1388590:
+  state: outdated
   installDir: Yakuza 6 - The Song of Life
   launch:
     - executable: Yakuza6.exe
@@ -601627,6 +601646,7 @@
       executable: GreedFall2DO.exe
       type: default
 1998260:
+  state: outdated
   installDir: Ancient Aliens
   launch:
     - config:
@@ -609887,6 +609907,7 @@
     - executable: TenebrisSomnia.exe
       type: default
 2121980:
+  state: outdated
   cloud:
     saves:
       - path: void_stranger
@@ -629002,6 +629023,7 @@
       executable: "Beecarbonize.app\\Contents\\MacOS\\Beecarbonize"
       type: default
 2486820:
+  state: outdated
   cloud:
     saves:
       - path: "SEGA/SonicRacingCrossWorlds/steam/{64BitSteamID}"
@@ -630471,6 +630493,7 @@
       executable: DoronkoWanko.exe
 2513150: {}
 2513280:
+  state: outdated
   cloud:
     saves:
       - path: "SEGA/SONIC_X_SHADOW_GENERATIONS/steam/{64BitSteamID}"
@@ -647963,6 +647986,7 @@
   nameLocalized:
     tchinese: 銀河飛將：無敵艦隊
 3067110:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -648619,7 +648643,8 @@
         oslist: windows
       executable: Eden Survivors.exe
       type: default
-3073940: {}
+3073940:
+  state: outdated
 3074340:
   installDir: VHS
   launch:
@@ -651060,6 +651085,7 @@
     english: "Excavation Alliance: CaDoRaMo"
     schinese: 勘洞联盟 CaDoRaMo
 3195790:
+  state: outdated
   cloud:
     saves:
       - path: Dark Machine/White Knuckle/
@@ -667311,6 +667337,7 @@
     koreana: 먀법사
     schinese: 喵出法随
 4252340:
+  state: outdated
   installDir: CPM2
   launch:
     - config:
@@ -667918,6 +667945,7 @@
       executable: "dosbox\\dosbox"
       type: manual
 4352900:
+  state: outdated
   installDir: Tiny Fortress
   launch:
     - config:
@@ -669113,6 +669141,7 @@
         oslist: windows
       executable: Apple Picker.exe
 4576490:
+  state: outdated
   installDir: Casualties Unknown
   launch:
     - executable: CasualtiesUnknown.exe
