@@ -16101,6 +16101,11 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! - A Reckless Disregard for Gravity:
   steam:
     id: 15520
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
+  registry:
+    HKEY_CURRENT_USER/Software/Dejobaan Games/Aaaaa!:
+      tags:
+        - config
+        - save
   steam:
     id: 1372460
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
@@ -21134,7 +21139,15 @@ Adventure Slime:
   steam:
     id: 1146500
 "Adventure Time: Explore the Dungeon Because I Don't Know!":
+  cloud:
+    steam: true
   files:
+    "<root>/userdata/<storeUserId>/243560/remote":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Wayforward Technologies/AdventureTime":
       tags:
         - config
@@ -172215,14 +172228,22 @@ Cyberpunk 2077:
           store: microsoft
   id:
     gogExtra:
+      - 1210145208
       - 1256837418
       - 1274966284
       - 1373464609
       - 1423049311
+      - 1445725644
+      - 1459079811
       - 1475517224
       - 1486144755
       - 1548764757
       - 1597316373
+      - 1767557854
+      - 1919287399
+      - 2011617304
+      - 2039408981
+      - 2116847748
     lutris: cyberpunk-2077
     steamExtra:
       - 1495710
@@ -192797,6 +192818,9 @@ Deficis:
             store: steam
   steam:
     id: 377220
+Defilade:
+  steam:
+    id: 5246700
 Definitely Sneaky but Not Sneaky:
   files:
     "<base>/levels_editor_local.txt":
@@ -221093,14 +221117,12 @@ Dressmaker:
   cloud:
     steam: true
   files:
-    "<home>/AppData/LocalLow/Cozy Lives/Dressmaker":
+    /AppData/LocalLow/Cozy Lives/Dressmaker:
+      tags:
+        - config
+        - save
       when:
         - os: windows
-          store: steam
-    "<home>/Documents/Cozy Lives/Dressmaker":
-      when:
-        - os: mac
-          store: steam
   id:
     lutris: dressmaker--1
   installDir:
@@ -650688,6 +650710,13 @@ Silver Knight:
             store: steam
   steam:
     id: 432170
+Silver Palace:
+  files:
+    "<winLocalAppData>/SilverPalace/Saved/Config/Windows/Engine.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 Silver Pines:
   cloud:
     steam: true

@@ -10752,6 +10752,7 @@
   launch:
     - executable: RedRiverLauncher.exe
 44350:
+  state: outdated
   installDir: grid 2
   launch:
     - config:
@@ -30498,6 +30499,7 @@
       executable: "bin\\Watch_Dogs.exe"
       workingdir: bin
 243560:
+  state: outdated
   installDir: Adventure Time  Explore the Dungeon Because I DON’T KNOW!
   launch:
     - description: Launch Game
@@ -36567,6 +36569,7 @@
       description: Launch
       executable: "./AOGame.app/Contents/MacOS/AOGame"
 255220:
+  state: outdated
   installDir: GRID Autosport
   launch:
     - config:
@@ -113406,6 +113409,7 @@
       type: default
       workingdir: MacOS/
 380860:
+  state: outdated
   installDir: Barbara-ian
   launch:
     - config:
@@ -129039,6 +129043,7 @@
       executable: Utopia9.app/Contents/MacOS/Utopia9
       type: default
 405010:
+  state: outdated
   installDir: Bitardia
   launch:
     - config:
@@ -138853,6 +138858,7 @@
       executable: AOSR.app
       type: none
 421110:
+  state: outdated
   cloud:
     saves:
       - path: SavesDir
@@ -166697,6 +166703,7 @@
       executable: The Last Time.x86
       type: default
 468070:
+  state: outdated
   installDir: 90 Minute Fever
   launch:
     - arguments: "webservice=https://live.90minutefever.com/90mf-api-server/restenc/ accountConnect=true"
@@ -213091,6 +213098,7 @@
       executable: ClubNaughty.exe
       type: default
 558990:
+  state: outdated
   cloud:
     saves:
       - path: "{64BitSteamID}"
@@ -218690,6 +218698,7 @@
       executable: pivotpilot.app
       type: default
 569370:
+  state: outdated
   installDir: Bitdude
   launch:
     - executable: Bitdude.exe
@@ -248685,6 +248694,7 @@
       type: default
 626460: {}
 626500:
+  state: outdated
   installDir: 30th Century Post Office
   launch:
     - config:
@@ -264652,6 +264662,7 @@
       executable: DFCO
       type: default
 661290:
+  state: outdated
   installDir: Arizona Derby
   launch:
     - arguments: "-fullscreen"
@@ -271244,6 +271255,7 @@
       executable: Magic Forest.exe
       type: default
 672300:
+  state: outdated
   installDir: Air Traffic Disruptor
   launch:
     - config:
@@ -294854,6 +294866,7 @@
       executable: "YBit.app\\Contents\\MacOS\\YBit"
       type: default
 712700:
+  state: outdated
   installDir: Black Friday The Game
   launch:
     - config:
@@ -302523,6 +302536,7 @@
       executable: thelostwizard.exe
       type: default
 727130:
+  state: outdated
   cloud:
     saves:
       - path: Isolated Games/Between the Stars
@@ -318182,7 +318196,8 @@
         oslist: windows
       executable: oedipus.exe
       type: default
-757550: {}
+757550:
+  state: outdated
 757580:
   installDir: EndlessInside
   launch:
@@ -319556,7 +319571,8 @@
     - executable: Chineze.exe
       type: default
 760240: {}
-760250: {}
+760250:
+  state: outdated
 760300:
   installDir: Ender Story Chapter 1
   launch:
@@ -366575,7 +366591,8 @@
       executable: FinalBuild.exe
       type: othervr
 854340: {}
-854380: {}
+854380:
+  state: outdated
 854390:
   installDir: Doors Push or Pull
   launch:
@@ -448863,7 +448880,8 @@
         oslist: windows
       executable: SteamDolls2D.exe
       type: default
-1030780: {}
+1030780:
+  state: outdated
 1030810: {}
 1030830:
   installDir: Mafia II Definitive Edition
@@ -471819,6 +471837,7 @@
       executable: Game.exe
       type: none
 1078610:
+  state: outdated
   installDir: RuneChild
   launch:
     - config:
@@ -488405,6 +488424,7 @@
       executable: Game.exe
       type: default
 1114660:
+  state: outdated
   installDir: 4K Bricks Breaker Plus
   launch:
     - config:
@@ -513592,6 +513612,7 @@
       executable: WiseguyPrototype.exe
       type: default
 1167760:
+  state: outdated
   cloud:
     saves:
       - path: "The4Islands\\Saved\\SaveGames"
@@ -532161,6 +532182,7 @@
       executable: SvW 2.exe
       type: none
 1217060:
+  state: outdated
   installDir: Gunfire Reborn
   launch:
     - config:
@@ -567392,6 +567414,7 @@
   nameLocalized:
     koreana: "KINGDOM of the DEAD - 킹덤 오브 더 데드 "
 1547540:
+  state: outdated
   nameLocalized:
     koreana: "They Are Here: 외계인 납치 호러"
     schinese: "异星降临: 外星人绑架事件"
@@ -571855,6 +571878,7 @@
     schinese: 林中小女巫
     tchinese: 林中小女巫
 1596170:
+  state: outdated
   installDir: One True Hero
   launch:
     - config:
@@ -598183,6 +598207,7 @@
       executable: Dragon_Caffi.x86_64
       type: default
 1943610:
+  state: outdated
   installDir: Aero Tales Online The World
   launch:
     - config:
@@ -622755,7 +622780,8 @@
   launch:
     - executable: Flint.exe
       type: default
-2366590: {}
+2366590:
+  state: outdated
 2366970:
   cloud:
     saves:
@@ -645420,6 +645446,7 @@
     english: Madoka Magica Magia Exedra
     japanese: 魔法少女まどか☆マギカ Magia Exedra
 2988580:
+  state: outdated
   cloud:
     saves:
       - path: "Sega/Yakuza0_DirectorsCut/Steam/{Steam3AccountID}"
@@ -650220,6 +650247,7 @@
       executable: CTT.app
       type: default
 3161310:
+  state: outdated
   cloud:
     saves:
       - path: Hela/Saved/SaveGames
@@ -654957,7 +654985,8 @@
     english: "Bessie's Milk Delivery"
     japanese: バッファローとエロトラップダンジョン
     schinese: 巴夫罗与色情陷阱迷宫
-3367820: {}
+3367820:
+  state: outdated
 3368250:
   cloud:
     saves:
@@ -656405,6 +656434,7 @@
     japanese: 初音ミク ロジックペイントS+
 3447740: {}
 3448650:
+  state: outdated
   cloud:
     saves:
       - path: "AFE2/Saved/SaveGames/{64BitSteamID}/"
@@ -663602,7 +663632,8 @@
         oslist: windows
       executable: CelebrityPoker.exe
       type: default
-3899880: {}
+3899880:
+  state: outdated
 3900950: {}
 3901910:
   cloud:
@@ -665207,6 +665238,7 @@
     schinese: 掘地求财：铲友齐上阵
     tchinese: 掘地求財：土給得
 4019220:
+  state: outdated
   cloud:
     saves:
       - path: Cozy Lives/Dressmaker
@@ -668408,7 +668440,8 @@
     schinese: 漫漫绿洲 WATERFUL
     spanish: "WATERFUL: un pequeño constructor de oasis"
     tchinese: 漫漫綠洲 WATERFUL
-4414560: {}
+4414560:
+  state: outdated
 4415120:
   installDir: Growing My Manhole
   launch:
@@ -668693,7 +668726,8 @@
   installDir: The 7th Guest Remake
   launch:
     - executable: The7thGuestVR.exe
-4503570: {}
+4503570:
+  state: outdated
 4504840:
   nameLocalized:
     german: Geheimakte Tunguska - Remastered
@@ -670586,6 +670620,8 @@
 5233100:
   state: outdated
 5244970:
+  state: outdated
+5246700:
   state: outdated
 5254020: {}
 5257930:
