@@ -23997,6 +23997,7 @@
 * [Shimmer](https://www.pcgamingwiki.com/wiki/?curid=104905)
 * [Shin Koihime Musou: Otome Taisen Sangokushi Engi](https://www.pcgamingwiki.com/wiki/?curid=168126)
 * [Shin Megami Tensei: If...](https://www.pcgamingwiki.com/wiki/?curid=223266)
+* [Shin Theme Park](https://www.pcgamingwiki.com/wiki/?curid=224346)
 * [Shine's Adventures 2 (Zombie Attack)](https://www.pcgamingwiki.com/wiki/?curid=140795)
 * [Shine's Adventures 3 (Sea Fight)](https://www.pcgamingwiki.com/wiki/?curid=155620)
 * [Shine's Adventures 5(World Of Box)](https://www.pcgamingwiki.com/wiki/?curid=153650)

@@ -211437,6 +211437,8 @@ Shin Sangokumusou 6 with Moushouden:
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\TecmoKoei\\{{LocalizedPath|Shin Sangokumusou 6 with Moushouden}}\\|{{p|userprofile\\Documents}}\\TecmoKoei\\{{LocalizedPath|Shin Sangokumusou 6 with Moushouden}}\\inputmap*.dat}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\TecmoKoei\\{{LocalizedPath|Shin Sangokumusou 6 with Moushouden}}\\Savedata\\save.dat}}"
+Shin Theme Park:
+  pageId: 224346
 "Shin-chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey":
   cloud:
     steam: true

@@ -19931,6 +19931,7 @@
       executable: LEGOBatman2.exe
       workingdir: ""
 213350:
+  state: outdated
   installDir: MDK 2 HD
   launch:
     - config:
@@ -372886,6 +372887,7 @@
       executable: Definitive/Beat Stickman.x86_64
       type: option1
 866020:
+  state: outdated
   installDir: Growtopia
   launch:
     - arguments: "-uplay_steam_mode -upc_steam_free_package_id 64280"
@@ -561195,6 +561197,7 @@
       executable: DOSBox.exe
       type: option3
 1462570:
+  state: outdated
   installDir: Lost in Random
   launch:
     - executable: "steam2ea://launchgame/1462570?platform=steam&theme=lir"
@@ -564494,6 +564497,7 @@
       executable: HEXAD.exe
       type: none
 1507580:
+  state: outdated
   cloud:
     saves:
       - path: Dumativa/Enigma
@@ -597362,6 +597366,7 @@
   nameLocalized:
     schinese: 索利斯堡
 1931770:
+  state: outdated
   cloud:
     saves:
       - path: "Rundisc/Chants Of Sennaar/Steam_{64BitSteamID}"
@@ -603402,6 +603407,7 @@
   nameLocalized:
     schinese: 越来越黑暗 Dark and Darker
 2017080:
+  state: outdated
   installDir: Nickelodeon All-Star Brawl 2
   launch:
     - executable: Nickelodeon All-Star Brawl 2.exe
@@ -623639,7 +623645,8 @@
         oslist: windows
       executable: ConsortiumGame.exe
       type: default
-2381520: {}
+2381520:
+  state: outdated
 2383120:
   installDir: Garten of Banban 4
   launch:
@@ -633028,7 +633035,8 @@
       executable: Railbreak.exe
       type: default
 2587620: {}
-2588830: {}
+2588830:
+  state: outdated
 2590150:
   installDir: FaaastPenguin
   launch:
@@ -655460,6 +655468,7 @@
       description: Start in Compatibility Mode
       executable: Maze Mice.x86_64
 3385670:
+  state: outdated
   installDir: World of Goo 2
   launch:
     - config:
@@ -663614,7 +663623,8 @@
         oslist: linux
       executable: KeineExpandingClass.x86_64
 3895110: {}
-3895130: {}
+3895130:
+  state: outdated
 3895170:
   installDir: Intuitive Level Design
   launch:
@@ -667449,6 +667459,7 @@
 4265090:
   state: outdated
 4266320:
+  state: outdated
   nameLocalized:
     japanese: インジャスティス™ 3
     schinese: 不义联盟™ 3
