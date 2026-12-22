@@ -85861,6 +85861,8 @@ Bionicle Heroes:
         - save
       when:
         - os: windows
+  id:
+    lutris: bionicle-heroes
 "Bionicle: The Game":
   files:
     "<winDocuments>/LEGO Interactive/Bionicle/Configuration":
@@ -85873,6 +85875,8 @@ Bionicle Heroes:
         - save
       when:
         - os: windows
+  id:
+    lutris: bionicle
 "Bionite: Origins":
   installDir:
     Bionite_Origins: {}
@@ -87651,7 +87655,11 @@ Black Forest:
   gog:
     id: 1342464301
   id:
+    gogExtra:
+      - 1564726977
     lutris: black-geyser-couriers-of-darkness
+    steamExtra:
+      - 3909990
   installDir:
     Black Geyser Couriers of Darkness: {}
   launch:
@@ -120326,6 +120334,8 @@ Car Mechanic Simulator 2021:
       - 3335470
       - 3660210
       - 4185010
+      - 4651970
+      - 5100840
   installDir:
     Car Mechanic Simulator 2021: {}
   launch:
@@ -121600,6 +121610,10 @@ Caribbean Legend:
       - 3549900
       - 3549910
       - 4454410
+      - 4558220
+      - 4565110
+      - 4565120
+      - 5648290
   installDir:
     Caribbean Legend: {}
   launch:
@@ -121623,6 +121637,7 @@ Caribbean Legend:
       - 4238730
       - 4631460
       - 4969720
+      - 5777740
   installDir:
     Caribbean Legend Age of Pirates: {}
   launch:
@@ -197312,6 +197327,8 @@ Desert Bus VR:
         - save
       when:
         - os: windows
+  id:
+    lutris: desert-bus-vr
   installDir:
     DBProject: {}
   launch:
@@ -343506,6 +343523,9 @@ Hero of the Kingdom IV:
 "Hero of the Kingdom: Echoes":
   cloud:
     steam: true
+  id:
+    steamExtra:
+      - 5131830
   steam:
     id: 5131800
 "Hero of the Kingdom: The Lost Tales 1":
@@ -399129,6 +399149,8 @@ King under the Mountain:
         - os: windows
   id:
     lutris: kings-bounty-armored-princess
+    steamExtra:
+      - 5573520
   installDir:
     Kings Bounty Armored Princess: {}
   launch:
@@ -480607,16 +480629,9 @@ Moysenland:
             store: steam
   steam:
     id: 1148110
-"Mozart: The Conspirators of Prague":
-  files:
-    "<base>/EXTDataSave":
-      tags:
-        - config
-        - save
-      when:
-        - os: windows
+Mozart Requiem:
   id:
-    lutris: mozart-the-conspirators-of-prague
+    lutris: mozart-requiem
   installDir:
     Mozart Requiem: {}
   launch:
@@ -480625,6 +480640,14 @@ Moysenland:
           - store: steam
   steam:
     id: 2116930
+"Mozart: The Conspirators of Prague":
+  files:
+    "<base>/EXTDataSave":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
 "Moékuri: Adorable + Tactical SRPG":
   installDir:
     Moekuri: {}
@@ -605766,6 +605789,12 @@ Roah:
       when:
         - os: windows
           store: steam
+  gog:
+    id: 1824699570
+  id:
+    gogExtra:
+      - 1172681591
+      - 1364980745
   installDir:
     Roah: {}
   launch:
@@ -829792,6 +829821,8 @@ Vampire Hunters:
 Vampire Party:
   cloud:
     steam: true
+  id:
+    lutris: vampire-party
   steam:
     id: 5711280
 "Vampire Slave 1: A Yaoi Visual Novel":
@@ -860492,6 +860523,8 @@ Wings of Prey:
   steam:
     id: 45300
 Wings of Vi:
+  cloud:
+    gog: true
   files:
     "<base>/Data/Globals.ini":
       tags:
@@ -860513,6 +860546,8 @@ Wings of Vi:
         - save
       when:
         - os: windows
+  gog:
+    id: 1289750810
   installDir:
     Wings Of Vi: {}
   launch:

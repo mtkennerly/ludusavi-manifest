@@ -28089,11 +28089,13 @@ BionicBlitz:
   pageId: 128134
   steam: 1029020
 Bionicle Heroes:
+  lutris: bionicle-heroes
   pageId: 21922
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}\\EIDOS\\BIONICLE Heroes\\}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}\\EIDOS\\BIONICLE Heroes\\}}"
 "Bionicle: The Game":
+  lutris: bionicle
   pageId: 74754
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\LEGO Interactive\\Bionicle\\Configuration\\}}"
@@ -28683,9 +28685,13 @@ Black Forest:
     gog: true
     steam: true
   gog: 1342464301
+  gogSide:
+    - 1564726977
   lutris: black-geyser-couriers-of-darkness
   pageId: 170042
   steam: 1374930
+  steamSide:
+    - 3909990
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\AppData\\LocalLow}}\\GrapeOcean\\BlackGeyser\\data\\}}"
     - "{{Game data/config|Linux| {{P|linuxhome}}/.config/unity3d/GrapeOcean/BlackGeyser/data/}}"
@@ -29032,6 +29038,8 @@ Blackberry Honey:
   steam: 716340
   steamSide:
     - 729020
+  templates:
+    - "{{Game data/saves|Steam|{{p| game}}\\game\\saves}}"
 BlackberryNOVA:
   cloud:
     steam: true
@@ -39330,6 +39338,8 @@ Car Mechanic Simulator 2021:
     - 3335470
     - 3660210
     - 4185010
+    - 4651970
+    - 5100840
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\Red Dot Games\\Car Mechanic Simulator 2021}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Red Dot Games\\Car Mechanic Simulator 2021\\Save}}"
@@ -39739,6 +39749,10 @@ Caribbean Legend:
     - 3549900
     - 3549910
     - 4454410
+    - 4558220
+    - 4565110
+    - 4565120
+    - 5648290
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\SAVE}}"
 "Caribbean Legend: Age of Pirates":
@@ -39750,6 +39764,7 @@ Caribbean Legend:
     - 4238730
     - 4631460
     - 4969720
+    - 5777740
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\SAVE\\}}"
 Caribbean Odyssey:
@@ -64094,6 +64109,7 @@ Desert Battle:
   pageId: 61118
   steam: 602150
 Desert Bus VR:
+  lutris: desert-bus-vr
   pageId: 77663
   steam: 638110
   templates:
@@ -112464,6 +112480,8 @@ Hero of the Kingdom IV:
     steam: true
   pageId: 220300
   steam: 5131800
+  steamSide:
+    - 5131830
 "Hero of the Kingdom: The Lost Tales 1":
   cloud:
     gog: true
@@ -130570,6 +130588,8 @@ King rocket:
   lutris: kings-bounty-armored-princess
   pageId: 10409
   steam: 3170
+  steamSide:
+    - 5573520
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\My Games\\Kings Bounty Princess\\game.ini}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\Kings Bounty Princess\\}}"
@@ -157617,10 +157637,12 @@ Moylo:
 Moysenland:
   pageId: 149138
   steam: 1148110
-"Mozart: The Conspirators of Prague":
-  lutris: mozart-the-conspirators-of-prague
-  pageId: 91330
+Mozart Requiem:
+  lutris: mozart-requiem
+  pageId: 223777
   steam: 2116930
+"Mozart: The Conspirators of Prague":
+  pageId: 91330
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\EXTDataSave}}"
     - "{{Game data/saves|Windows|{{p|game}}\\EXTDataSave}}"
@@ -198989,6 +199011,10 @@ Roadworks Simulator:
   pageId: 33902
   steam: 450570
 Roah:
+  gog: 1824699570
+  gogSide:
+    - 1172681591
+    - 1364980745
   pageId: 128720
   steam: 628320
 Roaming Fortress:
@@ -273198,6 +273224,7 @@ Vampire Hunters:
 Vampire Party:
   cloud:
     steam: true
+  lutris: vampire-party
   pageId: 224305
   steam: 5711280
 "Vampire Slave 1: A Yaoi Visual Novel":
@@ -283512,6 +283539,9 @@ Wings of Prey:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\My Games\\Wings of Prey\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\Wings of Prey\\Saves}}"
 Wings of Vi:
+  cloud:
+    gog: true
+  gog: 1289750810
   pageId: 38446
   steam: 318530
   templates:

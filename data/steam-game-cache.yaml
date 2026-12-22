@@ -1793,6 +1793,7 @@
   launch:
     - executable: thegame.exe
 3170:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Kings Bounty Princess
@@ -6670,6 +6671,7 @@
   launch:
     - executable: GreysAnatomy.exe
 21970:
+  state: outdated
   installDir: R.U.S.E
   launch:
     - config:
@@ -23793,6 +23795,7 @@
     - description: Plau
       executable: kain2.exe
 224940:
+  state: outdated
   installDir: Legacy of Kain Soul Reaver 2
   launch:
     - description: Play
@@ -69493,6 +69496,7 @@
       description: Launch Game
       executable: BurnStar.exe
 318530:
+  state: outdated
   installDir: Wings Of Vi
   launch:
     - config:
@@ -172207,6 +172211,7 @@
       executable: Cyber Sentinel.x86_64
       type: default
 485980:
+  state: outdated
   installDir: Syrian Warfare
   launch:
     - config:
@@ -207440,6 +207445,7 @@
     - executable: Gravinewton.exe
       type: default
 549160:
+  state: outdated
   installDir: Army Men
   launch:
     - config:
@@ -249525,6 +249531,7 @@
       executable: ProjectDisco.sh
       type: none
 628320:
+  state: outdated
   cloud:
     saves:
       - path: Grynsoft/Roah
@@ -253574,6 +253581,7 @@
       executable: MurderousPursuits.exe
       type: none
 638110:
+  state: outdated
   installDir: DBProject
   launch:
     - arguments: DB4HOPE
@@ -296889,6 +296897,7 @@
       executable: VOID.sh
       type: default
 716340:
+  state: outdated
   installDir: Blackberry Honey
   launch:
     - config:
@@ -358257,6 +358266,7 @@
       executable: "\\grandpa\\Grandpa.exe"
       type: default
 838310:
+  state: outdated
   cloud:
     saves:
       - path: exe
@@ -405194,6 +405204,7 @@
       executable: "WenJia - Soundtrack\\PlayList.m3u"
       type: option1
 933480:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Enderal/Saves/
@@ -425049,6 +425060,7 @@
     tchinese: 《模擬公車 21》
 976600: {}
 976620:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Enderal Special Edition/Saves/
@@ -441805,6 +441817,7 @@
       type: none
 1014930: {}
 1014940:
+  state: outdated
   installDir: Nehrim
   launch:
     - arguments: "-gamestart"
@@ -522549,6 +522562,7 @@
       executable: runoveryou.exe
       type: none
 1190000:
+  state: outdated
   cloud:
     saves:
       - path: Red Dot Games/Car Mechanic Simulator 2021
@@ -576994,6 +577008,7 @@
       executable: VampireSlave1.app
       type: default
 1659040:
+  state: outdated
   installDir: HITMAN 3
   launch:
     - arguments: "-SKIP_LAUNCHER"
@@ -616224,6 +616239,7 @@
   launch:
     - executable: Sports Renovations.exe
 2230980:
+  state: outdated
   cloud:
     saves:
       - path: SAVE
@@ -622374,6 +622390,7 @@
     japanese: モンスターハンターストーリーズ
     koreana: 몬스터헌터 스토리즈
 2356780:
+  state: outdated
   cloud:
     saves:
       - path: Stray Fawn Studio/Dungeon Clawler
@@ -627681,6 +627698,7 @@
       description: Towerborne Prerelease
       executable: Belfry.exe
 2458980:
+  state: outdated
   cloud:
     saves:
       - path: Zadbox Entertainment/Dimhaven - The Lost Source
@@ -635842,6 +635860,7 @@
     turkish: EA SPORTS FC™ 25
     ukrainian: EA SPORTS FC™ 25
 2669410:
+  state: outdated
   cloud:
     saves:
       - path: Impact/Saved/SaveGames
@@ -651222,6 +651241,7 @@
   nameLocalized:
     schinese: 伊娜雅：断世之光
 3199650:
+  state: outdated
   cloud:
     saves:
       - path: Ice-Pick Lodge/Pathologic 3/Saves
@@ -654741,6 +654761,7 @@
       description: Launch
       executable: Nedra.exe
 3357650:
+  state: outdated
   installDir: PRAGMATA
   launch:
     - config:
@@ -657733,6 +657754,7 @@
       type: default
 3512950: {}
 3513350:
+  state: outdated
   installDir: Wuthering Waves
   launch:
     - config:
@@ -658416,6 +658438,7 @@
     tchinese: 放鬆時光：與你共享Lo-Fi故事
 3548810: {}
 3549020:
+  state: outdated
   cloud:
     saves:
       - path: SAVE
@@ -666041,6 +666064,7 @@
 4113000: {}
 4113570: {}
 4115450:
+  state: outdated
   cloud:
     saves:
       - path: "ProjectPBZ/Saved/SaveGames/Steam/{64BitSteamID}"
@@ -667314,6 +667338,7 @@
   nameLocalized:
     japanese: DINO CRISIS 2
 4249150:
+  state: outdated
   installDir: 4249150_BreathofFire4
   launch:
     - executable: 4249150_Launcher.exe
@@ -669171,7 +669196,8 @@
       executable: Kill Source Neon Hemorrhage.exe
       type: default
 4603230: {}
-4605200: {}
+4605200:
+  state: outdated
 4605490: {}
 4610590:
   installDir: Dirty Laundry
@@ -670480,6 +670506,7 @@
 5109940:
   state: outdated
 5131800:
+  state: outdated
   nameLocalized:
     russian: "Герой Королевства: Отголоски"
     schinese: 王国英雄：餘音

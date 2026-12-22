@@ -17900,6 +17900,7 @@
 * [Mowed](https://www.pcgamingwiki.com/wiki/?curid=199896)
 * [Mowin' & Throwin'](https://www.pcgamingwiki.com/wiki/?curid=92345)
 * [Moylo](https://www.pcgamingwiki.com/wiki/?curid=219193)
+* [Mozart Requiem](https://www.pcgamingwiki.com/wiki/?curid=223777)
 * [Moékuri: Adorable + Tactical SRPG](https://www.pcgamingwiki.com/wiki/?curid=54647)
 * [Mr Blaster](https://www.pcgamingwiki.com/wiki/?curid=64034)
 * [Mr Blobby](https://www.pcgamingwiki.com/wiki/?curid=208594)
