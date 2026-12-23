@@ -20141,6 +20141,7 @@ Awaken:
     steam: true
   gog: 2096587778
   gogSide:
+    - 1104986526
     - 1645760090
     - 1654718818
     - 1689105266
@@ -34117,7 +34118,7 @@ Brawlhalla:
   pageId: 31292
   steam: 291550
   templates:
-    - "{{Game data/saves|Windows|{{p|appdata}}\\BrawlhallaAir\\|{{P|userprofile}}\\BrawlhallaReplays\\}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\BrawlhallaAir\\Local Store\\|{{P|userprofile}}\\BrawlhallaReplays\\}}"
 Brawlout:
   cloud:
     steam: true
@@ -67261,8 +67262,12 @@ Disney Villains Cursed Café:
   lutris: disney-villains-cursed-cafe
   pageId: 221187
   steam: 2439220
+"Disney's Active Play: A Bug's Life":
+  pageId: 224381
 "Disney's Activity Center: Aladdin":
   pageId: 222986
+"Disney's Activity Center: The Lion King":
+  pageId: 224373
 "Disney's Activity Center: Toy Story":
   pageId: 221766
 "Disney's Adventures in Typing with Timon and Pumbaa":
@@ -69741,7 +69746,7 @@ Dota 2:
     - 652720
     - 1241930
   templates:
-    - "{{Game data/config|Steam|{{p|game}}/dota/cfg/}}"
+    - "{{Game data/config|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\570\\remote\\|{{p|game}}/dota/cfg/}}"
 Dota Underlords:
   cloud:
     steam: true
@@ -80894,9 +80899,9 @@ Escape Simulator:
     - 3193660
     - 3972570
   templates:
-    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\Pine Studio\\Escape Simulator\\}}"
+    - "{{Game data/config|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Pine Studio\\Escape Simulator\\EscapeSimulatorSettings-*.bin|{{P|hkcu}}\\Software\\Pine Studio\\Escape Simulator\\}}"
     - "{{Game data/config|Linux|{{P|linuxhome}}/.config/unity3d/Pine Studio/Escape Simulator}}"
-    - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Pine Studio\\Escape Simulator\\EscapeSimulator-*.sav}}"
+    - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Pine Studio\\Escape Simulator\\EscapeSimulator-*.sav|{{P|userprofile}}\\AppData\\LocalLow\\Pine Studio\\Escape Simulator\\LevelSaves\\}}"
 Escape Simulator 2:
   cloud:
     steam: true
@@ -87357,6 +87362,8 @@ Fart Fiasco Premium:
 Fart Simulator 2018:
   pageId: 75109
   steam: 719080
+  templates:
+    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\SacriFACEStudio\\Fart Simulator 2018\\}}"
 Farthest Frontier:
   cloud:
     steam: true
@@ -99386,7 +99393,7 @@ Genital Jousting:
   pageId: 53542
   steam: 469820
   templates:
-    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Free Lives\\Genital Jousting\\Config.butthole}}"
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Free Lives\\Genital Jousting\\Config.butthole|{{p|hkcu}}\\Software\\Free Lives\\Genital Jousting\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Free Lives\\Genital Jousting\\Profile.penis}}"
 Genius Calculator:
   pageId: 89504
@@ -111165,7 +111172,7 @@ Helldivers 2:
     - 2514130
   templates:
     - "{{Game data/config|Windows|{{P|appdata}}\\Arrowhead\\Helldivers2\\user_settings.config|{{P|steam}}/userdata/{{p|uid}}/553850/remote/input_settings.config}}"
-    - "{{Game data/saves|Windows|{{P|appdata}}\\Arrowhead\\Helldivers2\\saves\\}}"
+    - "{{Game data/saves|Windows|{{P|appdata}}\\Arrowhead\\Helldivers2\\saves\\||{{p|Steam}}\\userdata\\{{p|uid}}\\553850\\remote\\testament_new.sav}}"
 Helldorado:
   cloud:
     gog: true
@@ -115135,6 +115142,9 @@ Hololive Treasure Mountain:
     steam: true
   pageId: 208115
   steam: 2972990
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\BeXide Inc.\\TreasureMountain\\}}"
+    - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\2972990\\remote\\}}"
 Holomento:
   cloud:
     gog: true
@@ -117657,7 +117667,7 @@ HuniePop:
     - 348560
     - 348561
   templates:
-    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\HuniePot\\HuniePop\\}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\HuniePot\\HuniePop\\|{{p|game}}\\huniepop_uncensored_patch.game}}"
     - "{{Game data/config|OS X|{{p|osxhome}}/Library/Preferences/unity.HuniePot.HuniePop.plist}}"
     - "{{Game data/config|Linux|{{p|linuxhome}}/.config/unity3d/HuniePot/HuniePop/prefs}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\HuniePot\\HuniePop\\}}"
@@ -148524,7 +148534,7 @@ McPixel 3:
   steamSide:
     - 1838930
   templates:
-    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\McPixel3\\progress.json|{{p|game}}\\progress.json ''(itch.io Windows 95 and Windows NT versions)''}}"
+    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\McPixel3\\progress.json|{{p|userprofile\\Documents}}\\McPixel3\\backup.json|{{p|game}}\\progress.json ''(itch.io Windows 95 and Windows NT versions)''}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\McPixel3\\settings.json|{{p|game}}\\settings.json ''(itch.io Windows 95 and Windows NT versions)''}}"
     - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\DevolverDigital.McPixel3_6kzv4j18v0c96\\SystemAppData\\wgs\\}}"
 McRogue:
@@ -153432,7 +153442,7 @@ Minion Masters:
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\BetaDwarf ApS\\Minion Masters\\}}"
     - "{{Game data/config|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\usersetup_v1}}"
-    - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\profile_v1}}"
+    - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\profile_v1|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\deckSavings}}"
 Minions Battle:
   pageId: 132252
   steam: 1055620
@@ -209317,6 +209327,9 @@ Sex with Hitler 2:
 Sex with Stalin:
   pageId: 137042
   steam: 1085750
+  templates:
+    - "{{Game data/config|Windows|{{p|localappdata}}\\SexWithStalin\\Saved\\Config\\WindowsNoEditor\\GameUserSettings.ini}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\SexWithStalin\\Saved\\SaveGames\\}}"
 Sexbot Quality Assurance Simulator:
   pageId: 146130
   steam: 868380

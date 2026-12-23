@@ -61991,6 +61991,7 @@ Awaken - Astral Blade:
     id: 2096587778
   id:
     gogExtra:
+      - 1104986526
       - 1645760090
       - 1654718818
       - 1689105266
@@ -104418,7 +104419,7 @@ Brawlhalla:
         - save
       when:
         - os: windows
-    "<winAppData>/BrawlhallaAir":
+    "<winAppData>/BrawlhallaAir/Local Store":
       tags:
         - save
       when:
@@ -214009,6 +214010,11 @@ Dota 2:
         - config
       when:
         - store: steam
+    "<root>/userdata/<storeUserId>/570/remote":
+      tags:
+        - config
+      when:
+        - store: steam
   id:
     steamExtra:
       - 652720
@@ -248577,6 +248583,16 @@ Escape Simulator:
         - save
       when:
         - os: windows
+    "<home>/AppData/LocalLow/Pine Studio/Escape Simulator/EscapeSimulatorSettings-*.bin":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Pine Studio/Escape Simulator/LevelSaves":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     steamExtra:
       - 1538700
@@ -267032,6 +267048,10 @@ Fart Simulator 2018:
           - bit: 64
             os: linux
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/SacriFACEStudio/Fart Simulator 2018:
+      tags:
+        - config
   steam:
     id: 719080
 Farthest Frontier:
@@ -304009,6 +304029,10 @@ Genital Jousting:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Free Lives/Genital Jousting:
+      tags:
+        - config
   steam:
     id: 469820
 Genius Calculator:
@@ -339557,6 +339581,12 @@ Helldivers 2:
       when:
         - os: windows
           store: steam
+    "<root>/userdata/<storeUserId>/553850/remote/testament_new.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Arrowhead/Helldivers2/saves":
       tags:
         - save
@@ -352081,7 +352111,9 @@ Hololive Treasure Mountain:
   cloud:
     steam: true
   files:
-    "<base>/SavesDir/.sav":
+    "<root>/userdata/<storeUserId>/2972990/remote":
+      tags:
+        - save
       when:
         - store: steam
   installDir:
@@ -352095,6 +352127,10 @@ Hololive Treasure Mountain:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/BeXide Inc./TreasureMountain:
+      tags:
+        - config
   steam:
     id: 2972990
 Holomento:
@@ -359430,6 +359466,11 @@ HunieCam Studio:
     id: 426000
 HuniePop:
   files:
+    "<base>/huniepop_uncensored_patch.game":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/.config/unity3d/HuniePot/HuniePop/*.game":
       tags:
         - save
@@ -453597,6 +453638,11 @@ McPixel 3:
         - save
       when:
         - os: windows
+    "<winDocuments>/McPixel3/backup.json":
+      tags:
+        - config
+      when:
+        - os: windows
     "<winDocuments>/McPixel3/progress.json":
       tags:
         - config
@@ -468005,6 +468051,11 @@ Minion Masters:
   cloud:
     steam: true
   files:
+    "<root>/userdata/<storeUserId>/489520/remote/deckSavings":
+      tags:
+        - save
+      when:
+        - store: steam
     "<root>/userdata/<storeUserId>/489520/remote/profile_v1":
       tags:
         - save
@@ -637525,6 +637576,17 @@ Sex with Hitler 2:
   steam:
     id: 2194810
 Sex with Stalin:
+  files:
+    "<winLocalAppData>/SexWithStalin/Saved/Config/WindowsNoEditor/GameUserSettings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/SexWithStalin/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Sex with Stalin: {}
   launch:

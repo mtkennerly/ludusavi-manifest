@@ -537,6 +537,7 @@
         oslist: linux
       executable: "./hl2.sh"
 570:
+  state: outdated
   installDir: dota 2 beta
   launch:
     - arguments: "-steam +voice_fadeouttime 0 -prewarm_panorama +r_legacy_vsync 1"
@@ -911,6 +912,7 @@
     - description: Space Empires V
       executable: "se5\\se5.exe"
 1700:
+  state: outdated
   installDir: Arx Fatalis
   launch:
     - executable: arx.bat
@@ -1322,6 +1324,7 @@
       description: Play Ground Zero (Original)
       executable: quake2.exe
 2360:
+  state: outdated
   cloud:
     saves:
       - path: base/HEXNDATA
@@ -1356,6 +1359,7 @@
     - arguments: "-steam -game pm"
       executable: bgt.exe
 2500:
+  state: outdated
   installDir: Shadowgrounds
   launch:
     - config:
@@ -3945,6 +3949,7 @@
   launch:
     - executable: Doom3.exe
 9060:
+  state: outdated
   cloud:
     saves:
       - path: data1/s0
@@ -9307,6 +9312,7 @@
       executable: Windosill.app
       type: none
 37700:
+  state: outdated
   installDir: Darkest of Days
   launch:
     - executable: darkestofdays.exe
@@ -11925,6 +11931,7 @@
       description: Launch
       executable: "./specops"
 50510:
+  state: outdated
   installDir: Burn Zombie Burn!
   launch:
     - executable: BZB Launcher.exe
@@ -12192,6 +12199,7 @@
       description: Play Puzzle Dimension
       executable: PuzzleDimension.app
 57300:
+  state: outdated
   installDir: Amnesia The Dark Descent
   launch:
     - config:
@@ -28524,6 +28532,7 @@
         oslist: windows
       executable: dx3_64.exe
 238070:
+  state: outdated
   installDir: Shadow Warrior Original
   launch:
     - arguments: "-conf dosbox_swarrior.conf -conf dosbox_swarrior_client_betas.conf -noconsole -c exit"
@@ -29038,6 +29047,7 @@
       description: Launch
       executable: Thief.app
 239200:
+  state: outdated
   installDir: Machine for Pigs
   launch:
     - config:
@@ -41393,6 +41403,7 @@
       description: Launch
       executable: AlphaKimori1.exe
 265890:
+  state: outdated
   cloud:
     saves:
       - path: /saves
@@ -44699,6 +44710,7 @@
     - description: Launch SKH Original (Bonus content)
       executable: SKH/Hornet.exe
 271900:
+  state: outdated
   cloud:
     saves:
       - path: /saves
@@ -45153,6 +45165,7 @@
       description: Launch
       executable: Over9000Zombies.exe
 273570:
+  state: outdated
   installDir: Descent
   launch:
     - config:
@@ -45170,6 +45183,7 @@
       executable: dosbox/dosbox
       type: default
 273580:
+  state: outdated
   installDir: Descent 2
   launch:
     - config:
@@ -51290,6 +51304,7 @@
       description: Launch
       executable: gunship.exe
 286750:
+  state: outdated
   installDir: Zoo Empire
   launch:
     - config:
@@ -54413,6 +54428,7 @@
         oslist: windows
       executable: WarfaceClutchSteamLoader.exe
 291550:
+  state: outdated
   installDir: Brawlhalla
   launch:
     - config:
@@ -56716,6 +56732,7 @@
       executable: "ScummVM_Linux\\launch_ppafbactivitypack.sh"
       workingdir: "ScummVM_Linux\\"
 294730:
+  state: outdated
   installDir: Marine Park Empire
   launch:
     - config:
@@ -58876,6 +58893,7 @@
       description: Launch
       executable: dosbox.exe
 299050:
+  state: outdated
   installDir: Blood II
   launch:
     - description: Launch
@@ -61922,6 +61940,7 @@
     schinese: 《荣耀战魂》
     tchinese: 《榮耀戰魂》
 304410:
+  state: outdated
   cloud:
     saves:
       - path: /saves
@@ -77602,6 +77621,7 @@
     - description: Launch
       executable: BeachResort.exe
 331920:
+  state: outdated
   installDir: Airline Tycoon Deluxe
   launch:
     - config:
@@ -82916,6 +82936,7 @@
       description: Dedicated Server
       executable: rFactor Dedicated.exe
 339800:
+  state: outdated
   installDir: HuniePop
   launch:
     - config:
@@ -83216,6 +83237,7 @@
       description: Launch
       executable: Basement.x86_64
 340170:
+  state: outdated
   installDir: FINAL FANTASY TYPE-0 HD
   launch:
     - arguments: "0"
@@ -96825,6 +96847,7 @@
       executable: "Dosbox\\dosbox"
       workingdir: "Dosbox\\"
 358310:
+  state: outdated
   installDir: Blake Stone Planet Strike
   launch:
     - arguments: "-conf \"..\\BSPS.conf\" -noconsole -c"
@@ -96920,6 +96943,7 @@
       executable: "Dosbox\\dosbox"
       workingdir: "Dosbox\\"
 358360:
+  state: outdated
   installDir: Raptor Call of the Shadows
   launch:
     - arguments: "-conf \"..\\RAPTOR.conf\" -noconsole -c"
@@ -97018,6 +97042,7 @@
       executable: "Shadow Warrior\\\\SWP.exe"
       workingdir: "Shadow Warrior\\\\"
 358410:
+  state: outdated
   installDir: Rise of the Triad Dark War
   launch:
     - arguments: "-conf \"..\\ROTT.conf\" -noconsole -c"
@@ -97794,6 +97819,7 @@
       executable: TangleTowerSteamMac.app
       type: default
 359550:
+  state: outdated
   installDir: "Tom Clancy's Rainbow Six Siege"
   launch:
     - arguments: "-uplay_steam_mode"
@@ -129641,6 +129667,7 @@
       type: default
       workingdir: win64
 405900:
+  state: outdated
   cloud:
     saves:
       - path: SAVEDATA
@@ -167369,6 +167396,7 @@
       executable: "Evolution.app\\Contents\\MacOS\\Evolution"
       type: default
 469820:
+  state: outdated
   installDir: GenitalJousting
   launch:
     - config:
@@ -174006,6 +174034,7 @@
       executable: HideAndSecretTreasureOfTheAges.x86
       type: none
 489520:
+  state: outdated
   installDir: Minion Masters
   launch:
     - config:
@@ -205959,6 +205988,7 @@
       executable: Snowball.app
       type: default
 546560:
+  state: outdated
   cloud:
     saves:
       - path: game/hlvr/save
@@ -210384,6 +210414,7 @@
   nameLocalized:
     russian: 100 ня
 553850:
+  state: outdated
   installDir: Helldivers 2
   launch:
     - arguments: "--bundle-dir data --release"
@@ -220087,6 +220118,7 @@
       executable: Felis.exe
       type: none
 572050:
+  state: outdated
   installDir: Call to Power II
   launch:
     - executable: "ctp2_program\\ctp\\ctp2.exe"
@@ -241056,6 +241088,7 @@
       executable: JASEM.app
       type: none
 610860:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -253432,6 +253465,7 @@
       executable: the-glade.exe
       type: vr
 637650:
+  state: outdated
   installDir: FINAL FANTASY XV
   launch:
     - config:
@@ -298578,6 +298612,7 @@
     - executable: Blowout.exe
       type: default
 719080:
+  state: outdated
   installDir: Fart Simulator 2018
   launch:
     - config:
@@ -349016,6 +349051,7 @@
       type: default
 818290: {}
 818320:
+  state: outdated
   cloud:
     saves:
       - path: Warner Bros. Interactive Entertainment/LEGO The Incredibles/SAVEDGAMES
@@ -410885,6 +410921,7 @@
       executable: Tasty Planet Forever.app
       type: none
 946030:
+  state: outdated
   installDir: Axiom Verge 2
   launch:
     - config:
@@ -475170,6 +475207,7 @@
       executable: Breach Point.exe
       type: vr
 1085750:
+  state: outdated
   installDir: Sex with Stalin
   launch:
     - executable: SexWithStalin.exe
@@ -484829,6 +484867,7 @@
     schinese: 人中之龙４　继承传说者
     tchinese: 人中之龍４　繼承傳說者
 1105510:
+  state: outdated
   installDir: Yakuza 5
   launch:
     - executable: "main\\Yakuza5.exe"
@@ -537029,6 +537068,7 @@
     schinese: 轩辕剑柒
     tchinese: 軒轅劍柒
 1249820:
+  state: outdated
   installDir: Crush Zone Demolition Derby
   launch:
     - config:
@@ -547707,7 +547747,8 @@
         oslist: linux
       executable: Sizeable_Linux/Sizeable_Linux.x86_64
       type: default
-1333930: {}
+1333930:
+  state: outdated
 1334000:
   cloud:
     saves:
@@ -548266,6 +548307,7 @@
       executable: LemonCake.exe
       type: default
 1338580:
+  state: outdated
   cloud:
     saves:
       - path: McPixel3
@@ -556900,7 +556942,8 @@
     koreana: Cataclismo 카타클리스모
     schinese: 灾厄堡垒 Cataclismo
     tchinese: 災厄堡壘 Cataclismo
-1422450: {}
+1422450:
+  state: outdated
 1423010:
   installDir: Zephyr
   launch:
@@ -558506,6 +558549,7 @@
   nameLocalized:
     schinese: 罪城骇客
 1435790:
+  state: outdated
   cloud:
     saves:
       - path: Pine Studio/Escape Simulator
@@ -582023,6 +582067,7 @@
   nameLocalized:
     japanese: モンスターファーム１＆２ DX
 1716310:
+  state: outdated
   nameLocalized:
     english: AWAKEN - Astral Blade
     schinese: 觉醒异刃
@@ -588992,6 +589037,7 @@
   nameLocalized:
     schinese: 王牌与冒险
 1815780:
+  state: outdated
   installDir: Asphalt 9 Legends
   launch:
     - config:
@@ -598188,6 +598234,7 @@
       executable: TheComplexFF.exe
       type: default
 1942280:
+  state: outdated
   cloud:
     saves:
       - path: "Brotato/{64BitSteamID}"
@@ -604317,6 +604364,7 @@
         oslist: windows
       executable: Narin The Orange Room.exe
 2051010:
+  state: outdated
   cloud:
     saves:
       - path: "KONAMI/Prospi2024/ST/Savedata/{64BitSteamID}/2025SYSTEM/"
@@ -615382,6 +615430,7 @@
     schinese: 贪婪大地
     tchinese: 貪婪大地
 2218750:
+  state: outdated
   installDir: Halls of Torment
   launch:
     - config:
@@ -645244,6 +645293,7 @@
       type: vr
 2972800: {}
 2972990:
+  state: outdated
   cloud:
     saves:
       - path: SavesDir
@@ -654556,6 +654606,7 @@
     russian: "Герой Королевства: Утраченные Сказания 3"
     ukrainian: "Герой Королівства: Втрачені оповіді 3"
 3341000:
+  state: outdated
   cloud:
     saves:
       - path: TAT/Saved/SaveGames
@@ -665139,7 +665190,8 @@
   nameLocalized:
     japanese: マイ・ヘルパーズ
     schinese: 我的小助手
-4004630: {}
+4004630:
+  state: outdated
 4004820:
   installDir: Freestyle Football 2
   launch:
@@ -666380,6 +666432,7 @@
     - executable: start_protected_game.exe
       type: default
 4128400:
+  state: outdated
   cloud:
     saves:
       - path: "KONAMI/Prospi2026/ST/Savedata/{64BitSteamID}/"
