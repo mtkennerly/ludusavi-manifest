@@ -3112,6 +3112,7 @@
       executable: Legacy/commandos3.exe
       type: option2
 6850:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -3438,6 +3439,7 @@
   launch:
     - executable: mgr.exe
 7800:
+  state: outdated
   installDir: Stubbs the Zombie
   launch:
     - config:
@@ -6627,6 +6629,7 @@
   launch:
     - executable: bcr.exe
 21690:
+  state: outdated
   installDir: Resident Evil 5
   launch:
     - config:
@@ -14438,6 +14441,7 @@
         oslist: macos
       executable: Grickle102.app
 94600:
+  state: outdated
   installDir: Hector Episode 1
   launch:
     - config:
@@ -15271,6 +15275,7 @@
     - description: Death Rally Executable
       executable: DeathRally.exe
 108710:
+  state: outdated
   installDir: Alan Wake
   launch:
     - executable: "./AlanWake.exe"
@@ -16452,6 +16457,7 @@
       executable: bin/main
       workingdir: bin
 202750:
+  state: outdated
   installDir: alan wakes american nightmare
   launch:
     - executable: alan_wakes_american_nightmare.exe
@@ -18710,6 +18716,7 @@
       type: none
       workingdir: workshop
 209100:
+  state: outdated
   installDir: Resident Evil Operation Raccoon City
   launch:
     - executable: RaccoonCity.exe
@@ -22679,6 +22686,7 @@
       description: Launch with Console
       executable: towns.sh
 221040:
+  state: outdated
   installDir: Resident Evil 6
   launch:
     - description: Default
@@ -23021,6 +23029,7 @@
       executable: KingOfFighters2002UM_x64.exe
       type: default
 222480:
+  state: outdated
   installDir: RESIDENT EVIL REVELATIONS
   launch:
     - config:
@@ -32088,6 +32097,7 @@
       description: Launch
       executable: MutantMuddsDeluxeSteam.exe
 247430:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -36396,6 +36406,7 @@
     - description: Launch
       executable: SoV.exe
 254700:
+  state: outdated
   installDir: Resident Evil 4
   launch:
     - description: Launch
@@ -51447,6 +51458,7 @@
       description: Launch
       executable: ToyboxTurbos.exe
 287290:
+  state: outdated
   installDir: RESIDENT EVIL REVELATIONS 2
   launch:
     - arguments: "-console"
@@ -61804,6 +61816,7 @@
       executable: mac_bloonztoonz.app
       type: default
 304240:
+  state: outdated
   installDir: Resident Evil Biohazard HD REMASTER
   launch:
     - config:
@@ -72125,6 +72138,7 @@
       executable: Jotun.exe
       type: none
 323610:
+  state: outdated
   installDir: 911 First Responders
   launch:
     - description: Launch
@@ -119350,6 +119364,7 @@
       executable: Mekazoo.exe
       type: default
 390340:
+  state: outdated
   installDir: Umbrella Corps
   launch:
     - config:
@@ -134517,6 +134532,7 @@
       executable: daydreamblue.exe
       type: vr
 413410:
+  state: outdated
   cloud:
     saves:
       - path: /
@@ -134577,6 +134593,7 @@
   nameLocalized:
     japanese: ダンガンロンパ 希望の学園と絶望の高校生
 413420:
+  state: outdated
   cloud:
     saves:
       - path: /
@@ -137653,6 +137670,7 @@
       executable: Gurgamoth.x86
       type: none
 418370:
+  state: outdated
   installDir: RESIDENT EVIL 7 biohazard
   launch:
     - config:
@@ -211706,6 +211724,7 @@
       type: default
 555940: {}
 555950:
+  state: outdated
   cloud:
     saves:
       - path: /My Games/DanganAnother
@@ -217674,6 +217693,7 @@
   nameLocalized:
     schinese: 铁甲雄兵 Blood of Steel
 567640:
+  state: outdated
   installDir: Danganronpa V3 Killing Harmony
   launch:
     - executable: Dangan3Win.exe
@@ -307175,6 +307195,7 @@
       executable: Linux/Raven
       type: default
 736820:
+  state: outdated
   cloud:
     saves:
       - path: BlackSeaGames/Sovereign/Saves
@@ -413928,6 +413949,7 @@
       executable: Buddinpals.exe
       type: default
 952060:
+  state: outdated
   installDir: RE3
   launch:
     - config:
@@ -525012,6 +525034,7 @@
       executable: Game.exe
       type: default
 1196590:
+  state: outdated
   installDir: Resident Evil Village BIOHAZARD VILLAGE
   launch:
     - config:
@@ -560344,6 +560367,7 @@
       executable: PenguinHeist
       type: default
 1451810:
+  state: outdated
   installDir: LEGO2KDrive
   launch:
     - executable: LEGO2KDrive.exe
@@ -567031,6 +567055,7 @@
       executable: The Great Empire Relic of Egypt.exe
       type: default
 1544360:
+  state: outdated
   cloud:
     saves:
       - path: "LEGO System A_S/Builder's Journey/"
@@ -579905,6 +579930,7 @@
   launch:
     - executable: Sky Oceans.exe
 1691970:
+  state: outdated
   cloud:
     saves:
       - path: Spike Chunsoft/Danganronpa S Ultimate Summer Camp/
@@ -593741,6 +593767,7 @@
       executable: Eros Fantasy.exe
       type: default
 1898290:
+  state: outdated
   cloud:
     saves:
       - path: ClockStone Software GmbH/LEGO Bricktales
@@ -600146,6 +600173,7 @@
         oslist: linux
       executable: Building.x86_64
 1969370:
+  state: outdated
   cloud:
     saves:
       - path: "SMG/LEGO® Party!/{64BitSteamID}"
@@ -604263,6 +604291,7 @@
       type: default
 2050420: {}
 2050650:
+  state: outdated
   installDir: RESIDENT EVIL 4  BIOHAZARD RE4
   launch:
     - config:
@@ -658380,6 +658409,7 @@
     schinese: 居家扮工虫
     tchinese: 居家蟲事
 3547420:
+  state: outdated
   cloud:
     saves:
       - path: Ire/Saved/SaveGames
@@ -661872,6 +661902,7 @@
     schinese: 桑之巫韵︰灵域快线
     tchinese: 桑之巫韻︰靈域快線
 3751230:
+  state: outdated
   nameLocalized:
     english: Danganronpa 2x2
     japanese: スーパーダンガンロンパ２×２
@@ -662023,6 +662054,7 @@
       type: default
 3763840: {}
 3764200:
+  state: outdated
   installDir: RESIDENT EVIL requiem BIOHAZARD requiem
   launch:
     - config:
@@ -665813,6 +665845,7 @@
     tchinese: 超級高爾夫大亂鬥
 4072240: {}
 4078430:
+  state: outdated
   cloud:
     saves:
       - path: "StarWarsGalacticRacer/Saved/SaveGames/{64BitSteamID}"
@@ -666951,7 +666984,8 @@
         oslist: macos
       executable: The Jackbox Party Pack 12.app
       type: default
-4200110: {}
+4200110:
+  state: outdated
 4200480:
   installDir: Reclaim! Azhe-giiwewining
   launch:
@@ -667305,6 +667339,7 @@
     ukrainian: "Spyro™: A Realm Beyond"
 4247440: {}
 4249100:
+  state: outdated
   installDir: 4249100_Biohazard
   launch:
     - executable: 4249100_Launcher.exe
@@ -667319,6 +667354,7 @@
     japanese: BIOHAZARD 2 (1998)
     koreana: BIOHAZARD 2 (1998)
 4249120:
+  state: outdated
   installDir: 4249120_Biohazard3
   launch:
     - executable: 4249120_Launcher.exe
@@ -667804,6 +667840,7 @@
 4316480: {}
 4317460: {}
 4317690:
+  state: outdated
   cloud:
     saves:
       - path: CrimsonMoonNG/Saved/SaveGames

@@ -57240,6 +57240,7 @@ Dandy Dungeon - Legend of Brave Yamada -:
   cloud:
     steam: true
     xbox: true
+  lutris: danganronpa-2-goodbye-despair
   pageId: 31783
   steam: 413420
   templates:
@@ -57255,6 +57256,7 @@ Danganronpa 2x2:
 "Danganronpa Another Episode: Ultra Despair Girls":
   cloud:
     steam: true
+  lutris: danganronpa-another-episode-ultra-despair-girls
   pageId: 53714
   steam: 555950
   templates:
@@ -57263,6 +57265,7 @@ Danganronpa 2x2:
 "Danganronpa S: Ultimate Summer Camp":
   cloud:
     steam: true
+  lutris: danganronpa-s-ultimate-summer-camp
   pageId: 178631
   steam: 1691970
   templates:
@@ -110483,6 +110486,8 @@ Heavy Impact:
 Heavy Memories:
   pageId: 123554
   steam: 980690
+Heavy Metal:
+  pageId: 224368
 Heavy Metal Babes:
   pageId: 179064
   steam: 1386950
@@ -136308,6 +136313,7 @@ Lego Bricktales:
   gog: 1488738238
   gogSide:
     - 1737572561
+  lutris: lego-bricktales
   pageId: 181561
   steam: 1898290
   steamSide:
@@ -136320,6 +136326,7 @@ Lego Bricktales:
   cloud:
     epic: true
     steam: true
+  lutris: lego-builders-journey
   pageId: 154806
   steam: 1544360
   templates:
@@ -136520,6 +136527,7 @@ Lego Minifigures Online:
 Lego Party:
   cloud:
     steam: true
+  lutris: lego-party
   pageId: 209557
   steam: 1969370
   templates:
@@ -162861,8 +162869,7 @@ Nekojishi:
 "Nekojishi: Lin & Partners":
   pageId: 169799
 "Nekome: Nazi Hunter":
-  cloud:
-    steam: true
+  lutris: nekome-nazi-hunter
   pageId: 217643
   steam: 4200110
 "Nekomew's Potty Trouble":
@@ -195591,6 +195598,8 @@ Resident Evil Requiem:
     - 3990800
     - 3990820
     - 4460240
+    - 5857750
+    - 5857780
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\config.ini}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\3764200\\remote\\win64_save\\}}"
@@ -195676,6 +195685,7 @@ Resident Evil Zero HD Remaster:
     - "{{Game data/saves|Windows|{{p|steam}}\\userdata\\{{p|uid}}\\339340\\remote\\}}"
     - "{{Game data/saves|GOG.com|{{P|localappdata}}\\GOG.com\\Galaxy\\Applications\\58342960733154355\\Storage\\Shared\\Files}}"
 "Resident Evil: Operation Raccoon City":
+  lutris: resident-eviltm-operation-raccoon-city
   pageId: 2208
   steam: 209100
   steamSide:
@@ -259233,6 +259243,8 @@ Tint.:
   steam: 2125090
 Tintin in Tibet:
   pageId: 190790
+Tintin on the Moon:
+  pageId: 224366
 "Tintin: Destination Adventure":
   pageId: 178215
 "Tintin: Prisoners of the Sun":

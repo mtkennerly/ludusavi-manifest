@@ -175814,6 +175814,8 @@ Dandy Dungeon - Legend of Brave Yamada -:
         - save
       when:
         - os: linux
+  id:
+    lutris: danganronpa-2-goodbye-despair
   installDir:
     Danganronpa 2 Goodbye Despair: {}
   launch:
@@ -175840,6 +175842,8 @@ Danganronpa 2x2:
         - config
       when:
         - os: windows
+  id:
+    lutris: danganronpa-another-episode-ultra-despair-girls
   installDir:
     Danganronpa Another Episode Ultra Despair Girls: {}
   launch:
@@ -175859,6 +175863,8 @@ Danganronpa 2x2:
         - save
       when:
         - os: windows
+  id:
+    lutris: danganronpa-s-ultimate-summer-camp
   installDir:
     Danganronpa S Ultimate Summer Camp: {}
   launch:
@@ -416395,6 +416401,7 @@ Lego Bricktales:
   id:
     gogExtra:
       - 1737572561
+    lutris: lego-bricktales
     steamExtra:
       - 1970100
   installDir:
@@ -416427,6 +416434,8 @@ Lego Bricktales:
       when:
         - os: windows
           store: epic
+  id:
+    lutris: lego-builders-journey
   installDir:
     "LEGO Builder's Journey": {}
   launch:
@@ -417012,6 +417021,8 @@ Lego Party:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: lego-party
   installDir:
     Lego Party: {}
   launch:
@@ -496320,8 +496331,8 @@ Nekojishi:
   steam:
     id: 570840
 "Nekome: Nazi Hunter":
-  cloud:
-    steam: true
+  id:
+    lutris: nekome-nazi-hunter
   steam:
     id: 4200110
 "Nekomew's Potty Trouble":
@@ -595632,6 +595643,8 @@ Resident Evil Requiem:
       - 3990800
       - 3990820
       - 4460240
+      - 5857750
+      - 5857780
   installDir:
     RESIDENT EVIL requiem BIOHAZARD requiem: {}
   launch:
@@ -595794,6 +595807,7 @@ Resident Evil Zero HD Remaster:
       when:
         - os: windows
   id:
+    lutris: resident-eviltm-operation-raccoon-city
     steamExtra:
       - 210010
       - 210011
