@@ -133,6 +133,7 @@ $1 Ride:
 ".kkrieger":
   pageId: 18872
 0 A.D.:
+  lutris: 0-ad
   pageId: 6203
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\0ad}}"
@@ -4875,6 +4876,8 @@ ASPIS:
   lutris: aspis
   pageId: 222287
   steam: 3129420
+  steamSide:
+    - 5585320
 ASRECorp:
   pageId: 42155
   steam: 498580
@@ -24215,6 +24218,11 @@ Battle of Kings:
 Battle of Kings VR:
   pageId: 80946
   steam: 778250
+Battle of Rebels:
+  pageId: 224370
+  steam: 2593810
+  steamSide:
+    - 1339140
 Battle of Red Cliffs VR:
   cloud:
     steam: true
@@ -87755,6 +87763,7 @@ Fate/Extra Record:
   cloud:
     steam: true
   pageId: 207713
+  steam: 2155070
 Fate/Hollow Ataraxia:
   pageId: 164556
   renamedFrom:
@@ -263170,10 +263179,11 @@ Toy Story:
 Toy Story 2 Activity Center:
   pageId: 221088
 "Toy Story 2: Buzz Lightyear to the Rescue":
+  malformed: true
   pageId: 8328
   templates:
-    - "{{Game data/config|Windows|{{p|game}}\\}}"
-    - "{{Game data/saves|Windows|{{p|game}}\\ToyXXX.sav}}"
+    - "{{Game data/config|Windows|{{p|game}}\\toy2.cfg|{{p|game}}\\Toy200.sav|{{p|game}}\\Toy299.sav|{{p|game}}\\scripts\\ToyStory2Fix.ini}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Toy20[1-8].sav}}"
 "Toy Story 3: Complete Edition":
   pageId: 217162
   steam: 4049180

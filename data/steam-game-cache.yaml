@@ -5086,6 +5086,7 @@
     - executable: "binaries\\LTCG-TPGame.exe"
       workingdir: binaries
 12750:
+  state: outdated
   installDir: Grid
   launch:
     - executable: grid.exe
@@ -22823,6 +22824,7 @@
         oslist: windows
       executable: Launcher.exe
 221430:
+  state: outdated
   installDir: Pro Evolution Soccer 2013
   launch:
     - config:
@@ -37786,6 +37788,7 @@
       description: Launch
       executable: game.exe
 258520:
+  state: outdated
   cloud:
     saves:
       - path: My Games/The Vanishing of Ethan Carter/AstronautsGame/SaveData/
@@ -611951,6 +611954,8 @@
     japanese: AIアートインポスター
 2154420: {}
 2154780: {}
+2155070:
+  state: outdated
 2155180:
   installDir: Pioneers of Pagonia
   launch:
@@ -622624,6 +622629,7 @@
     schinese: "崛起力量: 沃尼米尔"
     tchinese: 崛起力量：沃尼米爾
 2360020:
+  state: outdated
   installDir: Kao the Kangaroo (2000 re-release)
   launch:
     - executable: kao.exe
@@ -633205,6 +633211,8 @@
     - config:
         oslist: windows
       executable: FuriDemake.exe
+2593810:
+  state: outdated
 2593850:
   cloud:
     saves:
@@ -649852,6 +649860,7 @@
       executable: PBABowling4.exe
       type: default
 3129420:
+  state: outdated
   cloud:
     saves:
       - path: "ASPIS\\Saved\\SaveGames\\"

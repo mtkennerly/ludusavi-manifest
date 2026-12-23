@@ -2676,6 +2676,7 @@
 * [Battle of Keys](https://www.pcgamingwiki.com/wiki/?curid=89496)
 * [Battle of Kings](https://www.pcgamingwiki.com/wiki/?curid=93215)
 * [Battle of Kings VR](https://www.pcgamingwiki.com/wiki/?curid=80946)
+* [Battle of Rebels](https://www.pcgamingwiki.com/wiki/?curid=224370)
 * [Battle of Red Cliffs VR](https://www.pcgamingwiki.com/wiki/?curid=89240)
 * [Battle of the Bands](https://www.pcgamingwiki.com/wiki/?curid=77826)
 * [Battle of the Boros](https://www.pcgamingwiki.com/wiki/?curid=129906)

@@ -428,6 +428,7 @@ $1 Ride:
         - os: linux
   id:
     flatpak: com.play0ad.zeroad
+    lutris: 0-ad
 0 Day:
   installDir:
     0 Day: {}
@@ -15594,6 +15595,8 @@ ASPIS:
           store: steam
   id:
     lutris: aspis
+    steamExtra:
+      - 5585320
   installDir:
     ASPIS: {}
   launch:
@@ -74428,6 +74431,12 @@ Battle of Kings VR:
     Battle of Kings VR: {}
   steam:
     id: 778250
+Battle of Rebels:
+  id:
+    steamExtra:
+      - 1339140
+  steam:
+    id: 2593810
 Battle of Red Cliffs VR:
   cloud:
     steam: true
@@ -268125,6 +268134,11 @@ Fate/EXTELLA:
             store: steam
   steam:
     id: 511680
+Fate/Extra Record:
+  cloud:
+    steam: true
+  steam:
+    id: 2155070
 Fate/Hollow Ataraxia Remastered:
   cloud:
     steam: true
@@ -801657,9 +801671,29 @@ Toy Story:
         - os: windows
 "Toy Story 2: Buzz Lightyear to the Rescue":
   files:
-    "<base>/ToyXXX.sav":
+    "<base>/Toy200.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Toy20[1-8].sav":
       tags:
         - save
+      when:
+        - os: windows
+    "<base>/Toy299.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/scripts/ToyStory2Fix.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/toy2.cfg":
+      tags:
+        - config
       when:
         - os: windows
 "Toy Story 3: Complete Edition":
