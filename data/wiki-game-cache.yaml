@@ -20482,6 +20482,10 @@ Azai - TD:
   steam: 2994220
   steamSide:
     - 3769110
+"Azaran: The Demon Bottle":
+  lutris: azaran-the-demon-bottle--1
+  pageId: 224409
+  steam: 3895180
 "Azkend 2: The World Beneath":
   cloud:
     steam: true
@@ -67273,6 +67277,12 @@ Disney Villains Cursed Café:
   steam: 2439220
 "Disney's Active Play: A Bug's Life":
   pageId: 224381
+"Disney's Active Play: The Lion King II - Simba's Pride":
+  pageId: 171831
+  renamedFrom:
+    - "The Lion King II: Simba's Pride - Active Play"
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\HiScores.sav}}"
 "Disney's Activity Center: Aladdin":
   pageId: 222986
 "Disney's Activity Center: The Lion King":
@@ -246028,6 +246038,10 @@ The Forest Quartet:
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\Mads & Friends\\The Forest Quartet}}"
     - "{{Game data/saves|Windows|{{P|hkcu}}\\Software\\Mads & Friends\\The Forest Quartet}}"
+The Forest Watches:
+  lutris: the-forest-watches
+  pageId: 224403
+  steam: 4180230
 The Forest of Doom:
   cloud:
     steam: true
@@ -249858,10 +249872,6 @@ The Lion King:
   pageId: 211019
   templates:
     - "{{Game data/config|Windows|{{p|hklm}}\\SOFTWARE\\{{p|wow64}}\\Disney Interactive\\SPAG**}}"
-    - "{{Game data/saves|Windows|{{p|game}}\\HiScores.sav}}"
-"The Lion King II: Simba's Pride - Active Play":
-  pageId: 171831
-  templates:
     - "{{Game data/saves|Windows|{{p|game}}\\HiScores.sav}}"
 "The Lion King II: Simba's Pride GameBreak!":
   pageId: 148227

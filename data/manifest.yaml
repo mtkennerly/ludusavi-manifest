@@ -63170,6 +63170,11 @@ Azai - TD:
       - 3769110
   steam:
     id: 2994220
+"Azaran: The Demon Bottle":
+  id:
+    lutris: azaran-the-demon-bottle--1
+  steam:
+    id: 3895180
 "Azkend 2: The World Beneath":
   cloud:
     steam: true
@@ -206520,6 +206525,13 @@ Disney Villains Cursed Café:
             store: steam
   steam:
     id: 2439220
+"Disney's Active Play: The Lion King II - Simba's Pride":
+  files:
+    "<base>/HiScores.sav":
+      tags:
+        - save
+      when:
+        - os: windows
 "Disney's Aladdin":
   files:
     "<base>/SOUND.CFG":
@@ -750491,6 +750503,11 @@ The Forest Quartet:
         - save
   steam:
     id: 1620720
+The Forest Watches:
+  id:
+    lutris: the-forest-watches
+  steam:
+    id: 4180230
 The Forest of Doom:
   cloud:
     steam: true
@@ -761833,12 +761850,7 @@ The Lion King:
       tags:
         - config
 "The Lion King II: Simba's Pride - Active Play":
-  files:
-    "<base>/HiScores.sav":
-      tags:
-        - save
-      when:
-        - os: windows
+  alias: "Disney's Active Play: The Lion King II - Simba's Pride"
 "The Lion King II: Simba's Pride GameBreak!":
   files:
     "<base>/HiScores.sav":

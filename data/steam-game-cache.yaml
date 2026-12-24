@@ -510,6 +510,7 @@
     - executable: SteamWorksExample.exe
       type: none
 500:
+  state: outdated
   installDir: left 4 dead
   launch:
     - config:
@@ -9380,22 +9381,27 @@
   launch:
     - executable: Buildalot4.exe
 38120:
+  state: outdated
   installDir: Farm Frenzy
   launch:
     - executable: farm.exe
 38130:
+  state: outdated
   installDir: Farm Frenzy 2
   launch:
     - executable: farm2.exe
 38140:
+  state: outdated
   installDir: Farm Frenzy Pizza Party
   launch:
     - executable: FarmFrenzyPizzaParty.exe
 38150:
+  state: outdated
   installDir: Farm Frenzy 3
   launch:
     - executable: FarmFrenzy3.exe
 38160:
+  state: outdated
   installDir: Farm Frenzy 3 American Pie
   launch:
     - executable: FarmFrenzy3_America.exe
@@ -10903,6 +10909,7 @@
   launch:
     - executable: DarkVoidZero.exe
 45740:
+  state: outdated
   installDir: Dead Rising 2
   launch:
     - executable: deadrising2.exe
@@ -22767,6 +22774,7 @@
       description: Launch
       executable: EufloriaHD.bin.x86_64
 221260:
+  state: outdated
   cloud:
     saves:
       - path: Little Inferno
@@ -150313,6 +150321,7 @@
       executable: Absence.exe
       type: none
 440540:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -227846,6 +227855,7 @@
       executable: STD.exe
       type: default
 586140:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -353675,6 +353685,7 @@
       executable: TheCaptureWorlds.exe
       type: default
 826940:
+  state: outdated
   installDir: Maid of Sker
   launch:
     - config:
@@ -399662,6 +399673,7 @@
       type: none
 921790: {}
 921800:
+  state: outdated
   cloud:
     saves:
       - path: Dark Crystal Games/Encased/UserProfiles
@@ -412329,6 +412341,7 @@
       executable: Hinterhalt 2.x86_64
       type: default
 949230:
+  state: outdated
   installDir: Cities Skylines II
   launch:
     - config:
@@ -484887,6 +484900,7 @@
       executable: Over Sky.exe
       type: none
 1105500:
+  state: outdated
   installDir: Yakuza 4
   launch:
     - executable: Yakuza4.exe
@@ -536410,6 +536424,7 @@
         oslist: linux
       executable: Unspottable
 1244090:
+  state: outdated
   cloud:
     saves:
       - path: Sabotage Studio/Sea of Stars
@@ -536654,6 +536669,7 @@
       executable: achat.exe
       type: default
 1245620:
+  state: outdated
   cloud:
     saves:
       - path: "EldenRing/{64BitSteamID}"
@@ -558806,6 +558822,7 @@
       executable: Dread X Collection 3.exe
       type: option2
 1437760:
+  state: outdated
   installDir: Peripeteia
   launch:
     - config:
@@ -590508,6 +590525,7 @@
   nameLocalized:
     schinese: 家园3
 1840490:
+  state: outdated
   installDir: Christmas Massacre
   launch:
     - config:
@@ -609913,6 +609931,7 @@
       executable: Missile Command Recharged.x86_64
       type: default
 2116120:
+  state: outdated
   cloud:
     saves:
       - path: Test_C/Saved/SaveGames
@@ -614760,6 +614779,7 @@
       type: default
 2207310: {}
 2208350:
+  state: outdated
   cloud:
     saves:
       - path: Trigger Happy Interactive/Total Chaos/Saves/
@@ -644903,6 +644923,7 @@
     japanese: エクリプスの魔女
     schinese: 黯蚀之魔女
 2953480:
+  state: outdated
   cloud:
     saves:
       - path: LunarEclipse/Saved/SaveGames
@@ -645830,7 +645851,8 @@
   nameLocalized:
     japanese: 自由の鎖
     schinese: 自由锁链
-2994220: {}
+2994220:
+  state: outdated
 2994680:
   installDir: Nobodies Silent Blood
   launch:
@@ -663789,6 +663811,8 @@
         oslist: windows
       executable: IntLD.exe
       type: default
+3895180:
+  state: outdated
 3896300:
   cloud:
     saves:
@@ -666661,7 +666685,8 @@
     japanese: スパイドロップス　外伝
     schinese: 间谍密令外传 Spy Drops Gaiden
     tchinese: 間諜密令外传 Spy Drops Gaiden
-4153760: {}
+4153760:
+  state: outdated
 4157130:
   cloud:
     saves:
@@ -666883,6 +666908,8 @@
         oslist: windows
       executable: I Know a Guy.exe
 4176460: {}
+4180230:
+  state: outdated
 4180370:
   nameLocalized:
     english: "O.D.T: Escape Again... Or Die Trying"
