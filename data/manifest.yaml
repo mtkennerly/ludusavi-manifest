@@ -95368,6 +95368,8 @@ Bloodsports.TV:
   steam:
     id: 692850
 "Bloodstained: The Scarlet Engagement":
+  id:
+    lutris: bloodstained-the-scarlet-engagement
   steam:
     id: 1883810
 "Bloodstone: An Epic Dwarven Tale":
@@ -217110,6 +217112,12 @@ Dragon Quest VII Reimagined:
   cloud:
     steam: true
   files:
+    "<winDocuments>/My Games/DRAGON QUEST VII/Steam/<storeUserId>/release/Saved/SaveGames/Book/GameSaveData*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winDocuments>/My Games/DRAGON QUEST VII/Steam/<storeUserId>/release/Saved/SaveGames/GameSaveData*.sav":
       tags:
         - save
@@ -333995,6 +334003,22 @@ Hat Trick Header:
     Hat Trick Header: {}
   steam:
     id: 487730
+"Hatarake!: Working Hard! Even though I getting isekai'd!":
+  cloud:
+    steam: true
+  files:
+    "<base>/www/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/www/save/config.rgpsave":
+      tags:
+        - config
+      when:
+        - os: windows
+  steam:
+    id: 4484350
 Hatch:
   installDir:
     HATCH: {}

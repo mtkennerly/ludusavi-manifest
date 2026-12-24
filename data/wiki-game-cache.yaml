@@ -31287,6 +31287,7 @@ Bloodsports.TV:
     - "{{Game data/config|Windows|{{p|localappdata}}\\BloodstainedRotN\\Saved\\Config\\WindowsNoEditor\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\BloodstainedRotN\\Saved\\SaveGames\\}}"
 "Bloodstained: The Scarlet Engagement":
+  lutris: bloodstained-the-scarlet-engagement
   pageId: 205138
   steam: 1883810
 "Bloodstone: An Epic Dwarven Tale":
@@ -43014,6 +43015,8 @@ Chess Parallel Esports:
 Chess Puzzles:
   pageId: 96837
   steam: 874380
+Chess Rituel Élégance:
+  pageId: 224398
 Chess Sphere:
   pageId: 123349
   steam: 984570
@@ -70768,7 +70771,7 @@ Dragon Quest VII Reimagined:
   steam: 2499860
   templates:
     - "{{Game data/config|Steam|{{p|userprofile\\documents}}\\My Games\\DRAGON QUEST VII\\Steam\\{{p|uid}}\\release\\Saved\\SaveGames\\LanguageSaveData998.sav|{{p|userprofile\\documents}}\\My Games\\DRAGON QUEST VII\\Steam\\{{p|uid}}\\release\\Saved\\SaveGames\\SystemSaveData999.sav}}"
-    - "{{Game data/saves|Steam|{{p|userprofile\\documents}}\\My Games\\DRAGON QUEST VII\\Steam\\{{p|uid}}\\release\\Saved\\SaveGames\\GameSaveData*.sav}}"
+    - "{{Game data/saves|Steam|{{p|userprofile\\documents}}\\My Games\\DRAGON QUEST VII\\Steam\\{{p|uid}}\\release\\Saved\\SaveGames\\GameSaveData*.sav|{{p|userprofile\\documents}}\\My Games\\DRAGON QUEST VII\\Steam\\{{p|uid}}\\release\\Saved\\SaveGames\\Book\\GameSaveData*.sav}}"
 Dragon Quest X:
   pageId: 59146
   templates:
@@ -109328,6 +109331,14 @@ Hat Hunters:
 Hat Trick Header:
   pageId: 51149
   steam: 487730
+"Hatarake!: Working Hard! Even though I getting isekai'd!":
+  cloud:
+    steam: true
+  pageId: 224397
+  steam: 4484350
+  templates:
+    - "{{Game data/config|Windows|{{P|game}}\\www\\save\\config.rgpsave}}"
+    - "{{Game data/saves|Windows|{{P|game}}\\www\\save\\}}"
 Hatch:
   pageId: 149718
   steam: 871190

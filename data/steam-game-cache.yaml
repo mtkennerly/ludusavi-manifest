@@ -520,6 +520,7 @@
         oslist: macos
       executable: hl2_osx
 550:
+  state: outdated
   installDir: Left 4 Dead 2
   launch:
     - arguments: "-steam"
@@ -1838,6 +1839,7 @@
   launch:
     - executable: Safecracker.exe
 3270:
+  state: outdated
   installDir: Painkiller Overdose
   launch:
     - executable: "bin\\Overdose.exe"
@@ -3098,6 +3100,7 @@
       executable: Legacy/comm2.exe
       type: option2
 6840:
+  state: outdated
   installDir: Commandos 3 Destination Berlin
   launch:
     - config:
@@ -3393,6 +3396,7 @@
       executable: Sid Meiers Railroads.app
       type: none
 7610:
+  state: outdated
   installDir: Railroad Tycoon 3
   launch:
     - executable: RT3.exe
@@ -4650,6 +4654,7 @@
   launch:
     - executable: game.exe
 11200:
+  state: outdated
   installDir: Shadowgrounds Survivor
   launch:
     - config:
@@ -4780,6 +4785,7 @@
       executable: soldiers_dev.exe
       type: editor
 11500:
+  state: outdated
   installDir: Race Driver 3
   launch:
     - executable: RD3.exe
@@ -6298,6 +6304,7 @@
   launch:
     - executable: "bin\\xrengine.exe"
 20530:
+  state: outdated
   cloud:
     saves:
       - path: /savegame
@@ -6673,6 +6680,7 @@
     - description: Launch DirectX10 version
       executable: HAWX_dx10.exe
 21920:
+  state: outdated
   installDir: Wheelman
   launch:
     - executable: run_game.bat
@@ -8939,6 +8947,7 @@
         oslist: macos
       executable: BigBrainWolf.app
 35700:
+  state: outdated
   installDir: Trine
   launch:
     - config:
@@ -12180,6 +12189,7 @@
 56437: {}
 56438: {}
 57000:
+  state: outdated
   installDir: NyxQuest Kindred Spirits
   launch:
     - config:
@@ -13137,6 +13147,7 @@
       description: Configure
       executable: options.exe
 64000:
+  state: outdated
   installDir: Men of War Assault Squad
   launch:
     - executable: mow_assault_squad.exe
@@ -16264,6 +16275,7 @@
   launch:
     - executable: Really Big Sky.exe
 201700:
+  state: outdated
   installDir: DiRT Showdown
   launch:
     - config:
@@ -17136,6 +17148,7 @@
       description: Launch
       executable: retrocityrampage
 204760:
+  state: outdated
   installDir: Deep Black Reloaded
   launch:
     - executable: deepblack.exe
@@ -17419,6 +17432,7 @@
   launch:
     - executable: luxor_ev_x86.exe
 205840:
+  state: outdated
   installDir: Yesterday
   launch:
     - executable: Yesterday.exe
@@ -36471,6 +36485,7 @@
       type: option1
       workingdir: "Empire Earth - The Art of Conquest\\"
 254780:
+  state: outdated
   cloud:
     saves:
       - path: Empire Earth II/savegame_SP
@@ -37976,6 +37991,7 @@
       description: Launch
       executable: Alone.exe
 259190:
+  state: outdated
   installDir: Alone in the Dark - The New Nightmare
   launch:
     - config:
@@ -52926,6 +52942,7 @@
       executable: launcher-x64.exe
       type: option1
 289360:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -53109,6 +53126,7 @@
       executable: launcher-ia32.exe
       type: default
 289520:
+  state: outdated
   installDir: Darkside
   launch:
     - config:
@@ -191169,11 +191187,13 @@
       executable: Ogre.app
       type: default
 517790:
+  state: outdated
   installDir: Caesar 3
   launch:
     - executable: SierraLauncher.exe
       type: none
 517810:
+  state: outdated
   installDir: Caesar 4
   launch:
     - executable: SierraLauncher.exe
@@ -201956,6 +201976,7 @@
       type: default
 538660: {}
 538680:
+  state: outdated
   cloud:
     saves:
       - path: FALCOM/ed8
@@ -292147,6 +292168,7 @@
       executable: Anahita.exe
       type: default
 707140:
+  state: outdated
   installDir: Chess
   launch:
     - config:
@@ -313332,6 +313354,7 @@
     spanish: "Romance Salvaje: Edición Mofu Mofu "
     tchinese: 我的獸耳後宮 - 解禁版
 748490:
+  state: outdated
   cloud:
     saves:
       - path: FALCOM/ed8_2
@@ -413765,6 +413788,7 @@
       executable: Full Body Workout.exe
       type: default
 951770:
+  state: outdated
   cloud:
     saves:
       - path: VahrinsCall/Saved/SaveGames
@@ -431535,6 +431559,7 @@
       executable: "Binaries\\Win64\\Borderlands2VR.exe"
       type: vr
 991270:
+  state: outdated
   cloud:
     saves:
       - path: Falcom/ed8_psv3
@@ -506177,6 +506202,7 @@
     japanese: うたわれるもの 二人の白皇
     tchinese: 受讚頌者 二人的白皇
 1151450:
+  state: outdated
   cloud:
     saves:
       - path: AQUAPLUS/うたわれるもの 散りゆく者への子守唄/Save
@@ -525576,6 +525602,7 @@
       executable: nw.exe
       type: none
 1198090:
+  state: outdated
   cloud:
     saves:
       - path: Falcom/ed8_psv4
@@ -569734,6 +569761,7 @@
       executable: "SkyArk.app\\Contents\\MacOS\\SkyArk"
       type: default
 1573720:
+  state: outdated
   installDir: Agatha Christie - Hercule Poirot The First Cases
   launch:
     - config:
@@ -577898,6 +577926,7 @@
       executable: "FPA Classic Pack\\FPA Classic Pack.exe"
       type: default
 1668510:
+  state: outdated
   cloud:
     saves:
       - path: Falcom/Zero
@@ -593102,6 +593131,7 @@
     english: "Little Noah: Scion of Paradise"
     japanese: リトル ノア　楽園の後継者
 1883810:
+  state: outdated
   nameLocalized:
     koreana: "블러드스테인드: 스칼렛 인게이지먼트"
     schinese: 赤痕：绯红誓约
@@ -609798,6 +609828,7 @@
       executable: Spirit City - Lofi Sessions.app/Contents/MacOS/Spirit City - Lofi Sessions
       type: default
 2113920:
+  state: outdated
   cloud:
     saves:
       - path: CLE/Kuro_no_Kiseki2/savedata
@@ -629963,6 +629994,7 @@
         oslist: windows
       executable: Garten of Banban 6.exe
 2499860:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/DRAGON QUEST VII/Steam/{64BitSteamID}"
@@ -655349,6 +655381,7 @@
     - executable: CausalLoop.exe
       type: default
 3375780:
+  state: outdated
   cloud:
     saves:
       - path: Falcom/Trails in the Sky 1st Chapter/savedata
@@ -668883,6 +668916,8 @@
 4483800:
   state: outdated
 4484200: {}
+4484350:
+  state: outdated
 4485020:
   installDir: The Crimson Hunt
   launch:

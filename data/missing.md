@@ -4890,6 +4890,7 @@
 * [Chess of Blades](https://www.pcgamingwiki.com/wiki/?curid=63496)
 * [Chess Parallel Esports](https://www.pcgamingwiki.com/wiki/?curid=98752)
 * [Chess Puzzles](https://www.pcgamingwiki.com/wiki/?curid=96837)
+* [Chess Rituel Élégance](https://www.pcgamingwiki.com/wiki/?curid=224398)
 * [Chess Sphere](https://www.pcgamingwiki.com/wiki/?curid=123349)
 * [Chess Sudoku](https://www.pcgamingwiki.com/wiki/?curid=93919)
 * [Chess3D](https://www.pcgamingwiki.com/wiki/?curid=58668)
