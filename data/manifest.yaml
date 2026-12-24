@@ -344865,12 +344865,12 @@ Heroes of Might and Magic V:
   cloud:
     gog: true
   files:
-    "<winDocuments>/My Games/Heroes of Might and Magic V - Tribes of the East/Profiles/<storeUserId>":
+    "<winDocuments>/My Games/Heroes of Might and Magic V — Tribes of the East/Profiles/<storeUserId>":
       tags:
         - config
       when:
         - os: windows
-    "<winDocuments>/My Games/Heroes of Might and Magic V - Tribes of the East/Profiles/<storeUserId>/Saves":
+    "<winDocuments>/My Games/Heroes of Might and Magic V — Tribes of the East/Profiles/<storeUserId>/Saves":
       tags:
         - save
       when:
