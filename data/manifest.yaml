@@ -100208,6 +100208,10 @@ Boomeroad:
     "<base>/BOOMEROAD.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bandai Namco Studios Inc_/BOOMEROAD:
+      tags:
+        - config
   steam:
     id: 2512820
 Boon Boon:
@@ -122678,6 +122682,8 @@ Cars 2:
         - save
       when:
         - os: windows
+  id:
+    lutris: cars-2
   installDir:
     Cars 2: {}
   launch:
@@ -171970,6 +171976,9 @@ CyberRunner:
     CyberRunner: {}
   steam:
     id: 1117000
+"CyberSprawl: Survivors":
+  steam:
+    id: 5197750
 CyberTaxi:
   id:
     lutris: cybertaxi
@@ -391957,6 +391966,11 @@ Kaboom Monsters:
             store: steam
   steam:
     id: 461490
+Kaboomania:
+  cloud:
+    steam: true
+  steam:
+    id: 4355080
 Kabounce:
   cloud:
     steam: true
@@ -501734,9 +501748,16 @@ Nickelodeon Splat Pack:
     id: 3509130
 Nicktoons & The Dice of Destiny:
   files:
-    "<winLocalAppData>/Dice/Saved/SaveGames/**/*.sav":
+    "<winLocalAppData>/Dice/Saved/Config/Windows/GameUserSettings.ini":
+      tags:
+        - config
       when:
-        - store: steam
+        - os: windows
+    "<winLocalAppData>/Dice/Saved/SaveGames/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Nicktoons and The Dice of Destiny: {}
   launch:
@@ -580514,8 +580535,6 @@ Ragdoll Runners:
   steam:
     id: 404820
 Rage:
-  cloud:
-    steam: true
   files:
     "<base>/SAVES/base":
       tags:
@@ -714859,6 +714878,13 @@ Survival:
 Survival Ball:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/Rockbyte/Survival Ball":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   installDir:
     SurvivalBall: {}
   launch:
@@ -801805,6 +801831,8 @@ Toy Story Mania!:
         - save
       when:
         - os: windows
+  id:
+    lutris: toy-story-mania
   installDir:
     Toy Story Mania: {}
   launch:

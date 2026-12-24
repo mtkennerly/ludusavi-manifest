@@ -24755,6 +24755,8 @@ Battlestar Galactica Deadlock:
   templates:
     - "{{Game data/config|Windows|{{p|userprofile}}\\Documents\\Battlestations-Pacific\\options.txt\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\Documents\\Battlestations-Pacific\\save\\}}"
+Battlestorm (1991):
+  pageId: 224386
 "Battlestrike: Force of Resistance":
   lutris: battlestrike-force-of-resistance
   pageId: 45113
@@ -32771,8 +32773,8 @@ Boomeroad:
   pageId: 216945
   steam: 2512820
   templates:
-    - "{{Game data/config|Windows|{{P|game}}\\BOOMEROAD_Data\\SaveData}}"
-    - "{{Game data/saves|Windows|{{P|game}}\\BOOMEROAD_Data\\SaveData}}"
+    - "{{Game data/config|Windows|{{P|game}}\\BOOMEROAD_Data\\SaveData\\|{{p|hkcu}}\\Software\\Bandai Namco Studios Inc_\\BOOMEROAD\\}}"
+    - "{{Game data/saves|Windows|{{P|game}}\\BOOMEROAD_Data\\SaveData\\}}"
 Boon Boon:
   pageId: 139304
   steam: 1092750
@@ -40102,6 +40104,7 @@ Cars:
 Cars 2:
   cloud:
     steam: true
+  lutris: cars-2
   pageId: 49564
   steam: 301760
   templates:
@@ -55899,6 +55902,9 @@ CyberRunner:
   steam: 1117000
 CyberSpeed:
   pageId: 211320
+"CyberSprawl: Survivors":
+  pageId: 224395
+  steam: 5197750
 CyberTaxi:
   lutris: cybertaxi
   pageId: 209157
@@ -83799,6 +83805,8 @@ Extreme School Driving Simulator:
 Extreme Skiing VR:
   pageId: 52183
   steam: 542670
+Extreme Snowboarding:
+  pageId: 224388
 Extreme Sports:
   pageId: 197327
   renamedFrom:
@@ -102935,6 +102943,8 @@ Goodnight Universe:
   steam: 2416100
   steamSide:
     - 4132380
+Goofy Go-Karts:
+  pageId: 224390
 Google Earth VR:
   pageId: 77510
   steam: 348250
@@ -128220,6 +128230,11 @@ Kabitis:
 Kaboom Monsters:
   pageId: 42519
   steam: 461490
+Kaboomania:
+  cloud:
+    steam: true
+  pageId: 224394
+  steam: 4355080
 Kabounce:
   cloud:
     steam: true
@@ -164678,6 +164693,9 @@ Nickelodeon Toon Twister 3-D:
 Nicktoons & The Dice of Destiny:
   pageId: 205329
   steam: 3051490
+  templates:
+    - "{{Game data/config|Windows|{{P|localappdata}}\\Dice\\Saved\\Config\\Windows\\GameUserSettings.ini}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Dice\\Saved\\SaveGames\\*.sav}}"
 Nicktoons Basketball:
   pageId: 183499
 Nicktoons Challenge!:
@@ -190443,8 +190461,6 @@ Ragdoll Runners:
   pageId: 38010
   steam: 404820
 Rage:
-  cloud:
-    steam: true
   lutris: rage
   pageId: 58
   renamedFrom:
@@ -230072,6 +230088,8 @@ Strikers:
   pageId: 59527
   steam: 588480
 Strikers 1945:
+  cloud:
+    xbox: true
   pageId: 169025
   steam: 4123570
   steamSide:
@@ -234447,6 +234465,9 @@ Survival Ball:
     steam: true
   pageId: 120842
   steam: 918690
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Rockbyte\\Survival Ball\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Rockbyte\\Survival Ball\\}}"
 Survival Camp:
   pageId: 155955
   steam: 1028800
@@ -263216,6 +263237,7 @@ Toy Story Drop!:
 Toy Story Mania!:
   cloud:
     steam: true
+  lutris: toy-story-mania
   pageId: 49548
   steam: 317580
   templates:
@@ -266185,6 +266207,8 @@ Tricone Lab:
     steam: true
   pageId: 37355
   steam: 392610
+Tricycle Racers:
+  pageId: 224392
 Trident Barrage:
   pageId: 128219
   steam: 1017270

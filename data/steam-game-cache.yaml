@@ -4060,6 +4060,7 @@
       description: Launch Commander Keen The Armaggeddon Machine
       executable: "base5\\dosbox.exe"
 9200:
+  state: outdated
   cloud:
     saves:
       - path: id Software/Rage/base/savegame
@@ -11691,6 +11692,7 @@
       description: "Tom Clancy's H.A.W.X. 2 - DX11"
       executable: HAWX2_DX11.exe
 48190:
+  state: outdated
   installDir: Assassins Creed Brotherhood
   launch:
     - arguments: "-uplay_steam_mode"
@@ -60405,6 +60407,7 @@
       executable: RADical ROACH.exe
       type: none
 301760:
+  state: outdated
   cloud:
     saves:
       - path: "Disney Interactive Studios\\Cars2"
@@ -69074,6 +69077,7 @@
       executable: "Congo1\\Binaries\\Win64\\Congo1-Win64-Shipping.exe"
       type: none
 317580:
+  state: outdated
   cloud:
     saves:
       - path: SaveGames
@@ -398564,6 +398568,7 @@
       executable: castleofvenia.exe
       type: default
 918690:
+  state: outdated
   installDir: SurvivalBall
   launch:
     - config:
@@ -630590,6 +630595,7 @@
     - executable: "Butcher's Creek.exe"
 2512660: {}
 2512820:
+  state: outdated
   installDir: BOOMEROAD
   launch:
     - executable: BOOMEROAD.exe
@@ -639222,6 +639228,7 @@
     schinese: 漫威宇宙入侵
     tchinese: 漫威宇宙入侵
 2754380:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -647545,6 +647552,7 @@
     schinese: 酋长的野望
     tchinese: 酋長的野望
 3051490:
+  state: outdated
   cloud:
     saves:
       - path: Dice/Saved/SaveGames
@@ -666321,6 +666329,7 @@
       executable: Gunbarich.exe
       type: default
 4123570:
+  state: outdated
   installDir: PSIKYO STRIKERS 1945
   launch:
     - config:
@@ -668109,6 +668118,8 @@
   state: outdated
   nameLocalized:
     english: FINAL FANTASY VII REVELATION
+4355080:
+  state: outdated
 4355110:
   cloud:
     saves:
@@ -670761,6 +670772,8 @@
   launch:
     - executable: WCMQ.exe
 5195880: {}
+5197750:
+  state: outdated
 5204830:
   installDir: Deleted Wiki Clean Up the Lost Files
   launch:
