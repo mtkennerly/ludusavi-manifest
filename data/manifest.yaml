@@ -7483,7 +7483,7 @@ $1 Ride:
       when:
         - os: windows
           store: microsoft
-    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<storeUserId>":
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs":
       tags:
         - save
       when:
@@ -11009,35 +11009,14 @@ A Place Out Here:
   steam:
     id: 3149450
 A Place for Every Potion:
+  cloud:
+    steam: true
   files:
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/GlobalProgress":
+    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion":
+      tags:
+        - save
       when:
-        - store: steam
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerProgress":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerSettings":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PotionsPersistentData_*":
-      when:
-        - store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/GlobalProgress":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerProgress":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerSettings":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/PotionsPersistentData_*":
-      when:
-        - os: mac
-          store: steam
+        - os: windows
   installDir:
     A Place for Every Potion: {}
   launch:
@@ -177169,6 +177148,9 @@ Dark Deity 2:
             store: steam
   steam:
     id: 2446600
+Dark Deity 3:
+  steam:
+    id: 4576910
 "Dark Descent: The Blue Rose":
   installDir:
     Dark Descent The Blue Rose: {}
@@ -369085,6 +369067,9 @@ Imperium Romanum:
     id: 23400
 Imperium Romanum (2008):
   alias: Imperium Romanum
+Imperium Romanum II:
+  steam:
+    id: 1387490
 "Imperiums: Greek Wars":
   cloud:
     steam: true
@@ -783018,11 +783003,16 @@ Theatre of War (2006):
     id: 63960
 "Theatre of War: Rearmed":
   cloud:
+    gog: true
     steam: true
   files:
-    "<base>/Users/**/*.*":
+    "<base>/Users":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+  gog:
+    id: 1526275635
   installDir:
     Theatre of War Rearmed: {}
   launch:
@@ -783411,6 +783401,20 @@ Theory of Fear:
             store: steam
   steam:
     id: 605180
+"Theos: Cities of Myth":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Triskell Interactive/Theos/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 4664450
+  steam:
+    id: 3002130
 There Are No Orcs:
   cloud:
     steam: true
@@ -856419,22 +856423,21 @@ Whiskered Away:
 Whiskerwood:
   cloud:
     epic: true
+    gog: true
     steam: true
   files:
-    "<home>/Library/Application Support/Epic/Whiskerwood/Saved/SaveGames/_meta.sav":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/Epic/Whiskerwood/Saved/saves_player/*.whisker":
-      when:
-        - os: mac
-          store: steam
     "<winLocalAppData>/Whiskerwood/Saved/SaveGames/_meta.sav":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
     "<winLocalAppData>/Whiskerwood/Saved/saves_player/*.whisker":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+  gog:
+    id: 1924240273
   installDir:
     Whiskerwood: {}
   launch:

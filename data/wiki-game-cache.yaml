@@ -2368,7 +2368,7 @@ $1 Ride:
     - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\SadSocket\\9Kings}}"
     - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\Packages\\HoodedHorse.9Kings_znaey1dw2bdpr\\Settings}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\SadSocket\\9Kings}}"
-    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\HoodedHorse.9Kings_znaey1dw2bdpr\\SystemAppData\\wgs\\{{P|uid}}}}"
+    - "{{Game data/saves|Microsoft Store|{{P|localappdata}}\\Packages\\HoodedHorse.9Kings_znaey1dw2bdpr\\SystemAppData\\wgs\\}}"
 9 Monkeys of Shaolin:
   cloud:
     steam: true
@@ -3439,8 +3439,12 @@ A Place Out Here:
     - Stillmere
   steam: 3149450
 A Place for Every Potion:
+  cloud:
+    steam: true
   pageId: 222525
   steam: 5189500
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\CubeQuad\\A Place for Every Potion\\}}"
 A Place for the Unwilling:
   cloud:
     steam: true
@@ -57728,6 +57732,9 @@ Dark Deity 2:
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\options.ini}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\DarkDeity2\\*.ini}}"
+Dark Deity 3:
+  pageId: 224432
+  steam: 4576910
 "Dark Descent: The Blue Rose":
   pageId: 66025
   steam: 676800
@@ -120721,6 +120728,9 @@ Imperium Romanum:
   steam: 23400
   steamSide:
     - 23410
+Imperium Romanum II:
+  pageId: 224435
+  steam: 1387490
 "Imperiums: Greek Wars":
   cloud:
     steam: true
@@ -256992,9 +257002,13 @@ Theatre of War (2006):
     - "{{Game data/saves|Windows|{{p|game}}\\users\\*.sav}}"
 "Theatre of War: Rearmed":
   cloud:
+    gog: true
     steam: true
+  gog: 1526275635
   pageId: 216158
   steam: 2097940
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\Users\\}}"
 Theatre of the Absurd:
   pageId: 50308
   steam: 299110
@@ -257103,6 +257117,15 @@ Theorem:
 Theory of Fear:
   pageId: 59633
   steam: 605180
+"Theos: Cities of Myth":
+  cloud:
+    steam: true
+  pageId: 224430
+  steam: 3002130
+  steamSide:
+    - 4664450
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Triskell Interactive\\Theos\\Saves\\}}"
 There Are No Orcs:
   cloud:
     steam: true
@@ -282216,10 +282239,14 @@ Whiskered Away:
 Whiskerwood:
   cloud:
     epic: true
+    gog: true
     steam: true
     xbox: true
+  gog: 1924240273
   pageId: 210674
   steam: 2489330
+  templates:
+    - "{{Game data/saves|Windows|{{P|localappdata}}\\Whiskerwood\\Saved\\SaveGames\\_meta.sav|{{p|localappdata}}\\Whiskerwood\\Saved\\saves_player\\*.whisker}}"
 "Whiskey & Zombies: The Great Southern Zombie Escape":
   pageId: 135777
   steam: 1011320

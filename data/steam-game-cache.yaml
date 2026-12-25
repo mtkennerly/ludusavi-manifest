@@ -1702,6 +1702,7 @@
     - description: Launch Xpand Rally Editor
       executable: ChromEd.exe
 3020:
+  state: outdated
   installDir: Call of Juarez
   launch:
     - executable: CoJ.exe
@@ -7102,6 +7103,7 @@
     - description: King Arthur - The Role-playing Wargame Multiplayer
       executable: KingArthurMulti.exe
 24410:
+  state: outdated
   installDir: Crusaders Thy Kingdom Come
   launch:
     - description: Crusaders - Thy Kingdom Come
@@ -7286,6 +7288,7 @@
     turkish: Command & Conquer™ Red Alert™ 3 - Uprising
     ukrainian: Command & Conquer™ Red Alert™ 3 — Uprising
 24820:
+  state: outdated
   installDir: The Godfather
   launch:
     - executable: The Godfather The Game.exe
@@ -8263,6 +8266,7 @@
     - description: Launch Fixed Wing Editor
       executable: FWE.EXE
 32730:
+  state: outdated
   installDir: F-22 Lightning 3
   launch:
     - executable: L3.exe
@@ -12459,6 +12463,7 @@
     - description: Configuration
       executable: RATOF-Config.exe
 58570:
+  state: outdated
   installDir: The Next BIG Thing
   launch:
     - config:
@@ -30559,6 +30564,7 @@
     - description: Launch
       executable: UrbanTrialFreestyle.exe
 243470:
+  state: outdated
   installDir: Watch_Dogs
   launch:
     - arguments: "-uplay_steam_mode"
@@ -43985,6 +43991,7 @@
       description: Launch
       executable: 1Heart.exe
 270210:
+  state: outdated
   installDir: MelodysEscape
   launch:
     - config:
@@ -44737,6 +44744,7 @@
       description: Launch
       executable: ccn.x86
 271860:
+  state: outdated
   installDir: SuperKillerHornet
   launch:
     - description: Launch SKH-Resurrection
@@ -46175,6 +46183,7 @@
       description: Launch
       executable: WesteradoDB.app
 275270:
+  state: outdated
   installDir: Patriot DemocratiZation
   launch:
     - config:
@@ -49165,6 +49174,7 @@
       executable: "Spoiler_Alert\\runner"
       type: none
 283270:
+  state: outdated
   installDir: Jagged Alliance Gold
   launch:
     - config:
@@ -53212,6 +53222,7 @@
       executable: Lara Croft and the Temple of Osiris.app
       type: none
 289710:
+  state: outdated
   installDir: KREED - Battle for Savitar
   launch:
     - config:
@@ -55058,6 +55069,7 @@
       executable: bin/SRS.exe
       workingdir: bin
 292420:
+  state: outdated
   installDir: Panzer Elite Action Fields of Glory
   launch:
     - config:
@@ -60653,6 +60665,7 @@
       description: Launch
       executable: DorianGraySyndromeCE.exe
 302160:
+  state: outdated
   installDir: The Egyptian Prophecy
   launch:
     - config:
@@ -61629,6 +61642,7 @@
       executable: Hidden in Plain Sight.app/Contents/MacOS/HiddenInPlainSight
       type: none
 303610:
+  state: outdated
   cloud:
     saves:
       - path: Chubby Pixel/Suicide Guy/
@@ -65484,6 +65498,7 @@
     - description: Launch
       executable: autorun.exe
 312370:
+  state: outdated
   installDir: Warhammer 40000 Armageddon
   launch:
     - config:
@@ -85030,6 +85045,7 @@
       description: Launch
       executable: Game.exe
 341800:
+  state: outdated
   installDir: Keep Talking and Nobody Explodes
   launch:
     - arguments: "-vrmode none"
@@ -203402,6 +203418,7 @@
     - executable: RuneSage.exe
       type: vr
 542050:
+  state: outdated
   installDir: Forgotton Anne
   launch:
     - config:
@@ -236080,6 +236097,7 @@
       executable: Sota.exe
       type: default
 601050:
+  state: outdated
   cloud:
     saves:
       - path: KoeiTecmo/Attack on Titan2_AOT2 JP/SAVEDATA/
@@ -240041,6 +240059,7 @@
       executable: Kira.exe
       type: vr
 607880:
+  state: outdated
   installDir: REK
   launch:
     - executable: AWVSSAO_Launcher.exe
@@ -255817,6 +255836,7 @@
 644800: {}
 644810: {}
 644830:
+  state: outdated
   installDir: The Surge 2
   launch:
     - executable: "bin\\TheSurge2.exe"
@@ -284268,6 +284288,7 @@
       executable: Beetle.app
       type: default
 692660:
+  state: outdated
   installDir: Invictus In the Shadow of Olympus
   launch:
     - config:
@@ -327777,6 +327798,7 @@
       executable: John Lazarus - Episode 1.exe
       type: vr
 776050:
+  state: outdated
   cloud:
     saves:
       - path: LOG
@@ -327834,6 +327856,7 @@
       executable: "idolquestvr_oculusrift\\idolquestvr_oculusrift.exe"
       type: othervr
 776150:
+  state: outdated
   cloud:
     saves:
       - path: m1tp
@@ -330987,6 +331010,7 @@
       executable: ArcSurfer.exe
       type: vr
 782280:
+  state: outdated
   cloud:
     saves:
       - path: Beer!
@@ -336740,6 +336764,7 @@
 793230: {}
 793240: {}
 793250:
+  state: outdated
   installDir: Casino Poker
   launch:
     - config:
@@ -343800,6 +343825,7 @@
       executable: univercity.exe
       type: default
 808190:
+  state: outdated
   installDir: Super Sonic Racer
   launch:
     - config:
@@ -370297,6 +370323,7 @@
       type: default
 860850: {}
 860860:
+  state: outdated
   installDir: Suicide Guy Sleepin Deeply
   launch:
     - config:
@@ -387004,6 +387031,7 @@
       executable: Absolute Adventure.exe
       type: default
 893390:
+  state: outdated
   installDir: Meridian 59
   launch:
     - arguments: "-s"
@@ -395196,6 +395224,7 @@
       executable: Proze.exe
       type: vr
 912570:
+  state: outdated
   cloud:
     saves:
       - path: THE BROTHERHOOD/BEAUTIFUL DESOLATION
@@ -418998,6 +419027,7 @@
       executable: "Hodge's Journey.exe"
       type: default
 963220:
+  state: outdated
   installDir: Les Tuniques Bleues Nord & Sud
   launch:
     - config:
@@ -428812,6 +428842,7 @@
       executable: Powerless.exe
       type: default
 984170:
+  state: outdated
   cloud:
     saves:
       - path: userData
@@ -429621,6 +429652,7 @@
       type: none
 985820: {}
 985830:
+  state: outdated
   cloud:
     saves:
       - path: Succubus/Saved/SaveGames
@@ -437990,6 +438022,7 @@
       executable: content.exe
       type: default
 1007040:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/EDF5/SAVE_DATA/{64BitSteamID}/saveslot00"
@@ -448440,6 +448473,7 @@
       executable: Athletics Games.exe
       type: vr
 1029690:
+  state: outdated
   cloud:
     saves:
       - path: "Sniper Elite 5/PC_ProfileSaves/{64BitSteamID}/"
@@ -456883,6 +456917,7 @@
       executable: Asteroid wars.exe
       type: default
 1047380:
+  state: outdated
   cloud:
     saves:
       - path: Hidden Tower Studios/MMA Arena
@@ -526704,6 +526739,7 @@
       executable: MakingLovers.exe
       type: default
 1200730:
+  state: outdated
   cloud:
     saves:
       - path: Shady Corner/Shady Lewd Kart/
@@ -533606,6 +533642,7 @@
       executable: SCPFoundation-1.0-pc/SCPFoundation.sh
       type: default
 1221950:
+  state: outdated
   cloud:
     saves:
       - path: saves
@@ -535723,6 +535760,7 @@
   nameLocalized:
     japanese: にゃんこラテラル・ダメージ：リマスター版
 1237800:
+  state: outdated
   installDir: Fields of Glory
   launch:
     - arguments: "-conf dosbox_FoG_w_1280x960.conf -conf dosbox_FoG_auto_launch.conf -noconsole"
@@ -553914,6 +553952,8 @@
       type: default
 1387190: {}
 1387210: {}
+1387490:
+  state: outdated
 1387500:
   installDir: Offroad Mechanic Simulator
   launch:
@@ -555410,6 +555450,7 @@
       executable: SakuraSuccubus3.app
       type: default
 1406700:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -556477,6 +556518,7 @@
       executable: Unicorns on Unicycles.app
       type: default
 1419060:
+  state: outdated
   installDir: Retchid
   launch:
     - config:
@@ -557398,6 +557440,7 @@
       executable: STASIS2.app
       type: default
 1426210:
+  state: outdated
   cloud:
     saves:
       - path: ItTakesTwo
@@ -557598,6 +557641,7 @@
       executable: Mech_Engineer.exe
       type: default
 1428700:
+  state: outdated
   installDir: Under The Hood
   launch:
     - executable: UTH_v1_06.exe
@@ -567266,6 +567310,7 @@
       type: option1
       workingdir: "DOSBox\\Configuration"
 1544740:
+  state: outdated
   installDir: MicroProse Soccer
   launch:
     - arguments: "-noconsole -conf fullscreen.conf -conf dosbox.conf -conf launch.conf -exit"
@@ -575047,6 +575092,7 @@
       executable: Yu Crossing Animals.exe
       type: default
 1630420:
+  state: outdated
   installDir: Slime Girl Smoothies
   launch:
     - executable: SlimegirlMixer.exe
@@ -576080,6 +576126,7 @@
       executable: DOS.bat
       type: default
 1644750:
+  state: outdated
   installDir: Sheep
   launch:
     - config:
@@ -578882,6 +578929,7 @@
       executable: World of Shooting.exe
       type: default
 1678420:
+  state: outdated
   cloud:
     saves:
       - path: "Nightdive Studios\\Blade Runner EX\\save"
@@ -580810,6 +580858,7 @@
       executable: DOSBox/dosbox.app/Contents/MacOS/DOSBox
       type: default
 1703080:
+  state: outdated
   installDir: Strike Eagle
   launch:
     - arguments: "-conf dosbox.conf -conf win.conf -noconsole"
@@ -580917,6 +580966,7 @@
     schinese: 破碎联盟
     tchinese: 破碎聯盟
 1704620:
+  state: outdated
   installDir: Harrier Jump Jet
   launch:
     - arguments: "-conf dosbox.conf -conf win.conf -noconsole"
@@ -581489,6 +581539,7 @@
     schinese: 黄老饼梦游惊奇
     tchinese: 黃老餅夢遊驚奇
 1710170:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -595872,6 +595923,7 @@
     turkish: Şirinler Kart
     ukrainian: "Смурфики: Картинг"
 1911360:
+  state: outdated
   cloud:
     saves:
       - path: Angry Mob Games/Trinity Fusion
@@ -607459,6 +607511,7 @@
       executable: AnotherWorldQuest.exe
       type: default
 2083100:
+  state: outdated
   installDir: Megafortress Collection
   launch:
     - config:
@@ -608688,6 +608741,7 @@
   nameLocalized:
     english: Black Market of Bulletphilia  ~ 100th Black Market.
 2097880:
+  state: outdated
   installDir: "Nayla's Castle"
   launch:
     - executable: player.exe
@@ -608700,6 +608754,7 @@
       executable: kong.exe
       type: default
 2097940:
+  state: outdated
   cloud:
     saves:
       - path: Users
@@ -613963,6 +614018,7 @@
     schinese: 卡战奇谋
     tchinese: 卡戰奇謀
 2186680:
+  state: outdated
   cloud:
     saves:
       - path: Owlcat Games/Warhammer 40000 Rogue Trader/Saved Games
@@ -615536,6 +615592,7 @@
     schinese: Halls of Torment 苦痛殿堂
     tchinese: Halls of Torment 苦痛殿堂
 2218770:
+  state: outdated
   installDir: Meat Puppet
   launch:
     - config:
@@ -618206,6 +618263,7 @@
     japanese: ハグサバイバー
     schinese: 拥抱幸存者
 2272250:
+  state: outdated
   cloud:
     saves:
       - path: FMF2/Saved/SaveGames
@@ -618954,6 +619012,7 @@
     schinese: "Survivors of the Dawn - 黎明幸存者 "
 2286230: {}
 2286600:
+  state: outdated
   cloud:
     saves:
       - path: The Cult Games Ltd/HOTEL BARCELONA
@@ -619541,6 +619600,7 @@
         oslist: windows
       executable: GameLauncher.exe
 2292800:
+  state: outdated
   cloud:
     saves:
       - path: Untitled Studio/Blacksmith Master
@@ -619596,6 +619656,7 @@
       executable: CLAIRE.exe
 2293380: {}
 2295060:
+  state: outdated
   cloud:
     saves:
       - path: Balancing Monkey Games/Beyond These Stars/Saves
@@ -619686,6 +619747,7 @@
     tchinese: 我們曾到此探險：友誼考驗 - 友誼考驗
 2298250: {}
 2298690:
+  state: outdated
   installDir: Realpolitiks 3 Earth and Beyond
   launch:
     - config:
@@ -620359,6 +620421,7 @@
       executable: Travellin Cats in Paris.exe
       type: default
 2313570:
+  state: outdated
   installDir: "Rhya's Crusade The Aradia's Reavers"
   launch:
     - executable: "Rhya's Crusade The Aradia's Reavers.exe"
@@ -622319,6 +622382,7 @@
       type: option3
       workingdir: "./SpelljammerPiratesOfRealmspaceGER"
 2350720:
+  state: outdated
   installDir: Tower of Boin
   launch:
     - executable: Tower Of BOIN.exe
@@ -625644,6 +625708,7 @@
     schinese: 偷天骑士
     tchinese: 偷天騎士
 2423470:
+  state: outdated
   cloud:
     saves:
       - path: Chubby Pixel/Suicide Guy The Lost Dreams/
@@ -626295,6 +626360,7 @@
     japanese: WHITE ALBUM －綴られる冬の想い出－
     tchinese: 白色相簿：編綴的冬日回憶
 2432860:
+  state: outdated
   cloud:
     saves:
       - path: "Overhype Studios\\Menace\\Saves\\"
@@ -629579,6 +629645,7 @@
     turkish: F1® 24
     ukrainian: F1® 24
 2489330:
+  state: outdated
   cloud:
     saves:
       - path: Whiskerwood/Saved/SaveGames
@@ -630157,6 +630224,7 @@
       executable: GuiltyForce.x86_64
       type: default
 2500710:
+  state: outdated
   installDir: VoidBound
   launch:
     - executable: Game.exe
@@ -632096,6 +632164,7 @@
     schinese: KAGE～Shadow of The Ninja 绝影战士
     tchinese: KAGE～Shadow of The Ninja 絕影戰士
 2544110:
+  state: outdated
   cloud:
     saves:
       - path: Revolution Software/BS1R
@@ -634980,6 +635049,7 @@
       description: Use OpenGL3 - Choose this if the above option does not work on your device
       executable: oblinparty.exe
 2643390:
+  state: outdated
   cloud:
     saves:
       - path: "STVoyager/Saved/SaveGames/{64BitSteamID}/"
@@ -636779,6 +636849,7 @@
         oslist: windows
       executable: Godbreakers.exe
 2687970:
+  state: outdated
   installDir: TRIBES 3 Rivals
   launch:
     - arguments: "-RallyHereEnv=Retail -EpicApp=TribesGameClientLive -storefront=Steam -NoEAC -NoEACLogin"
@@ -639948,6 +640019,7 @@
       executable: "launcher\\aoem_launcher.exe"
       type: default
 2784470:
+  state: outdated
   cloud:
     saves:
       - path: SadSocket/9Kings
@@ -640883,6 +640955,7 @@
     schinese: 战地风云™ 6
     tchinese: 戰地風雲™ 6
 2808550:
+  state: outdated
   cloud:
     saves:
       - path: "Kite Games/Sudden Strike 5/SaveData/Steam/{64BitSteamID}"
@@ -645440,6 +645513,7 @@
     schinese: 索拉斯塔2
 2976250: {}
 2977260:
+  state: outdated
   cloud:
     saves:
       - path: "Europa1410\\Saved\\SaveGames\\Games"
@@ -646062,6 +646136,8 @@
     japanese: しっぽノワール：反乱レース
     schinese: 浣熊硬探：心跳飚车党
 3001740: {}
+3002130:
+  state: outdated
 3002520: {}
 3002550: {}
 3002740:
@@ -649768,6 +649844,7 @@
   launch:
     - executable: NBA Bounce.exe
 3115160:
+  state: outdated
   cloud:
     saves:
       - path: "Boltgun2/Saved/SaveGames/{64BitSteamID}"
@@ -651981,6 +652058,7 @@
       executable: BLACKSHARD.exe
       type: option1
 3224600:
+  state: outdated
   cloud:
     saves:
       - path: /HO! Games/Am I Nima
@@ -653121,6 +653199,7 @@
       executable: Picturae.exe
       type: default
 3274300:
+  state: outdated
   installDir: Awaria
   launch:
     - config:
@@ -656164,6 +656243,7 @@
     turkish: EA SPORTS FC™ 26
     ukrainian: EA SPORTS FC™ 26
 3407390:
+  state: outdated
   cloud:
     saves:
       - path: Amplitude Studios/Endless Legend 2/Save Files
@@ -656908,6 +656988,7 @@
     - executable: Glow of Snowy Night.exe
       type: default
 3459100:
+  state: outdated
   cloud:
     saves:
       - path: Rigel Gameworks/BioMenace Remastered
@@ -657078,6 +657159,7 @@
       executable: cricket26.exe
       type: default
 3469910:
+  state: outdated
   installDir: Star Trek Outposts Unknown
   launch:
     - config:
@@ -657601,6 +657683,7 @@
   nameLocalized:
     russian: Другой мир
 3499790:
+  state: outdated
   cloud:
     saves:
       - path: "{Steam3AccountID}"
@@ -658214,6 +658297,7 @@
       executable: "Goblin Lili & Mr. Knight\\Game.exe"
       type: default
 3527290:
+  state: outdated
   cloud:
     saves:
       - path: LandCrab/PEAK
@@ -658358,12 +658442,14 @@
       executable: dom2_amd64
       type: default
 3533730:
+  state: outdated
   installDir: Project Fletcher
   launch:
     - config:
         oslist: windows
       executable: BoltgunWOV.exe
 3533830:
+  state: outdated
   cloud:
     saves:
       - path: Skeldal
@@ -664986,6 +665072,7 @@
   launch:
     - executable: Find 100 Ducks And Blast Them In Space!.exe
 3954580:
+  state: outdated
   cloud:
     saves:
       - path: "Played With Fire\\Star Trek_ Infection"
@@ -665815,6 +665902,7 @@
       executable: Robot Mil Mac.app
       type: default
 4054940:
+  state: outdated
   cloud:
     saves:
       - path: DC3 Heroes
@@ -666060,6 +666148,7 @@
     - executable: Barbie Rewind.exe
       type: default
 4084710:
+  state: outdated
   installDir: Rayman Legends Retold
   launch:
     - arguments: "-dx12 -uplay_steam_mode -upc_ucs_mode "
@@ -667242,6 +667331,7 @@
   nameLocalized:
     schinese: 专注魔法屋
 4208140:
+  state: outdated
   cloud:
     saves:
       - path: "Black Tower Basement\\Defender of the Crown Collection\\{Steam3AccountID}"
@@ -669401,6 +669491,8 @@
   nameLocalized:
     schinese: 未知伤亡
     tchinese: 未知傷亡
+4576910:
+  state: outdated
 4581370: {}
 4590020:
   installDir: Kill Source Neon Hemorrhage
@@ -670000,6 +670092,7 @@
       executable: config.exe
       type: config
 4834810:
+  state: outdated
   cloud:
     saves:
       - path: Save_g
