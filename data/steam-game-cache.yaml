@@ -5196,6 +5196,7 @@
       executable: "Binaries\\EOSBootstrapper.exe"
       type: default
 13230:
+  state: outdated
   installDir: Unreal Tournament 2004
   launch:
     - executable: "system\\UT2004.exe"
@@ -131081,7 +131082,8 @@
       description: SAVAGE beta 64-bit
       executable: SAVAGE The Shard of Gosen_betax64.exe
       type: option2
-408090: {}
+408090:
+  state: outdated
 408110:
   installDir: Planet_R_12
   launch:
@@ -219957,6 +219959,7 @@
       executable: OPU3.exe
       type: default
 571740:
+  state: outdated
   cloud:
     saves:
       - path: GolfIt/Saved/SaveGames/CustomMap
@@ -561712,6 +561715,7 @@
     schinese: 神的超级大宝贝
     tchinese: 神的超級大寶貝
 1466390:
+  state: outdated
   cloud:
     saves:
       - path: Clifftop Games/Kathy Rain 2
@@ -639893,6 +639897,7 @@
       executable: OneBarbarianFutaTribeChapter1Violet.exe
       type: default
 2782500:
+  state: outdated
   installDir: SWORD OF JUSTICE
   launch:
     - arguments: "-hmt_ngp -fetchbootcfg"
@@ -640699,6 +640704,7 @@
     schinese: 塔罗斯法则：重启
     tchinese: 塔羅斯法則：重啟
 2807960:
+  state: outdated
   cloud:
     saves:
       - path: Battlefield 6/settings/steam/
@@ -644837,6 +644843,7 @@
     - executable: LHPC.exe
       type: default
 2950790:
+  state: outdated
   cloud:
     saves:
       - path: Iron Nest/Iron Nest_ Heavy Turret Simulator/Live

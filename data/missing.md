@@ -14878,6 +14878,7 @@
 * [Kids Learn](https://www.pcgamingwiki.com/wiki/?curid=102441)
 * [Kids On Site: Hard Hat Edition](https://www.pcgamingwiki.com/wiki/?curid=210311)
 * [Kids Tetris](https://www.pcgamingwiki.com/wiki/?curid=209434)
+* [Kidsongs: Musical Mystery](https://www.pcgamingwiki.com/wiki/?curid=224412)
 * [Kidz](https://www.pcgamingwiki.com/wiki/?curid=102875)
 * [Kidz Sports Basketball](https://www.pcgamingwiki.com/wiki/?curid=88461)
 * [Kiitsu](https://www.pcgamingwiki.com/wiki/?curid=92654)
