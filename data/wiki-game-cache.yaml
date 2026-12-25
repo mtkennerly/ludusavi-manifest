@@ -170,14 +170,17 @@ $1 Ride:
     - 3954230
     - 3954250
     - 3954260
+    - 3986520
     - 4521800
     - 4521810
     - 4521820
     - 4521830
     - 4521840
     - 4601250
+    - 4626160
     - 4707780
     - 5283790
+    - 5796940
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\IO Interactive\\007 First Light|{{P|steam}}\\userdata\\{{P|uid}}\\3768760\\}}"
     - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\3768760\\}}"
@@ -4073,9 +4076,6 @@ A.I.M. Racing:
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\Data\\Config\\cfg.ini|{{p|userprofile\\Documents}}\\My Games\\A.I.M. Racing\\{{p|uid}}.ini}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\A.I.M. Racing\\}}"
-"A.I.M.3: War Protocol":
-  pageId: 157329
-  steam: 1171340
 "A.I.M.: Artificial Intelligence Machine":
   gog: 1771535160
   pageId: 36003
@@ -4084,6 +4084,11 @@ A.I.M. Racing:
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\data\\config\\}}"
     - "{{Game data/saves|Windows|{{P|game}}\\SAVES\\}}"
+"A.I.M.: War Protocol":
+  pageId: 157329
+  renamedFrom:
+    - "A.I.M.3: War Protocol"
+  steam: 1171340
 A.L.A.N.:
   cloud:
     steam: true
@@ -35103,6 +35108,10 @@ Broken Arrow:
   gog: 1963042399
   pageId: 168352
   steam: 1604270
+  steamSide:
+    - 4151720
+    - 4232510
+    - 5511350
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\SteelBalalaikaStudio\\BrokenArrow}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\SteelBalalaikaStudio\\BrokenArrow\\storage}}"
@@ -67305,6 +67314,8 @@ Disney Villains Cursed Café:
   pageId: 209840
 "Disney's Animated Storybook: Toy Story":
   pageId: 54857
+"Disney's Arcade Frenzy":
+  pageId: 224421
 "Disney's Chicken Little":
   cloud:
     steam: true
@@ -123634,6 +123645,7 @@ Intruder - War Areas:
     - "{{Game data/config|Windows|{{P|localappdata}}\\Daedalic Entertainment GmbH\\Intruders\\Saved\\Config\\WindowsNoEditor\\}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}\\Daedalic Entertainment GmbH\\Intruders\\Saved\\SaveGames\\}}"
 Intrusion 2:
+  lutris: intrusion-2
   pageId: 4757
   steam: 214970
   steamSide:
@@ -254208,6 +254220,8 @@ The Snow Queen Quest:
 The Snowboard Game:
   pageId: 89500
   steam: 803830
+The Snowman:
+  pageId: 224425
 "The Software Toolworks' Star Wars Chess":
   pageId: 147946
   templates:
@@ -258629,6 +258643,8 @@ Tigershark:
   gog: 1759577042
   pageId: 14510
   steam: 3254250
+Tigger Activity Center:
+  pageId: 224419
 "Tigger's Honey Hunt":
   pageId: 124659
   templates:

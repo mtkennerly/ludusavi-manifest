@@ -473,14 +473,17 @@ $1 Ride:
       - 3954230
       - 3954250
       - 3954260
+      - 3986520
       - 4521800
       - 4521810
       - 4521820
       - 4521830
       - 4521840
       - 4601250
+      - 4626160
       - 4707780
       - 5283790
+      - 5796940
   installDir:
     007 First Light: {}
   launch:
@@ -13247,8 +13250,7 @@ A.I.M. Racing:
   steam:
     id: 46200
 "A.I.M.3: War Protocol":
-  steam:
-    id: 1171340
+  alias: "A.I.M.: War Protocol"
 "A.I.M.: Artificial Intelligence Machine":
   files:
     "<base>/SAVES":
@@ -13265,6 +13267,9 @@ A.I.M. Racing:
     id: 1771535160
 "A.I.M.: Artificial Intelligence Machines":
   alias: "A.I.M.: Artificial Intelligence Machine"
+"A.I.M.: War Protocol":
+  steam:
+    id: 1171340
 A.L.A.N.:
   cloud:
     steam: true
@@ -107532,6 +107537,11 @@ Broken Arrow:
         - os: windows
   gog:
     id: 1963042399
+  id:
+    steamExtra:
+      - 4151720
+      - 4232510
+      - 5511350
   installDir:
     broken_arrow: {}
   steam:
@@ -378184,6 +378194,7 @@ Intrusion 2:
       when:
         - store: steam
   id:
+    lutris: intrusion-2
     steamExtra:
       - 217470
   installDir:

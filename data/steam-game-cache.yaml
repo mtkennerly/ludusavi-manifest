@@ -727,6 +727,7 @@
       executable: System/RedOrchestraLargeAddressAware.exe
       type: none
 1300:
+  state: outdated
   installDir: SiN Episodes Emergence
   launch:
     - executable: SinEpisodes.exe
@@ -879,6 +880,7 @@
     - executable: "se4\\se4.exe"
 1620: {}
 1640:
+  state: outdated
   installDir: Disciples II Galleans Return
   launch:
     - description: Disciples II Galleans Return
@@ -4515,6 +4517,7 @@
       description: Launch Postal III (Russian)
       executable: p3.exe
 10230:
+  state: outdated
   installDir: "Dead Mountaineer's Hotel"
   launch:
     - executable: Game.exe
@@ -8805,6 +8808,7 @@
   launch:
     - executable: mapr.exe
 34650:
+  state: outdated
   installDir: Massive Assault Network 2
   launch:
     - executable: man2.exe
@@ -9739,6 +9743,7 @@
       executable: DS2VideoConfig.exe
       type: option1
 39210:
+  state: outdated
   installDir: FINAL FANTASY XIV Online
   launch:
     - arguments: "-issteam"
@@ -20494,6 +20499,7 @@
     schinese: 全面战争：罗马2 - 帝皇版
     tchinese: 全軍破敵：羅馬2－帝皇版
 214970:
+  state: outdated
   installDir: Intrusion 2
   launch:
     - config:
@@ -39181,6 +39187,7 @@
       description: Launch
       executable: BPM.exe
 261640:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/Borderlands The Pre-Sequel/WillowGame/SaveData/{64BitSteamID}"
@@ -52379,6 +52386,7 @@
       description: Launch
       executable: RR.exe
 288750:
+  state: outdated
   cloud:
     saves:
       - path: userData
@@ -65803,6 +65811,7 @@
       description: Launch
       executable: Khet
 312750:
+  state: outdated
   installDir: Final Fantasy IV
   launch:
     - config:
@@ -73592,6 +73601,7 @@
       executable: Defenders.exe
       type: default
 326120:
+  state: outdated
   cloud:
     saves:
       - path: "HorizonShift\\"
@@ -160901,6 +160911,7 @@
       executable: MeltingHearts.exe
       type: none
 459040:
+  state: outdated
   cloud:
     saves:
       - path: userData
@@ -362212,6 +362223,7 @@
       executable: FoxHimeZero.app/Contents/MacOS/FoxHimeZero
       type: none
 844940:
+  state: outdated
   installDir: nice
   launch:
     - config:
@@ -366374,6 +366386,7 @@
       executable: kurt.exe
       type: default
 853330:
+  state: outdated
   installDir: nice2
   launch:
     - config:
@@ -515342,6 +515355,7 @@
       executable: Reviser.exe
       type: default
 1171340:
+  state: outdated
   nameLocalized:
     russian: "Механоиды: Протокол Войны"
 1171370:
@@ -534620,6 +534634,7 @@
     schinese: 波兰球：编年史
     tchinese: 波蘭球：編年史
 1227690:
+  state: outdated
   cloud:
     saves:
       - path: ThankYouVeryCool/Saved/SaveGames
@@ -572849,6 +572864,7 @@
       executable: Tortuga.exe
       type: default
 1604270:
+  state: outdated
   cloud:
     saves:
       - path: SteelBalalaikaStudio/BrokenArrow/Decks
@@ -577234,6 +577250,7 @@
       description: Pose & Gait Editor
       executable: "Creator Tools\\Pose & Gait Editor\\PoseEditor.exe"
 1659420:
+  state: outdated
   cloud:
     saves:
       - path: "Uncharted Legacy of Thieves Collection/users/{Steam3AccountId}/"
@@ -584652,6 +584669,7 @@
       executable: CarTuningSim.exe
       type: default
 1754790:
+  state: outdated
   cloud:
     saves:
       - path: userData
@@ -593288,6 +593306,7 @@
       executable: Shadow of Egypt.exe
       type: default
 1888070:
+  state: outdated
   cloud:
     saves:
       - path: "DrainMansion_Data\\"
@@ -602186,6 +602205,7 @@
       executable: lang.bat
       type: option1
 2000800:
+  state: outdated
   installDir: B-17 Flying Fortress  The Mighty 8th Redux
   launch:
     - config:
@@ -607222,6 +607242,7 @@
   launch:
     - executable: VIVIDLOPE.exe
 2079080:
+  state: outdated
   cloud:
     saves:
       - path: userData
@@ -612521,6 +612542,7 @@
     schinese: 异形工厂2
     tchinese: 異形工廠2
 2163030:
+  state: outdated
   installDir: Dreamcutter
   launch:
     - description: Play Game
@@ -629808,6 +629830,7 @@
       executable: GhostTown.apk
       type: openxr
 2496640:
+  state: outdated
   installDir: Futanari di Funghi
   launch:
     - config:
@@ -635557,6 +635580,7 @@
       executable: "VtM Reckoning of New York.app\\Contents\\MacOS\\VtM Reckoning of New York"
       type: default
 2659200:
+  state: outdated
   installDir: Flambeau Deluxxx
   launch:
     - executable: Flambeau_Deluxxx_v1_03.exe
@@ -644944,6 +644968,7 @@
         oslist: windows
       executable: LunarEclipse.exe
 2954780:
+  state: outdated
   installDir: Nightmare House Source
   launch:
     - arguments: "-game \"NH\""
@@ -645876,6 +645901,7 @@
       executable: SilentBloodLinux.x86_64
       type: default
 2994880:
+  state: outdated
   cloud:
     saves:
       - path: "Doohickey\\Saved\\SaveGames\\"
@@ -647026,6 +647052,7 @@
       executable: fate.app/Contents/MacOS/FATE Reawakened
       type: default
 3031880:
+  state: outdated
   cloud:
     saves:
       - path: saves
@@ -654185,6 +654212,7 @@
     tchinese: 赤血沙漠：強化版
 3323210: {}
 3323490:
+  state: outdated
   cloud:
     saves:
       - path: "TATSUJIN/TATSUJIN EXTREME/Steam/{64BitSteamID}"
@@ -654724,6 +654752,7 @@
     - executable: "bin\\RatHunter.exe"
       workingdir: bin
 3341460:
+  state: outdated
   installDir: Metathrone
   launch:
     - config:
@@ -662015,7 +662044,8 @@
       workingdir: "Silas\\Binaries\\Win64"
   nameLocalized:
     schinese: 畸域零
-3749580: {}
+3749580:
+  state: outdated
 3749720:
   installDir: The Division Resurgence
   launch:
@@ -662407,6 +662437,7 @@
       executable: TheLastSip.exe
       type: default
 3782910:
+  state: outdated
   cloud:
     saves:
       - path: goblin_nest
@@ -662485,6 +662516,7 @@
     tchinese: 原子之心 2
 3789050: {}
 3789080:
+  state: outdated
   cloud:
     saves:
       - path: HIROTONFA_AmericanRevolutionSmuggler
@@ -663480,6 +663512,7 @@
         oslist: windows
       executable: NML.exe
 3863630:
+  state: outdated
   installDir: 101st Airborne in Normandy
   launch:
     - config:
@@ -664358,6 +664391,7 @@
       executable: "FixForce\\Binaries\\Win64\\FixForce.exe"
       type: option1
 3934250:
+  state: outdated
   cloud:
     saves:
       - path: "Nippon Ichi Software, Inc\\Honogurashinoniwa"
@@ -665600,6 +665634,7 @@
     english: "Dragon Quest Heroes: Torneko's Mystery Dungeon -Classic HD-"
     japanese: トルネコの大冒険 不思議のダンジョン　ちょっとステキなリマスター
 4027620:
+  state: outdated
   nameLocalized:
     english: Lufia I & II The Sinistrals Saga
     japanese: エストポリス伝記 I＆II
@@ -667054,6 +667089,7 @@
       type: default
 4193660: {}
 4193690:
+  state: outdated
   nameLocalized:
     japanese: 天地創造
 4193730:
@@ -668776,6 +668812,7 @@
     schinese: 飞空艇探险物语 (Skyship Quest Story)
     tchinese: 飛空艇探險物語 (Skyship Quest Story)
 4431400:
+  state: outdated
   nameLocalized:
     russian: "Смерш: Охотник на волков"
 4432150: {}
@@ -670894,7 +670931,8 @@
   state: outdated
 5246700:
   state: outdated
-5254020: {}
+5254020:
+  state: outdated
 5257930:
   installDir: Heartfall — A Tale in Three Lives
   launch:
