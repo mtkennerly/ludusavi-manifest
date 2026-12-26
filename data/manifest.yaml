@@ -66642,6 +66642,8 @@ Bad Day L.A.:
         - save
       when:
         - os: windows
+  id:
+    lutris: american-mcgee-presents-bad-day-la
 "Bad Dream: Afterlife":
   cloud:
     steam: true
@@ -310811,19 +310813,19 @@ Go Kart Survival:
     id: 713570
 Go Mecha Ball:
   cloud:
+    epic: true
     steam: true
   files:
-    "<home>/.config/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
+    "<home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData":
+      tags:
+        - config
+        - save
       when:
-        - os: linux
-          store: steam
-    "<home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
-      when:
-        - store: steam
-    "<xdgData>/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
-      when:
-        - os: linux
-          store: steam
+        - os: windows
+  id:
+    lutris: go-mecha-ball
+    steamExtra:
+      - 2717500
   installDir:
     Go Mecha Ball: {}
   launch:
@@ -464018,19 +464020,7 @@ Might & Magic X - Legacy:
   steam:
     id: 256410
 "Might & Magic: Fates TCG":
-  id:
-    lutris: might-and-magic-fates-the-trading-card-game
-  installDir:
-    FATES: {}
-  launch:
-    "<base>/fates.exe":
-      - arguments: "--steam"
-        when:
-          - bit: 64
-            os: windows
-            store: steam
-  steam:
-    id: 3918850
+  alias: "Might and Magic: The Card Game"
 Might & Mayhem:
   installDir:
     Might & Mayhem: {}
@@ -464201,6 +464191,20 @@ Might and Magic IX:
   id:
     gogExtra:
       - 1207658788
+"Might and Magic: The Card Game":
+  id:
+    lutris: might-and-magic-fates-the-trading-card-game
+  installDir:
+    FATES: {}
+  launch:
+    "<base>/fates.exe":
+      - arguments: "--steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 3918850
 "Might and Magic: World of Xeen":
   cloud:
     gog: true
@@ -702857,6 +702861,10 @@ Sublevel Zero Redux:
         - os: windows
   gog:
     id: 1443519435
+  id:
+    lutris: sublevel-zero
+    steamExtra:
+      - 405460
   installDir:
     Sublevel Zero: {}
   launch:

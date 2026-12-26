@@ -21582,6 +21582,7 @@ Bad Day Betsy:
   pageId: 112836
   steam: 941580
 Bad Day L.A.:
+  lutris: american-mcgee-presents-bad-day-la
   pageId: 30458
   templates:
     - "{{Game data/saves|Windows|{{p|game}}\\Save\\}}"
@@ -41463,6 +41464,10 @@ Catz:
   pageId: 93454
   templates:
     - "{{Game data/config|Windows|{{p|game}}/Catz.ini}}"
+Catz 4:
+  pageId: 224458
+Catz 5:
+  pageId: 224453
 "Catz: Your Computer Petz":
   pageId: 93518
 "Causa, Voices of the Dusk":
@@ -68364,6 +68369,8 @@ Dogz:
   pageId: 89094
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\DATA\\Dogz.ini}}"
+Dogz 5:
+  pageId: 224455
 "Dogz: Your Computer Pet":
   pageId: 93489
 "Dohna Dohna: Let's Do Bad Things Together":
@@ -101605,10 +101612,17 @@ Go Kart Survival:
   steam: 713570
 Go Mecha Ball:
   cloud:
+    epic: true
     steam: true
     xbox: true
+  lutris: go-mecha-ball
   pageId: 194744
   steam: 2008510
+  steamSide:
+    - 2717500
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\WhalePeakGames\\GoMechaBall\\GMBSaveData}}"
+    - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\WhalePeakGames\\GoMechaBall\\GMBSaveData}}"
 "Go Mission: Space Travel":
   pageId: 42193
   steam: 487270
@@ -125661,6 +125675,8 @@ Jak II (OpenGOAL):
     - "{{Game data/config|Linux|{{p|xdgconfighome}}/OpenGOAL/jak2/settings/}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\OpenGOAL\\jak2\\saves\\{{p|uid}}\\}}"
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/OpenGOAL/jak2/saves/{{p|uid}}/}}"
+"Jak X: Combat Racing (OpenGOAL)":
+  pageId: 224459
 "Jak and Daxter: The Precursor Legacy (OpenGOAL)":
   pageId: 178321
   renamedFrom:
@@ -152183,10 +152199,6 @@ Might & Magic X - Legacy:
 "Might & Magic: Duel of Champions":
   pageId: 40522
   steam: 256410
-"Might & Magic: Fates TCG":
-  lutris: might-and-magic-fates-the-trading-card-game
-  pageId: 214082
-  steam: 3918850
 Might & Mayhem:
   pageId: 63274
   steam: 646820
@@ -152275,6 +152287,12 @@ Might and Magic IX:
   templates:
     - "{{Game data/config|DOS|{{p|game}}\\XEEN.CFG}}"
     - "{{Game data/saves|DOS|{{p|game}}\\DARK**.SAV}}"
+"Might and Magic: The Card Game":
+  lutris: might-and-magic-fates-the-trading-card-game
+  pageId: 214082
+  renamedFrom:
+    - "Might & Magic: Fates TCG"
+  steam: 3918850
 "Might and Magic: World of Xeen":
   cloud:
     gog: true
@@ -230738,8 +230756,11 @@ Sublevel Zero Redux:
   cloud:
     steam: true
   gog: 1443519435
+  lutris: sublevel-zero
   pageId: 28976
   steam: 327880
+  steamSide:
+    - 405460
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\PlayerData\\Settings|{{p|game}}\\PlayerData\\Control|{{p|HKCU}}\\Software\\SIGTRAP Games\\Sublevel Zero}}"
     - "{{Game data/saves|Windows|{{p|game}}\\PlayerData\\Save}}"
@@ -254265,6 +254286,8 @@ The Snowboard Game:
   steam: 803830
 The Snowman:
   pageId: 224425
+The Snowman (2009):
+  pageId: 224456
 "The Software Toolworks' Star Wars Chess":
   pageId: 147946
   templates:

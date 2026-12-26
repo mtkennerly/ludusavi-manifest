@@ -419,6 +419,7 @@
         oslist: linux
       executable: hl2.sh
 400:
+  state: outdated
   cloud:
     saves:
       - path: portal/save
@@ -570,6 +571,7 @@
   nameLocalized:
     sc_schinese: Dota 2 刀塔
 620:
+  state: outdated
   cloud:
     saves:
       - path: "portal2/SAVE/{64BitSteamID}"
@@ -1218,6 +1220,7 @@
       executable: glquake.exe
       type: option1
 2320:
+  state: outdated
   cloud:
     saves:
       - path: baseq2/save/current
@@ -2000,6 +2003,7 @@
     - arguments: " "
       executable: wizardspen.exe
 3590:
+  state: outdated
   installDir: Plants Vs Zombies
   launch:
     - arguments: " "
@@ -4814,6 +4818,7 @@
     - description: Configuration Tool
       executable: ConfigurationTool.exe
 11590:
+  state: outdated
   installDir: Hospital Tycoon
   launch:
     - executable: HospitalTycoon.exe
@@ -5834,6 +5839,7 @@
     - description: View Support Information
       executable: "Support\\EA Help\\Electronic_Arts_Technical_Support.htm"
 17460:
+  state: outdated
   installDir: Mass Effect
   launch:
     - executable: "Binaries\\MassEffect.exe"
@@ -8711,7 +8717,8 @@
 34283: {}
 34284: {}
 34285: {}
-34286: {}
+34286:
+  state: outdated
 34287: {}
 34288: {}
 34289: {}
@@ -10033,6 +10040,7 @@
   launch:
     - executable: "system\\risen2.exe"
 40400:
+  state: outdated
   installDir: AI War Fleet Command
   launch:
     - config:
@@ -31283,6 +31291,7 @@
   launch:
     - executable: Etherium.exe
 245390:
+  state: outdated
   cloud:
     saves:
       - path: Classic/Saves
@@ -38876,6 +38885,7 @@
       description: "Launch Dark Fall 2: Lights Out"
       executable: DarkFall2.exe
 260730:
+  state: outdated
   cloud:
     saves:
       - path: THQNordic/Desperados
@@ -46942,6 +46952,7 @@
     - description: Launch
       executable: DiehardDungeon.exe
 277890:
+  state: outdated
   installDir: RiskysRevenge
   launch:
     - description: Launch
@@ -48769,6 +48780,7 @@
       description: Safe Mode
       executable: CMOF.exe
 282560:
+  state: outdated
   cloud:
     saves:
       - path: "Nvizzio Creations\\Rollercoaster Tycoon World\\Saves"
@@ -50475,6 +50487,7 @@
     - description: Launch
       executable: rct.exe
 285330:
+  state: outdated
   installDir: Rollercoaster Tycoon 2
   launch:
     - description: Launch
@@ -56863,6 +56876,7 @@
       description: Launch
       executable: recycle.exe
 294860:
+  state: outdated
   cloud:
     saves:
       - path: "savedata/{64BitSteamID}"
@@ -70335,6 +70349,7 @@
       description: Launch
       executable: Airport_2015_Mac.app
 319830:
+  state: outdated
   installDir: AX EL
   launch:
     - description: Launch
@@ -74709,6 +74724,7 @@
       description: Launch
       executable: Salt.x86
 327880:
+  state: outdated
   cloud:
     saves:
       - path: PlayerData/Save
@@ -119276,6 +119292,7 @@
     - description: Launch
       executable: MugenSouls.exe
 389900:
+  state: outdated
   installDir: HogsofWar
   launch:
     - config:
@@ -170998,6 +171015,7 @@
       executable: TheNightCafe.exe
       type: vr
 482400:
+  state: outdated
   installDir: System Shock Remake
   launch:
     - config:
@@ -219120,6 +219138,7 @@
       executable: open_bonus_osx.sh
 569840: {}
 569860:
+  state: outdated
   cloud:
     saves:
       - path: Terrible Toybox/Thimbleweed Park
@@ -229466,6 +229485,7 @@
       executable: deadcells
       type: default
 588690:
+  state: outdated
   cloud:
     saves:
       - path: PeaceDeath
@@ -238024,7 +238044,8 @@
       executable: nw
       type: default
 603770: {}
-603780: {}
+603780:
+  state: outdated
 603790:
   installDir: Ninja Avenger Dragon Blade
   launch:
@@ -251202,6 +251223,7 @@
       executable: Son of Scoregasm.app
       type: default
 631510:
+  state: outdated
   cloud:
     saves:
       - path: SavesDir
@@ -279498,6 +279520,7 @@
       executable: OperationSheepDefense.app/Contents/MacOS/OperationSheepDefense
       type: default
 683900:
+  state: outdated
   cloud:
     saves:
       - path: "Atari\\Rollercoaster Tycoon Classic\\"
@@ -373418,6 +373441,7 @@
       executable: VRFlush.exe
       type: option1
 866570:
+  state: outdated
   cloud:
     saves:
       - path: Nightdive Studios/System Shock 2 Remastered
@@ -387019,6 +387043,7 @@
       executable: MYSTERY HOUSE SECRET STEALTH.app
       type: none
 893180:
+  state: outdated
   cloud:
     saves:
       - path: TheEccentricApe/Catherine
@@ -440213,6 +440238,7 @@
     - executable: Border Force.exe
       type: none
 1011670:
+  state: outdated
   installDir: Totally Reliable Delivery Service
   launch:
     - config:
@@ -443515,6 +443541,7 @@
   nameLocalized:
     japanese: アーケードクラシックス アニバーサリーコレクション
 1018010:
+  state: outdated
   installDir: Castlevania Anniversary Collection
   launch:
     - config:
@@ -535882,6 +535909,7 @@
     tchinese: 《質量效應™：仙女座》豪華版
     turkish: "Mass Effect™: Andromeda Deluxe Sürüm"
 1238020:
+  state: outdated
   installDir: Mass Effect 3
   launch:
     - executable: "steam2ea://launchgame/1238020?platform=steam&theme=me3"
@@ -547151,6 +547179,7 @@
     schinese: 《极品飞车：热力追踪》重制版
     tchinese: 《極速快感™：超熱力追緝》重製版
 1328670:
+  state: outdated
   installDir: Mass Effect Legendary Edition
   launch:
     - executable: "steam2ea://launchgame/1328670?platform=steam&theme=met"
@@ -549544,6 +549573,7 @@
     schinese: 战律 2
     tchinese: 戰律 2
 1346290:
+  state: outdated
   cloud:
     saves:
       - path: Interabang Entertainment/Jay and Silent Bob_ Chronic Blunt Punch
@@ -573264,6 +573294,7 @@
       executable: SecretAgentHD.x86_64
       type: default
 1607680:
+  state: outdated
   cloud:
     saves:
       - path: SandCastles/Bread_Fred
@@ -593113,6 +593144,7 @@
       executable: InquisitorLauncher.exe
       type: default
 1880610:
+  state: outdated
   cloud:
     saves:
       - path: "Far Out Games/Deliver At All Costs/Profiles/{64BitSteamID}/Saves"
@@ -596521,6 +596553,7 @@
     - executable: ArtisticGirl1.exe
 1918830: {}
 1919470:
+  state: outdated
   cloud:
     saves:
       - path: Atari 50
@@ -597431,6 +597464,7 @@
       executable: MinecraftLegends.Windows.exe
       type: default
 1928980:
+  state: outdated
   cloud:
     saves:
       - path: NWX/Saved/Offline
@@ -602924,6 +602958,7 @@
     - executable: FB2.exe
       type: default
 2008510:
+  state: outdated
   cloud:
     saves:
       - path: "WhalePeakGames/GoMechaBall/GMBSaveData/{64BitSteamID}"
@@ -606376,6 +606411,7 @@
       executable: FUTANARI SEX - Mile High Fun.exe
       type: default
 2072450:
+  state: outdated
   cloud:
     saves:
       - path: "Sega/LikeADragon8/Steam/{Steam3AccountID}"
@@ -617267,6 +617303,7 @@
         oslist: macos
       executable: BABBDI_Mac_1.2.5.app
 2240620:
+  state: outdated
   cloud:
     saves:
       - path: D-CELL GAMES/UNBEATABLE/PROFILES
@@ -623065,6 +623102,7 @@
         oslist: windows
       executable: "WindowsNoEditor\\TrainSimWorld.exe"
 2362420:
+  state: outdated
   installDir: Mass Effect 2 (2010) Edition
   launch:
     - executable: "link2ea://launchgame/2362420?platform=steam&theme=me2"
@@ -647395,6 +647433,7 @@
   launch:
     - executable: Art Shop Simulator.exe
 3039890:
+  state: outdated
   cloud:
     saves:
       - path: Atari/Bubsy in The Purrfect Collection/
@@ -656242,6 +656281,7 @@
   nameLocalized:
     schinese: 亡命迪斯科
 3405340:
+  state: outdated
   cloud:
     saves:
       - path: Ved/Megabonk/Saves/CloudDir
@@ -658599,6 +658639,7 @@
       type: default
 3537960: {}
 3539440:
+  state: outdated
   cloud:
     saves:
       - path: /MetalGarden/Saved/SaveGames
@@ -663793,6 +663834,7 @@
 3883610: {}
 3883910: {}
 3884520:
+  state: outdated
   cloud:
     saves:
       - path: "Nightdive Studios\\Blood EX\\saves\\"
@@ -664273,6 +664315,7 @@
     schinese: 《神力科莎：拉力》Assetto Corsa Rally
     tchinese: "《神力科莎：拉力賽​》Assetto Corsa Rally   "
 3918850:
+  state: outdated
   installDir: FATES
   launch:
     - arguments: "--steam"
