@@ -34,6 +34,5 @@
 * [Shift 2 Unleashed](https://www.pcgamingwiki.com/wiki/?curid=5949)
 * [Silent Hunter II](https://www.pcgamingwiki.com/wiki/?curid=21224)
 * [Tom Clancy's Rainbow Six 3: Raven Shield](https://www.pcgamingwiki.com/wiki/?curid=6307)
-* [Tomb Raider: Underworld](https://www.pcgamingwiki.com/wiki/?curid=3911)
 * [Toy Story 2: Buzz Lightyear to the Rescue](https://www.pcgamingwiki.com/wiki/?curid=8328)
 * [Valor MMO](https://www.pcgamingwiki.com/wiki/?curid=223863)

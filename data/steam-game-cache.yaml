@@ -3242,6 +3242,7 @@
     - description: Video Card Setup
       executable: Video Card Setup.exe
 7220:
+  state: outdated
   installDir: Runaway The Dream of the Turtle
   launch:
     - executable: RunawayTDOTT.exe
@@ -3695,6 +3696,7 @@
   launch:
     - executable: ConflictDeniedOps.exe
 8140:
+  state: outdated
   installDir: Tomb Raider Underworld
   launch:
     - executable: tru.exe
@@ -8279,6 +8281,7 @@
     - description: Launch Fixed Wing Editor
       executable: Fwe.exe
 32750:
+  state: outdated
   installDir: Comanche 4
   launch:
     - executable: c4.exe
@@ -9427,6 +9430,7 @@
   launch:
     - executable: Romance of Rome.exe
 38200:
+  state: outdated
   installDir: Raven Squad
   launch:
     - executable: RS.exe
@@ -9991,6 +9995,7 @@
       type: option1
       workingdir: bin
 40320:
+  state: outdated
   installDir: Rush for Berlin Gold Edition
   launch:
     - executable: RushForTheBomb.exe
@@ -10590,6 +10595,7 @@
   launch:
     - executable: "binaries\\Singularity.exe"
 42700:
+  state: outdated
   installDir: Call of Duty Black Ops
   launch:
     - config:
@@ -11664,6 +11670,7 @@
     - description: View Support Information
       executable: "Support\\EA Help\\Electronic_Arts_Technical_Support.htm"
 47870:
+  state: outdated
   installDir: Need for Speed Hot Pursuit
   launch:
     - executable: NFS11.exe
@@ -12456,6 +12463,7 @@
   launch:
     - executable: Agot.exe
 58560:
+  state: outdated
   installDir: Runaway A Twist Of Fate
   launch:
     - description: "Runaway: A Twist of Fate"
@@ -18701,6 +18709,7 @@
       executable: Apotheon.app/Contents/MacOS/Apotheon
       type: none
 208860:
+  state: outdated
   installDir: Mad Riders
   launch:
     - executable: MadRidersGame_x86.exe
@@ -19352,6 +19361,7 @@
       executable: SM6TC.exe
       workingdir: "."
 211160:
+  state: outdated
   installDir: Viking Battle for Asgard
   launch:
     - description: Play Game...
@@ -26615,6 +26625,7 @@
       description: Launch
       executable: Avadon 2.app
 233350:
+  state: outdated
   cloud:
     saves:
       - path: "Sudeki\\Save"
@@ -27046,6 +27057,7 @@
       description: Launch
       executable: unepic64s
 234000:
+  state: outdated
   cloud:
     saves:
       - path: saves
@@ -36465,6 +36477,7 @@
     japanese: Biohazard 4 (2005)
     koreana: Biohazard 4 (2005)
 254760:
+  state: outdated
   cloud:
     saves:
       - path: Empire Earth/Data/Saved Games
@@ -36558,6 +36571,7 @@
       executable: EE2X.exe
       type: option1
 254800:
+  state: outdated
   cloud:
     saves:
       - path: Empire Earth III/profiles
@@ -50443,6 +50457,7 @@
       executable: DawnOfWar3.sh
       type: none
 285310:
+  state: outdated
   installDir: RollerCoaster Tycoon Deluxe
   launch:
     - description: Launch
@@ -66400,6 +66415,7 @@
       description: Launch
       executable: Farming Simulator 2015.app
 313190:
+  state: outdated
   installDir: Graviteam Tactics Shilovo 1942
   launch:
     - description: Launch
@@ -82977,6 +82993,7 @@
       executable: debugger.exe
       type: default
 339790:
+  state: outdated
   installDir: rFactor
   launch:
     - config:
@@ -94913,6 +94930,7 @@
       executable: "FutureGrind.app\\Contents\\MacOS\\FutureGrind"
       type: default
 355840:
+  state: outdated
   installDir: Survarium
   launch:
     - config:
@@ -100582,6 +100600,7 @@
       executable: DSERIES2.x86
       type: none
 363440:
+  state: outdated
   cloud:
     saves:
       - path: MegaMan
@@ -102857,6 +102876,7 @@
       description: Launch
       executable: STOORM-Game.exe
 365960:
+  state: outdated
   cloud:
     saves:
       - path: UserData/player/Settings
@@ -139754,6 +139774,7 @@
       executable: DemonsTilt.app
       type: none
 422590:
+  state: outdated
   installDir: Wacky Wheels HD
   launch:
     - config:
@@ -170632,6 +170653,7 @@
       executable: Dogfight Elite.exe
       type: vr
 480640:
+  state: outdated
   installDir: Pathfinder Adventures
   launch:
     - arguments: "-steam"
@@ -225636,6 +225658,7 @@
     tchinese: 回憶之旅
 581280: {}
 581300:
+  state: outdated
   installDir: Black Mirror IV
   launch:
     - config:
@@ -253839,6 +253862,7 @@
       executable: "Eggggg.app\\Contents\\MacOS\\Eggggg"
       type: default
 638490:
+  state: outdated
   cloud:
     saves:
       - path: /
@@ -268309,6 +268333,7 @@
       executable: FjordBattleracing.exe
       type: default
 667600:
+  state: outdated
   installDir: Sky Force Reloaded
   launch:
     - config:
@@ -315561,6 +315586,7 @@
       executable: Virtual Reality Girls.exe
       type: vr
 752060:
+  state: outdated
   installDir: Subwar 2050
   launch:
     - arguments: "-conf \"./dosboxSUBWAR.conf\" -conf \"./dosboxSUBWAR_single.conf\" -noconsole"
@@ -330545,6 +330571,7 @@
       executable: dosbox.exe
       type: default
 781280:
+  state: outdated
   installDir: Time Gate Knight Chase
   launch:
     - config:
@@ -389202,6 +389229,7 @@
       executable: w32_avem888_drm.exe
       type: default
 897610:
+  state: outdated
   cloud:
     saves:
       - path: "MercurySteam/Scrapland/{64BitSteamID}"
@@ -400036,6 +400064,7 @@
       type: default
 922380: {}
 922400:
+  state: outdated
   cloud:
     saves:
       - path: DX-Ball 2 - 20th Anniversary Edition
@@ -507536,6 +507565,7 @@
       executable: Marshmallow Madness.exe
       type: none
 1154030:
+  state: outdated
   cloud:
     saves:
       - path: TQ2/Saved/SaveGames
@@ -509298,6 +509328,7 @@
       executable: runWaterloo.sh
       type: none
 1157870:
+  state: outdated
   installDir: Savage
   launch:
     - arguments: "\"SAVAGE.exe\" -conf \"dosbox_savage.conf\" -noconsole"
@@ -548774,6 +548805,7 @@
       executable: handyman vr.exe
       type: vr
 1341780:
+  state: outdated
   installDir: Super Huey III
   launch:
     - config:
@@ -557987,6 +558019,7 @@
     - executable: golazo/game.exe
       type: default
 1431290:
+  state: outdated
   installDir: "Sam & Max This Time It's Virtual!"
   launch:
     - config:
@@ -563168,6 +563201,7 @@
   nameLocalized:
     schinese: 花之灵
 1484980:
+  state: outdated
   installDir: Super Huey™ 1 & 2 Airdrop
   launch:
     - config:
@@ -568533,6 +568567,7 @@
         oslist: linux
       executable: FortressCraft.exe
 1558830:
+  state: outdated
   cloud:
     saves:
       - path: SpaceMyths/Saved/SaveGames
@@ -573179,6 +573214,7 @@
     japanese: 僕のヒーローアカデミア ULTRA RUMBLE
 1607290: {}
 1607670:
+  state: outdated
   cloud:
     saves:
       - path: Apogee Software/Secret Agent HD/Saves
@@ -599937,6 +599973,7 @@
       description: "Road to Vostok [Compatibility]"
       executable: RTV.exe
 1963680:
+  state: outdated
   nameLocalized:
     koreana: 건담 로그 오비트
     schinese: GUNDAM 异轨征途
@@ -624101,6 +624138,7 @@
         oslist: linux
       executable: STRAFTAT.x86_64
 2388460:
+  state: outdated
   cloud:
     saves:
       - path: Bkom Studios/Pathfinder Gallowspire Survivors
@@ -625767,6 +625805,7 @@
   nameLocalized:
     schinese: 灰色遗产：崇高使命
 2424420:
+  state: outdated
   installDir: Avatar Legends The Fighting Game
   launch:
     - executable: Atla.exe
@@ -632491,6 +632530,7 @@
       executable: bge.exe
       type: option1
 2557370:
+  state: outdated
   cloud:
     saves:
       - path: "TORNADO\\TORNADO.CD\\LOG"
@@ -635162,6 +635202,7 @@
         oslist: macos
       executable: pico_park_2.app
 2645580:
+  state: outdated
   cloud:
     saves:
       - path: /.uqm/save
@@ -635805,6 +635846,7 @@
   nameLocalized:
     schinese: 禁闭求生2 Grounded 2
 2663150:
+  state: outdated
   cloud:
     saves:
       - path: Godot/app_userdata/Valkyrie Saga
@@ -635962,6 +636004,7 @@
     schinese: 弹球亿万富翁
 2667460: {}
 2667950:
+  state: outdated
   cloud:
     saves:
       - path: FishingCactus/GloomyEyes
@@ -637419,6 +637462,7 @@
       executable: "DOSBOX\\ConfigTool.exe"
       type: config
 2702100:
+  state: outdated
   cloud:
     saves:
       - path: SavesDir
@@ -642530,7 +642574,8 @@
       description: using DirectX 11 (try this if you experience performance issues)
       executable: "JETRUNNER\\Binaries\\Win64\\JetrunnerGame.exe"
       type: option2
-2865960: {}
+2865960:
+  state: outdated
 2866670:
   installDir: NBATHERUN
   launch:
@@ -655143,6 +655188,7 @@
       executable: BloodmoonRush.exe
       type: default
 3360890:
+  state: outdated
   installDir: Project Thea
   launch:
     - arguments: "-force-d3d11"
@@ -655295,6 +655341,7 @@
     schinese: 莱莎的炼金工房３ ～终结之炼金术士与秘密钥匙～ DX
     tchinese: 萊莎的鍊金工房３ ～終結之鍊金術士與秘密鑰匙～ DX
 3366780:
+  state: outdated
   cloud:
     saves:
       - path: Nightdive Studios/Outlaws EX/save/
@@ -669085,6 +669132,7 @@
     - executable: The Crimson Hunt.exe
       type: default
 4487060:
+  state: outdated
   installDir: Northgard Battlegrounds
   launch:
     - config:
@@ -669830,7 +669878,8 @@
         oslist: windows
       executable: Bubbly.exe
       type: default
-4708820: {}
+4708820:
+  state: outdated
 4712350:
   cloud:
     saves:
@@ -670044,6 +670093,8 @@
     - config:
         oslist: macos
       executable: What the Buck.app/Contents/MacOS/What the Buck
+4833450:
+  state: outdated
 4834760:
   cloud:
     saves:

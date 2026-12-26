@@ -28801,6 +28801,8 @@ Black Mirror:
   lutris: black-mirror-2017
   pageId: 69098
   steam: 581300
+  steamSide:
+    - 755700
   templates:
     - "{{Game data/config|Windows|{{p|HKCU}}\\Software\\KING Art Games\\BlackMirror|{{p|LOCALAPPDATA}}\\bm\\bm-{{p|UID}}.cfg}}"
     - "{{Game data/saves|Windows|{{p|LOCALAPPDATA}}\\bm\\}}"
@@ -144236,6 +144238,8 @@ Mad Riders:
   lutris: mad-riders
   pageId: 5821
   steam: 208860
+  steamSide:
+    - 208881
   templates:
     - "{{Game data/config|Steam|{{p|game}}\\MadRiders\\Out\\Settings\\}}"
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\madriders\\Out\\Settings\\}}"
@@ -154810,6 +154814,19 @@ Money Puzzle Exchanger:
   cloud:
     xbox: true
   pageId: 168861
+"Money for Girls: Amortized":
+  cloud:
+    steam: true
+  lutris: money-for-girls-amortized
+  pageId: 224439
+  steam: 4833450
+  templates:
+    - "{{Game data/config|Windows|{{P|appdata}}\\RenPy\\MoneyForGirls-6667770143\\persistent|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/config|OS X|{{p|osxhome}}/Library/RenPy/MoneyForGirls-6667770143/persistent|{{p|game}}/game/saves/persistent}}"
+    - "{{Game data/config|Linux|{{p|linuxhome}}/.renpy/MoneyForGirls-6667770143/persistent|{{p|game}}/game/saves/persistent}}"
+    - "{{Game data/saves|Windows|{{P|appdata}}\\RenPy\\MoneyForGirls-6667770143\\*.save|{{p|game}}\\game\\saves\\*.save}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/RenPy/MoneyForGirls-6667770143/*.save|{{p|game}}/game/saves/*.save}}"
+    - "{{Game data/saves|Linux|{{p|linuxhome}}/.renpy/MoneyForGirls-6667770143/*.save|{{p|game}}/game/saves/*.save}}"
 "Mongil: Star Dive":
   pageId: 215628
 Mongrel:
@@ -190506,6 +190523,8 @@ Ragdoll Runners:
   pageId: 38010
   steam: 404820
 Rage:
+  cloud:
+    steam: true
   lutris: rage
   pageId: 58
   renamedFrom:
@@ -260973,7 +260992,6 @@ Tomb Raider I–III Remastered:
     gog: true
   gog: 1900745791
   lutris: tomb-raider-underworld
-  malformed: true
   pageId: 3911
   steam: 8140
   templates:
