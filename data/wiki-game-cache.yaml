@@ -13096,6 +13096,8 @@ Angry Video Game Nerd Adventures:
   lutris: angry-video-game-nerd-adventures
   pageId: 9639
   steam: 237740
+  steamSide:
+    - 409750
   templates:
     - "{{Game data/config|Windows|{{p|appdata}}\\MMFApplications\\avgn.ini}}"
     - "{{Game data/saves|Windows|{{p|appdata}}\\MMFApplications\\avgn.ini}}"
@@ -40613,6 +40615,11 @@ Castle Woodwarf:
 Castle Woodwarf 2:
   pageId: 136969
   steam: 1065580
+Castle in The Clouds:
+  pageId: 224450
+  steam: 1281160
+  templates:
+    - "{{Game data/saves|Windows| <SteamLibrary-folder>\\steamapps\\common\\Castle in the Clouds\\savedata}}"
 Castle in the Darkness:
   pageId: 22863
   steam: 262960
@@ -60873,6 +60880,11 @@ Deadly Kingdom:
 Deadly Metal:
   pageId: 39402
   steam: 513540
+Deadly Night:
+  pageId: 224448
+  steam: 2026880
+  templates:
+    - "{{Game data/saves|Windows| %USERPROFILE%\\AppData\\LocalLow\\Cubyte Games\\Deadly Night}}"
 Deadly Path:
   pageId: 135149
   steam: 1064480
@@ -72321,6 +72333,8 @@ Drink the Ocean:
     steam: true
   pageId: 224260
   steam: 3498670
+  steamSide:
+    - 5870080
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\saves\\save.dat}}"
     - "{{Game data/saves|Windows|{{P|game}}\\saves\\save.dat}}"

@@ -4558,6 +4558,7 @@
 * [Castle Defender](https://www.pcgamingwiki.com/wiki/?curid=63727)
 * [Castle Demolition VR](https://www.pcgamingwiki.com/wiki/?curid=67924)
 * [Castle Explorer (2017)](https://www.pcgamingwiki.com/wiki/?curid=56515)
+* [Castle in The Clouds](https://www.pcgamingwiki.com/wiki/?curid=224450)
 * [Castle Invasion: Throne Out](https://www.pcgamingwiki.com/wiki/?curid=50996)
 * [Castle Kong](https://www.pcgamingwiki.com/wiki/?curid=153328)
 * [Castle Must Be Mine](https://www.pcgamingwiki.com/wiki/?curid=52922)

@@ -40554,6 +40554,8 @@ Angry Video Game Nerd Adventures:
         - os: windows
   id:
     lutris: angry-video-game-nerd-adventures
+    steamExtra:
+      - 409750
   installDir:
     Angry Video Game Nerd Adventures: {}
   launch:
@@ -124107,6 +124109,9 @@ Castle Woodwarf 2:
             store: steam
   steam:
     id: 1065580
+Castle in The Clouds:
+  steam:
+    id: 1281160
 Castle in the Darkness:
   files:
     "<base>/citdt":
@@ -186815,6 +186820,15 @@ Deadly Kingdom:
 Deadly Metal:
   steam:
     id: 513540
+Deadly Night:
+  files:
+    "<home>/AppData/LocalLow/Cubyte Games/Deadly Night":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2026880
 Deadly Path:
   installDir:
     Deadly Path: {}
@@ -221897,6 +221911,9 @@ Drink the Ocean:
         - save
       when:
         - os: windows
+  id:
+    steamExtra:
+      - 5870080
   steam:
     id: 3498670
 Drinks With Abbey:

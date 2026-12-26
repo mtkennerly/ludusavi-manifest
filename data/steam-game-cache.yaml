@@ -2548,6 +2548,7 @@
   launch:
     - executable: Fullpipe.exe
 4700:
+  state: outdated
   installDir: Medieval II Total War
   launch:
     - config:
@@ -5430,6 +5431,7 @@
   launch:
     - executable: il2fb.exe
 15330:
+  state: outdated
   installDir: The Settlers Rise of an Empire
   launch:
     - executable: Play Settlers 6.exe
@@ -7018,6 +7020,7 @@
   launch:
     - executable: RomeGame.exe
 23450:
+  state: outdated
   installDir: Grand Ages Rome
   launch:
     - executable: Rome.exe
@@ -8723,6 +8726,7 @@
 34318: {}
 34319: {}
 34330:
+  state: outdated
   installDir: Total War SHOGUN 2
   launch:
     - config:
@@ -11707,6 +11711,7 @@
     - arguments: "-uplay_steam_mode"
       executable: SH5.exe
 48120:
+  state: outdated
   installDir: The Settlers 7 Paths to a Kingdom
   launch:
     - arguments: "-uplay_steam_mode"
@@ -11746,6 +11751,7 @@
     - arguments: "-uplay_steam_mode"
       executable: Might & Magic Heroes VI.exe
 48240:
+  state: outdated
   installDir: Anno 2070
   launch:
     - arguments: "-uplay_steam_mode"
@@ -13750,6 +13756,7 @@
       description: Configure SEGA Bass Fishing
       executable: AppLauncher.exe
 71250:
+  state: outdated
   cloud:
     saves:
       - path: "SEGA\\Sonic Adventure DX\\"
@@ -13837,6 +13844,7 @@
         oslist: linux
       executable: run_steam.sh
 72200:
+  state: outdated
   installDir: Universe Sandbox
   launch:
     - executable: Universe Sandbox.exe
@@ -14956,6 +14964,7 @@
       description: Shank 2 Linux
       executable: bin/shank2
 102850:
+  state: outdated
   installDir: Warp
   launch:
     - executable: "Binaries\\\\Win32\\\\Warp.exe"
@@ -20008,6 +20017,7 @@
       executable: Atooms to Moolecules.exe
       workingdir: ""
 213610:
+  state: outdated
   installDir: Sonic Adventure 2
   launch:
     - config:
@@ -22885,6 +22895,7 @@
         oslist: windows
       executable: PES2013.exe
 221540:
+  state: outdated
   installDir: DefenseGrid2
   launch:
     - config:
@@ -28411,6 +28422,7 @@
       executable: "Executable\\DuckTales.exe"
       workingdir: "."
 237740:
+  state: outdated
   installDir: Angry Video Game Nerd Adventures
   launch:
     - description: Launch
@@ -132204,6 +132216,7 @@
       executable: Rumble.x86
       type: default
 409660:
+  state: outdated
   installDir: Angry Video Game Nerd II ASSimilation
   launch:
     - config:
@@ -541445,6 +541458,8 @@
   nameLocalized:
     schinese: 一步一脚印
     tchinese: 一步一腳印
+1281160:
+  state: outdated
 1281490:
   installDir: The Night is Grey
   launch:
@@ -570045,6 +570060,7 @@
       executable: Strange Horticulture.app
       workingdir: Strange Horticulture.app/Contents/MacOS
 1574820:
+  state: outdated
   cloud:
     saves:
       - path: Until Then
@@ -578363,6 +578379,7 @@
       executable: Somerville.exe
       type: default
 1671480:
+  state: outdated
   cloud:
     saves:
       - path: "Randwerk\\ABRISS - build to destroy"
@@ -604422,6 +604439,8 @@
     schinese: 我们的冒险者公会
 2026870:
   state: outdated
+2026880:
+  state: outdated
 2027000:
   installDir: ICommissionedSomeBees2
   launch:
@@ -617847,6 +617866,7 @@
   nameLocalized:
     schinese: 风屿奇航
 2253580:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -638891,6 +638911,7 @@
     koreana: 레나티스
     tchinese: 雷納提斯
 2739630:
+  state: outdated
   cloud:
     saves:
       - path: Nth Circle Studios/of the Devil/NaninovelData/Saves
@@ -645855,6 +645876,7 @@
     schinese: 人中之龙０ 誓约的场所 导演剪辑版
     tchinese: 人中之龍０ 誓約的場所 導演剪輯版
 2989180:
+  state: outdated
   cloud:
     saves:
       - path: "DarwinParadox\\Saved\\SaveGames\\MainGame\\Steam"
@@ -646142,7 +646164,8 @@
     tchinese: 異世界歸來的我錯過了愛情
     thai: กลับจากต่างโลก ฉันพลาดความรัก
     vietnamese: "Trở Về Từ Thế Giới Khác, Tôi Đã Bỏ Lỡ Tình Yêu"
-2999120: {}
+2999120:
+  state: outdated
 2999670: {}
 3001200:
   cloud:
@@ -671305,7 +671328,8 @@
 5669760: {}
 5678890:
   state: outdated
-5685410: {}
+5685410:
+  state: outdated
 5711280:
   state: outdated
 5785190:
