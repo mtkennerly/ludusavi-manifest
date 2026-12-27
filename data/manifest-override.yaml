@@ -54,6 +54,9 @@ Inscryption:
   installDir:
     Giant/LEGO Star Wars Game: {}
     LEGO Star Wars Game: {}
+Mindustry:
+  id:
+    flatpak: com.github.Anuken.Mindustry
 Nevsky Run:
   # This game's Steam Cloud metadata references Kingdom Come Deliverance paths.
   # Also, it's been renamed on Steam to "Secret Girl"
