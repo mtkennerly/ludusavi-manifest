@@ -16088,6 +16088,12 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! - A Reckless Disregard for Gravity:
   steam:
     id: 15520
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
+  files:
+    "<home>/AppData/LocalLow/Dejobaan Games/Aaaaa!/Aaaaa! Remastered Save.es3":
+      tags:
+        - config
+      when:
+        - os: windows
   registry:
     HKEY_CURRENT_USER/Software/Dejobaan Games/Aaaaa!:
       tags:
@@ -42508,6 +42514,11 @@ Anodyne:
         - save
       when:
         - os: windows
+    "<home>/Library/Application Support/com.AnalgesicProductions.Anodyne2":
+      tags:
+        - save
+      when:
+        - os: mac
     "<xdgConfig>/unity3d/Analgesic Productions LLC/Anodyne 2/config*.txt":
       tags:
         - config
@@ -42523,6 +42534,7 @@ Anodyne:
   id:
     gogExtra:
       - 1392236710
+    lutris: anodyne-2-return-to-dust
     steamExtra:
       - 1103230
   installDir:
@@ -875142,6 +875154,12 @@ Yoltrund:
         - save
       when:
         - os: windows
+  id:
+    lutris: yomawari-lost-in-the-dark
+    steamExtra:
+      - 2134160
+      - 2134170
+      - 2183260
   installDir:
     Yomawari Lost in the Dark: {}
   launch:

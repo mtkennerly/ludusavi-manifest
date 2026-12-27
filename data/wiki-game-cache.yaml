@@ -5053,7 +5053,7 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
   pageId: 224226
   steam: 1372460
   templates:
-    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
+    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Dejobaan Games\\Aaaaa!\\Aaaaa! Remastered Save.es3|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
     - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
   pageId: 9654
@@ -13735,6 +13735,7 @@ Anodyne:
   gog: 1092487258
   gogSide:
     - 1392236710
+  lutris: anodyne-2-return-to-dust
   pageId: 98592
   steam: 877810
   steamSide:
@@ -13743,6 +13744,7 @@ Anodyne:
     - "{{Game data/config|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Analgesic Productions LLC\\Anodyne 2\\config*.txt|{{P|hkcu}}\\Software\\Analgesic Productions LLC\\Anodyne 2\\}}"
     - "{{Game data/config|Linux|{{P|xdgconfighome}}/unity3d/Analgesic Productions LLC/Anodyne 2/config*.txt}}"
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Analgesic Productions LLC\\Anodyne 2\\save*.txt}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/com.AnalgesicProductions.Anodyne2}}"
     - "{{Game data/saves|Linux|{{P|xdgconfighome}}/unity3d/Analgesic Productions LLC/Anodyne 2/save*.txt}}"
 Anomalie:
   pageId: 42718
@@ -288542,8 +288544,13 @@ Yoltrund:
 "Yomawari: Lost in the Dark":
   cloud:
     steam: true
+  lutris: yomawari-lost-in-the-dark
   pageId: 185932
   steam: 1998330
+  steamSide:
+    - 2134160
+    - 2134170
+    - 2183260
   templates:
     - "{{Game data/saves|Windows|{{p|appdata}}\\Nippon Ichi Software, Inc\\Yomawari Lost In the Dark\\}}"
 "Yomawari: Midnight Shadows":

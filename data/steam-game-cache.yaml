@@ -3944,6 +3944,7 @@
     - description: Launch Return to Castle Wolfenstein Multiplayer
       executable: WolfMP.exe
 9050:
+  state: outdated
   cloud:
     saves:
       - path: base/savegames
@@ -5192,6 +5193,7 @@
     - executable: "Binaries\\AA3Loader.exe"
       workingdir: Binaries
 13200:
+  state: outdated
   installDir: Unreal II The Awakening
   launch:
     - executable: "system\\Unreal2.exe"
@@ -5375,6 +5377,7 @@
     - executable: "bin\\H5_Game.exe"
       workingdir: bin
 15190:
+  state: outdated
   installDir: Brothers in Arms Road to Hill 30
   launch:
     - executable: "system\\bia.exe"
@@ -21359,6 +21362,7 @@
       executable: Binaries/Win32/SealTeamXGame-Win32-Shipping.exe
       workingdir: Binaries/
 217920:
+  state: outdated
   installDir: AlienRage
   launch:
     - config:
@@ -22699,6 +22703,7 @@
       description: linux default
       executable: thomasWasAlone
 220820:
+  state: outdated
   installDir: Zombie_Driver_HD
   launch:
     - arguments: nosetup=1
@@ -108882,6 +108887,7 @@
       executable: hops.exe
       type: default
 374320:
+  state: outdated
   cloud:
     saves:
       - path: DarkSoulsIII
@@ -194957,6 +194963,7 @@
       executable: Game.exe
       type: default
 525480:
+  state: outdated
   cloud:
     saves:
       - path: savedata
@@ -224454,6 +224461,7 @@
       executable: GORN.exe
       type: vr
 578650:
+  state: outdated
   cloud:
     saves:
       - path: The Outer Worlds
@@ -275188,6 +275196,7 @@
       executable: Theseus.exe
       type: vr
 677340:
+  state: outdated
   cloud:
     saves:
       - path: "Codebyfire Ltd\\The Colonists\\SaveGames"
@@ -327601,6 +327610,7 @@
       executable: ssp2d.x86_64
       type: default
 775500:
+  state: outdated
   cloud:
     saves:
       - path: "BANDAI NAMCO Entertainment/SCARLET NEXUS/Saved/SaveGames/{Steam3AccountID}/"
@@ -379510,6 +379520,7 @@
       executable: Swimsanity.exe
       type: default
 877810:
+  state: outdated
   cloud:
     saves:
       - path: "Analgesic Productions LLC\\Anodyne 2"
@@ -408383,6 +408394,7 @@
       type: none
 939930: {}
 939960:
+  state: outdated
   installDir: Far Cry New Dawn
   launch:
     - arguments: "-uplay_steam_mode"
@@ -447262,6 +447274,7 @@
       executable: "DeathlessDungeonMacOS.app\\Contents\\MacOS\\DeathlessDungeonMacOS"
       type: default
 1026680:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/FINAL FANTASY VIII Remastered/Steam/{64BitSteamID}/game_data/user/saves"
@@ -539116,6 +539129,7 @@
       executable: pizza delivery boy.exe
       type: vr
 1263230:
+  state: outdated
   installDir: Cooking Companions
   launch:
     - config:
@@ -601999,6 +602013,7 @@
       executable: Ancient Aliens.app
       type: default
 1998330:
+  state: outdated
   cloud:
     saves:
       - path: "Nippon Ichi Software, Inc/Yomawari Lost In the Dark"
@@ -612846,6 +612861,7 @@
       executable: NuclearOption.exe
       type: option2
 2169200:
+  state: outdated
   cloud:
     saves:
       - path: "Sniper Elite Resistance/PC_ProfileSaves/{64BitSteamID}/"
