@@ -18476,7 +18476,6 @@
 * [NaziShootout](https://www.pcgamingwiki.com/wiki/?curid=87343)
 * [NBA 2K10](https://www.pcgamingwiki.com/wiki/?curid=20722)
 * [NBA 2K11](https://www.pcgamingwiki.com/wiki/?curid=20733)
-* [NBA 2K12](https://www.pcgamingwiki.com/wiki/?curid=3174)
 * [NBA 2K21 Arcade Edition](https://www.pcgamingwiki.com/wiki/?curid=167747)
 * [NBA 2K22 Arcade Edition](https://www.pcgamingwiki.com/wiki/?curid=171701)
 * [NBA 2K23 Arcade Edition](https://www.pcgamingwiki.com/wiki/?curid=182524)

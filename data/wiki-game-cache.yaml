@@ -23249,7 +23249,9 @@ Basement:
   pageId: 38183
   steam: 340150
   templates:
+    - "{{Game data/config|Linux|{{P|xdgconfighome}}/unity3d/Halfbus/Basement/config.json|{{P|xdgconfighome}}/unity3d/Halfbus/Basement/prefs}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Halfbus\\Basement\\Saves\\}}"
+    - "{{Game data/saves|Linux|{{P|xdgconfighome}}/unity3d/Halfbus/Basement/Saves/}}"
 Bashed.OS:
   pageId: 129803
   steam: 1034030
@@ -66661,9 +66663,13 @@ Dirt Bike Insanity:
   pageId: 93237
   steam: 851940
 Dirt Town:
+  cloud:
+    steam: true
   lutris: dirt-town
   pageId: 223176
   steam: 5275590
+  steamSide:
+    - 5471710
 Dirt Track Racing:
   pageId: 192688
 Dirt Track Racing 2:
@@ -159793,6 +159799,7 @@ MySims Kingdom:
   pageId: 200964
   steam: 3328910
   templates:
+    - "{{Game data/config|Steam|{{p|localappdata}}\\Electronic Arts\\MySimsKingdom\\Steam\\{{p|uid}}\\GameConfig.ini}}"
     - "{{Game data/saves|Steam|{{p|localappdata}}\\Electronic Arts\\MySimsKingdom\\Steam\\{{p|uid}}\\*.sav}}"
 MyStar:
   pageId: 153292
@@ -160665,6 +160672,9 @@ NBA 2K11:
 NBA 2K12:
   pageId: 3174
   steam: 201020
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\2K Sports\\NBA 2K12\\Saves}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\2K Sports\\NBA 2K12\\Saves}}"
 NBA 2K13:
   pageId: 20726
   steam: 219600
@@ -203194,6 +203204,7 @@ S.R.A.C.S:
 S.T.O.R.M.:
   gog: 1364612036
   pageId: 200231
+  steam: 3254260
 S.T.R.E.T.C.H.:
   pageId: 93867
   steam: 859610

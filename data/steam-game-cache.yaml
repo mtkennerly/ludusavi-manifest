@@ -5338,6 +5338,7 @@
   launch:
     - executable: checkapplication.exe
 15100:
+  state: outdated
   installDir: Assassins Creed
   launch:
     - executable: AssassinsCreed_Game.exe
@@ -16215,6 +16216,7 @@
   launch:
     - executable: Geneforge 5.exe
 201020:
+  state: outdated
   installDir: NBA 2K12
   launch:
     - description: NBA 2K12
@@ -83297,6 +83299,7 @@
       executable: ElementalWorldP1ROTG.app
       type: none
 340150:
+  state: outdated
   cloud:
     saves:
       - path: Halfbus/Basement/Saves
@@ -107319,6 +107322,7 @@
       executable: ColinaLegacy.x86_64
       type: default
 371660:
+  state: outdated
   installDir: Far Cry Primal
   launch:
     - arguments: "-uplay_steam_mode"
@@ -476397,6 +476401,7 @@
       type: default
 1088650: {}
 1088710:
+  state: outdated
   installDir: Yakuza 3
   launch:
     - config:
@@ -572011,6 +572016,7 @@
       executable: Increlution.app/Contents/MacOS/Increlution
       type: default
 1593500:
+  state: outdated
   cloud:
     saves:
       - path: "God of War/{Steam3AccountID}"
@@ -613940,6 +613946,7 @@
       executable: GameN7_Steam.exe
       type: default
 2185060:
+  state: outdated
   cloud:
     saves:
       - path: "{Steam3AccountID}"
@@ -623586,6 +623593,7 @@
       executable: Descenders Next.exe
       type: default
 2375550:
+  state: outdated
   cloud:
     saves:
       - path: "Sega/LikeADragonGaiden/Steam/{Steam3AccountID}"
@@ -645763,6 +645771,7 @@
     schinese: 陷阱派对
     tchinese: 陷阱派對
 2982610:
+  state: outdated
   cloud:
     saves:
       - path: Stonemachia/Saved/SaveGames/
@@ -652840,6 +652849,8 @@
         oslist: windows
       executable: tigershark.exe
       type: default
+3254260:
+  state: outdated
 3255110:
   nameLocalized:
     schinese: 埋谷季
@@ -654608,6 +654619,7 @@
     turkish: MySims™
     ukrainian: MySims™
 3328910:
+  state: outdated
   cloud:
     saves:
       - path: "Electronic Arts\\MySimsKingdom\\Steam\\{64BitSteamID}\\"

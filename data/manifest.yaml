@@ -71644,6 +71644,21 @@ Basement:
         - save
       when:
         - os: windows
+    "<xdgConfig>/unity3d/Halfbus/Basement/Saves":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Halfbus/Basement/config.json":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Halfbus/Basement/prefs":
+      tags:
+        - config
+      when:
+        - os: linux
   gog:
     id: 1324265046
   installDir:
@@ -204766,6 +204781,8 @@ Dirt Bike Insanity:
   steam:
     id: 851940
 Dirt Town:
+  cloud:
+    steam: true
   files:
     "<home>/Library/Application Support/Dirt Town/<storeUserId>/player/**/*.toml":
       when:
@@ -204811,6 +204828,8 @@ Dirt Town:
           store: steam
   id:
     lutris: dirt-town
+    steamExtra:
+      - 5471710
   installDir:
     Dirt Town: {}
   launch:
@@ -487010,6 +487029,12 @@ MySims Kingdom:
       when:
         - os: windows
           store: steam
+    "<winLocalAppData>/Electronic Arts/MySimsKingdom/Steam/<storeUserId>/GameConfig.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: steam
   installDir:
     MySims Kingdom: {}
   launch:
@@ -489751,6 +489776,13 @@ NBA 2K11:
   steam:
     id: 65950
 NBA 2K12:
+  files:
+    "<winAppData>/2K Sports/NBA 2K12/Saves":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   installDir:
     NBA 2K12: {}
   launch:
@@ -618428,6 +618460,8 @@ S.T.A.L.K.E.R. 2:
 S.T.O.R.M.:
   gog:
     id: 1364612036
+  steam:
+    id: 3254260
 S.T.R.E.T.C.H.:
   installDir:
     STRETCH: {}
