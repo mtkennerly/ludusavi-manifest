@@ -7540,6 +7540,7 @@
     - description: Map Editor
       executable: M2Editor.exe
 25990:
+  state: outdated
   installDir: Majesty Gold Edition
   launch:
     - description: Launch Majesty
@@ -13914,6 +13915,7 @@
       description: Cities In Motion
       executable: Cities In Motion.bin
 73060:
+  state: outdated
   installDir: Defenders of Ardania
   launch:
     - executable: DOA.exe
@@ -16426,6 +16428,7 @@
         oslist: macos
       executable: Sleeping Dogs.app
 202200:
+  state: outdated
   installDir: Galactic Civilizations II - Ultimate Edition
   launch:
     - executable: "Twilight\\GC2TwilightOfTheArnor.exe"
@@ -21255,6 +21258,7 @@
       executable: Binaries/ROTTLauncher.exe
       workingdir: Binaries/
 217200:
+  state: outdated
   installDir: Worms Armageddon
   launch:
     - config:
@@ -153196,6 +153200,7 @@
       executable: CitiesCorp.v.0.83_2016_04_27_ea_releasepatched.exe
       type: none
 446020:
+  state: outdated
   installDir: Jalopy
   launch:
     - config:
@@ -539973,6 +539978,7 @@
       description: Fullscreen (Native Resolution)
       executable: "RiftWizard\\RiftWizard.exe"
 1271400:
+  state: outdated
   cloud:
     saves:
       - path: Adios/Saved/SaveGames
@@ -569045,6 +569051,7 @@
     ukrainian: Міс Феррі
     vietnamese: Hoa hậu lông
 1566200:
+  state: outdated
   cloud:
     saves:
       - path: Excellent Rectangle/Tape to Tape/CustomLogos
@@ -590519,6 +590526,7 @@
       executable: Greylock.exe
       type: option3
 1836860:
+  state: outdated
   cloud:
     saves:
       - path: "\\Neptunia x SENRAN KAGURA Ninja Wars\\Savedata\\{64BitSteamID}"
@@ -650255,6 +650263,7 @@
     schinese: 平安古都物语 (Heian City Story)
     tchinese: 平安古都物語 (Heian City Story)
 3132930:
+  state: outdated
   cloud:
     saves:
       - path: "ustwo games/Monument Valley 3/CloudSave/{64BitSteamID}/"

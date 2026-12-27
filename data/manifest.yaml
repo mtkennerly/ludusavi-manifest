@@ -192380,6 +192380,7 @@ Defenders:
     id: 431000
 Defenders of Ardania:
   id:
+    lutris: defenders-of-ardania
     steamExtra:
       - 200300
       - 200310
@@ -466442,6 +466443,8 @@ Mindustry:
         - config
       when:
         - os: windows
+  id:
+    flatpak: com.github.Anuken.Mindustry
   installDir:
     Mindustry: {}
   launch:
