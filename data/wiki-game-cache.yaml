@@ -116661,6 +116661,8 @@ Hotel Spring:
 "Hotel Transylvania 3: Monsters Overboard":
   pageId: 99093
   steam: 757600
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Outright Games Ltd\\Hotel Transylvania 3\\}}"
 Hotel Transylvania Popstic:
   pageId: 103309
   steam: 884370
@@ -121716,6 +121718,8 @@ Indika:
   steam: 1373960
   steamSide:
     - 2786570
+    - 2789950
+    - 2789960
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Indika\\Saved\\SaveGames}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Indika\\Saved\\SaveGames}}"
@@ -152935,6 +152939,13 @@ Mindnight:
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Nomoon\\Mindnight}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Nomoon\\Mindnight\\}}"
+Minds Beneath Us:
+  cloud:
+    steam: true
+  pageId: 224465
+  steam: 1610440
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\BearBone\\MindsBeneathUs\\save\\<ref name=\"Cloud\">{{Refurl|url=https://steamdb.info/app/1610440/ufs/|title=Minds Beneath Us Cloud Saves · SteamDB|date=2026-12-27}}</ref>}}"
 Minds Eyes:
   pageId: 36610
   steam: 519140
@@ -201738,6 +201749,7 @@ Rubinite:
   steamSide:
     - 4854050
   templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Cup Dog Games\\Rubinite\\Release\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Cup Dog Games\\Rubinite\\Release\\}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Cup Dog Games/Rubinite/Release/}}"
 "Ruby & Majesty: Treasure Team":
@@ -207416,6 +207428,7 @@ Sea of Solitude:
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Jo-Mei GmbH\\SeaOfSolitude\\SoS-Progress}}"
 Sea of Stars:
   cloud:
+    epic: true
     steam: true
     xbox: true
   gog: 1254594850

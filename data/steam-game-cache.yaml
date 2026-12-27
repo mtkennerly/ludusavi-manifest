@@ -233,6 +233,7 @@
         oslist: linux
       executable: hl2.sh
 240:
+  state: outdated
   installDir: Counter-Strike Source
   launch:
     - arguments: "-steam"
@@ -4252,6 +4253,7 @@
   launch:
     - executable: soulstorm.exe
 9460:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Frontlines - Fuel of War/GCGame/Save
@@ -4834,6 +4836,7 @@
   launch:
     - executable: Lumines.exe
 12100:
+  state: outdated
   installDir: Grand Theft Auto 3
   launch:
     - config:
@@ -5125,6 +5128,7 @@
   launch:
     - executable: "Binaries\\DamnGame.exe"
 12800:
+  state: outdated
   installDir: FUEL
   launch:
     - executable: GameSetup.exe
@@ -10809,6 +10813,7 @@
   launch:
     - executable: f1_2010.exe
 44320:
+  state: outdated
   installDir: DiRT 3
   launch:
     - executable: dirt3.exe
@@ -64743,6 +64748,7 @@
     - description: Launch
       executable: GameLauncher.bat
 311100:
+  state: outdated
   installDir: Echelon Wind Warriors
   launch:
     - config:
@@ -161091,6 +161097,7 @@
       type: vr
 459200: {}
 459220:
+  state: outdated
   cloud:
     saves:
       - path: savegame
@@ -318441,6 +318448,7 @@
       executable: LifeGame.exe
       type: default
 757600:
+  state: outdated
   cloud:
     saves:
       - path: Outright Games Ltd/Hotel Transylvania 3
@@ -552614,6 +552622,7 @@
       workingdir: "dosbox_windows\\"
 1373910: {}
 1373960:
+  state: outdated
   cloud:
     saves:
       - path: "INDIKA\\Saved\\SaveGames\\"
@@ -573498,6 +573507,8 @@
         oslist: windows
       executable: fullscreen_launcher.exe
       type: default
+1610440:
+  state: outdated
 1610500:
   installDir: Bibots
   launch:
@@ -574607,6 +574618,7 @@
       executable: Deiland.exe
       type: default
 1623730:
+  state: outdated
   cloud:
     saves:
       - path: "Pal/Saved/SaveGames/{64BitSteamID}"
@@ -628284,6 +628296,7 @@
       executable: Hellblade2.exe
       type: default
 2462260:
+  state: outdated
   installDir: Monster Truck Fury
   launch:
     - config:
@@ -630916,6 +630929,7 @@
     spanish: "Refind Self: Desvela tu personalidad"
     tchinese: "憶我: 一個性格測試遊戲"
 2515020:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/FINAL FANTASY XVI/Steam/{64BitSteamID}"

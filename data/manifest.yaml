@@ -356293,10 +356293,11 @@ Hotel Spring:
     id: 818990
 "Hotel Transylvania 3: Monsters Overboard":
   files:
-    "<home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3/*.sav":
+    "<home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
   installDir:
     Hotel Transylvania 3 Monsters Overboard: {}
   launch:
@@ -372048,6 +372049,8 @@ Indika:
     lutris: indika
     steamExtra:
       - 2786570
+      - 2789950
+      - 2789960
   installDir:
     INDIKA: {}
   launch:
@@ -466244,6 +466247,17 @@ Mindnight:
         - config
   steam:
     id: 667870
+Minds Beneath Us:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/BearBone/MindsBeneathUs/save":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1610440
 Minds Eyes:
   installDir:
     Minds Eyes: {}
@@ -613884,6 +613898,7 @@ Rubinite:
   files:
     "<home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release":
       tags:
+        - config
         - save
       when:
         - os: windows
@@ -631332,6 +631347,7 @@ Sea of Solitude:
     id: 1225590
 Sea of Stars:
   cloud:
+    epic: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Sabotage Studio/Sea of Stars":
