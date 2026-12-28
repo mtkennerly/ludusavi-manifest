@@ -3830,6 +3830,7 @@
     tchinese: 《生化奇兵：無限之城 傳承版》
     turkish: "BioShock Infinite: Legacy Sürümü"
 8880:
+  state: outdated
   installDir: Freedom Force
   launch:
     - executable: fforce.exe
@@ -5422,6 +5423,7 @@
   launch:
     - executable: "detection\\Launcher.exe"
 15300:
+  state: outdated
   installDir: Ghost Recon
   launch:
     - executable: ghostrecon.exe
@@ -6276,6 +6278,7 @@
       executable: "bin\\FC2ServerLauncher.exe"
       workingdir: bin
 19980:
+  state: outdated
   installDir: Prince of Persia
   launch:
     - arguments: "-uplay_steam_mode"
@@ -35288,6 +35291,7 @@
       executable: FantasyGrounds.app
       type: default
 252710:
+  state: outdated
   installDir: LastExpress
   launch:
     - config:
@@ -38076,6 +38080,7 @@
       description: Launch
       executable: alone4.exe
 259320:
+  state: outdated
   installDir: Heli Heroes
   launch:
     - config:
@@ -51773,6 +51778,7 @@
       description: Launch on Windows (64 bit)
       executable: Sunset.exe
 287630:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/The Council/{64BitSteamID}/"
@@ -55068,6 +55074,7 @@
       description: Launch
       executable: Racer8.app
 292390:
+  state: outdated
   installDir: Realms of the Haunting
   launch:
     - arguments: " -conf \"..\\dosboxROTH.conf\" -conf \"..\\dosboxROTH_single.conf\" -noconsole -c exit"
@@ -58460,6 +58467,7 @@
       executable: MasterOfOrion.app
       type: default
 298110:
+  state: outdated
   installDir: Far Cry 4
   launch:
     - arguments: "-uplay_steam_mode"
@@ -74688,6 +74696,7 @@
     - executable: ArcSteamHelper.exe
       type: default
 327740:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -133461,6 +133470,7 @@
       executable: EDITOR.exe
       type: editor
 411330:
+  state: outdated
   installDir: Men of Valor
   launch:
     - config:
@@ -464226,6 +464236,7 @@
       executable: SoW.x86_64
       type: default
 1062060:
+  state: outdated
   installDir: Rhome
   launch:
     - config:
@@ -515195,6 +515206,7 @@
       executable: PocketCars.x86_64
       type: default
 1170760:
+  state: outdated
   installDir: XIII - Classic
   launch:
     - config:
@@ -534297,6 +534309,7 @@
       executable: twt2.exe
       type: default
 1224020:
+  state: outdated
   installDir: Creepy Tale
   launch:
     - config:
@@ -537160,6 +537173,7 @@
       executable: AArcadia.exe
       type: default
 1249110:
+  state: outdated
   installDir: Skully
   launch:
     - config:
@@ -552497,6 +552511,7 @@
       executable: "Leisure Suit Larry - Wet Dreams Dry Twice.app\\Contents\\MacOS\\Leisure Suit Larry - Wet Dreams Dry Twice"
       type: default
 1373510:
+  state: outdated
   cloud:
     saves:
       - path: BloodRayne1
@@ -552528,6 +552543,7 @@
     russian: Милиционер
     schinese: 警目如炬
 1373550:
+  state: outdated
   cloud:
     saves:
       - path: BloodRayne2
@@ -564095,6 +564111,7 @@
     - executable: Mortal Sin.exe
       type: default
 1495320:
+  state: outdated
   cloud:
     saves:
       - path: Carnal_Instinct_UE5/Saved/SaveGames
@@ -568061,6 +568078,7 @@
   launch:
     - executable: Togges.exe
 1550510:
+  state: outdated
   installDir: Creepy Tale 2
   launch:
     - config:
@@ -575862,6 +575880,7 @@
     schinese: 沙行者 (Sandwalkers)
     tchinese: 沙行者 (Sandwalkers)
 1639790:
+  state: outdated
   installDir: Northern journey
   launch:
     - config:
@@ -585430,6 +585449,7 @@
       executable: HeadbangersBeta.exe
       type: default
 1761780:
+  state: outdated
   installDir: CreepyTale3
   launch:
     - config:
@@ -585749,6 +585769,7 @@
       executable: FlippinMisfits-Win64-Shipping.exe
       type: default
 1765780:
+  state: outdated
   cloud:
     saves:
       - path: ADACA/Saved/SaveGames
@@ -628886,6 +628907,7 @@
       description: Setup GOBLiiiNS5-Part4
       executable: "Gobliiins5-Part4\\winsetup.exe"
 2476100:
+  state: outdated
   installDir: CreepyTaleSomeOtherPlace
   launch:
     - config:
@@ -641508,6 +641530,7 @@
     schinese: "旁观者：列车长 Beholder: Conductor"
     tchinese: "旁觀者：列車長 Beholder: Conductor"
 2825860:
+  state: outdated
   cloud:
     saves:
       - path: TSC2/Saved/SaveGames
@@ -655074,6 +655097,8 @@
     schinese: 少女前线
 3348210: {}
 3348610: {}
+3348640:
+  state: outdated
 3350030:
   installDir: The Permanent Residence  Souls Kept
   launch:
@@ -659075,6 +659100,7 @@
     schinese: 恶魔宝贝
     tchinese: 惡魔寶貝
 3557620:
+  state: outdated
   installDir: BlueArchive
   launch:
     - arguments: "-steam"
@@ -663691,6 +663717,7 @@
   launch:
     - executable: Game.exe
 3856060:
+  state: outdated
   installDir: Red Bow Strange Dream
   launch:
     - config:
@@ -664315,6 +664342,7 @@
       executable: CutoutVillage.app/Contents/MacOS/CutoutVillage
 3908100: {}
 3909960:
+  state: outdated
   cloud:
     saves:
       - path: Dementium - The Ward/saves
@@ -671322,6 +671350,7 @@
 5306540: {}
 5309720: {}
 5342930:
+  state: outdated
   cloud:
     saves:
       - path: Dementium II/Saves

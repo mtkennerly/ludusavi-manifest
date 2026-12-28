@@ -6421,8 +6421,11 @@ Adabana Odd Tales:
 Adaca:
   cloud:
     steam: true
+  lutris: adaca
   pageId: 185805
   steam: 1765780
+  steamSide:
+    - 1821300
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}\\ADACA\\Saved\\Config\\WindowsNoEditor}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}\\ADACA\\Saved\\SaveGames}}"
@@ -43137,6 +43140,7 @@ Chessmaster 9000:
     - "{{Game data/config|Windows|{{p|game}}\\cm.ini|{{p|game}}\\CMDefault.INI}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Users\\{{p|uid}}\\}}"
 Chessmaster Challenge:
+  lutris: chessmaster-challenge
   pageId: 140519
   steam: 37200
   templates:
@@ -52751,6 +52755,7 @@ Creepy Tale:
     steam: true
     xbox: true
   gog: 1632854179
+  lutris: creepy-tale
   pageId: 156889
   steam: 1224020
   templates:
@@ -52765,6 +52770,7 @@ Creepy Tale 2:
     steam: true
     xbox: true
   gog: 1248296550
+  lutris: creepy-tale-2
   pageId: 173208
   steam: 1550510
   steamSide:
@@ -52777,7 +52783,9 @@ Creepy Tale 2:
 "Creepy Tale 3: Ingrid Penance":
   cloud:
     steam: true
+    xbox: true
   gog: 1677197630
+  lutris: creepy-tale-3-ingrid-penance
   pageId: 173210
   steam: 1761780
   steamSide:
@@ -52795,6 +52803,8 @@ Creepy Tale 2:
 "Creepy Tale: Some Other Place":
   cloud:
     steam: true
+    xbox: true
+  lutris: creepy-tale-some-other-place
   pageId: 196138
   steam: 2476100
   steamSide:
@@ -193573,6 +193583,7 @@ Red Bow:
     - "{{Game data/config|Windows|{{P|userprofile}}\\Saved Games\\Red Bow\\acsetup.cfg}}"
     - "{{Game data/saves|Windows|{{P|userprofile}}\\Saved Games\\Red Bow\\agssave.*}}"
 "Red Bow: Strange Dream":
+  lutris: red-bow-strange-dream
   pageId: 215990
   steam: 3856060
   templates:
@@ -197180,6 +197191,7 @@ Rhombus Legends:
   pageId: 99444
   steam: 844490
 Rhome:
+  lutris: rhome
   pageId: 160359
   steam: 1062060
   templates:
@@ -215255,8 +215267,11 @@ Skulls of the Shogun:
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Saved Games\\SkullsOfTheShogun\\}}"
     - "{{Game data/saves|Linux|{{P|xdgdatahome}}/SkullsOfTheShogun/}}"
 Skully:
+  lutris: skully
   pageId: 160426
   steam: 1249110
+  steamSide:
+    - 1375600
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Skully\\Saved\\Config}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Skully\\Saved\\SaveGames}}"
@@ -231291,6 +231306,7 @@ Sudeki:
   cloud:
     steam: true
   gog: 1207664353
+  lutris: sudeki
   pageId: 17991
   steam: 233350
   templates:
@@ -267538,6 +267554,12 @@ Trüberbrook:
     - "{{Game data/config|Linux|{{P|xdgconfighome}}/unity3d/BTF/Truberbrook/}}"
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\BTF\\Truberbrook\\*.save}}"
     - "{{Game data/saves|Linux|{{P|xdgconfighome}}/unity3d/BTF/Truberbrook/*.save}}"
+Tsarevna. Age of Tales:
+  cloud:
+    steam: true
+  lutris: tsarevna-age-of-tales
+  pageId: 224476
+  steam: 3348640
 Tsioque:
   cloud:
     gog: true

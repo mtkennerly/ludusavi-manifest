@@ -30038,6 +30038,7 @@
 * [Tryst](https://www.pcgamingwiki.com/wiki/?curid=40731)
 * [Tráfico](https://www.pcgamingwiki.com/wiki/?curid=78756)
 * [TSA Frisky](https://www.pcgamingwiki.com/wiki/?curid=88906)
+* [Tsarevna. Age of Tales](https://www.pcgamingwiki.com/wiki/?curid=224476)
 * [Tsugunohi](https://www.pcgamingwiki.com/wiki/?curid=164279)
 * [Tsukai Furushita Kotoba Ya Uta Wo MV](https://www.pcgamingwiki.com/wiki/?curid=148717)
 * [Tsukihime](https://www.pcgamingwiki.com/wiki/?curid=177633)

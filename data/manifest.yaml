@@ -20092,6 +20092,10 @@ Adaca:
         - save
       when:
         - os: windows
+  id:
+    lutris: adaca
+    steamExtra:
+      - 1821300
   installDir:
     ADACA: {}
   launch:
@@ -132139,6 +132143,8 @@ Chessmaster Challenge:
         - save
       when:
         - os: windows
+  id:
+    lutris: chessmaster-challenge
   installDir:
     Chessmaster: {}
   launch:
@@ -162118,6 +162124,8 @@ Creepy Tale:
         - os: linux
   gog:
     id: 1632854179
+  id:
+    lutris: creepy-tale
   installDir:
     Creepy Tale: {}
   launch:
@@ -162162,6 +162170,7 @@ Creepy Tale 2:
   gog:
     id: 1248296550
   id:
+    lutris: creepy-tale-2
     steamExtra:
       - 1688410
   installDir:
@@ -162191,6 +162200,7 @@ Creepy Tale 2:
   gog:
     id: 1677197630
   id:
+    lutris: creepy-tale-3-ingrid-penance
     steamExtra:
       - 2310120
   installDir:
@@ -162239,6 +162249,7 @@ Creepy Tale 2:
   cloud:
     steam: true
   id:
+    lutris: creepy-tale-some-other-place
     steamExtra:
       - 3057540
   installDir:
@@ -589192,6 +589203,8 @@ Red Bow:
         - save
       when:
         - os: windows
+  id:
+    lutris: red-bow-strange-dream
   installDir:
     Red Bow Strange Dream: {}
   launch:
@@ -600076,6 +600089,8 @@ Rhome:
         - save
       when:
         - os: windows
+  id:
+    lutris: rhome
   installDir:
     Rhome: {}
   launch:
@@ -655094,6 +655109,10 @@ Skully:
         - save
       when:
         - os: windows
+  id:
+    lutris: skully
+    steamExtra:
+      - 1375600
   installDir:
     Skully: {}
   launch:
@@ -704270,6 +704289,8 @@ Sudeki:
         - os: windows
   gog:
     id: 1207664353
+  id:
+    lutris: sudeki
   installDir:
     Sudeki: {}
   launch:
@@ -812602,6 +812623,13 @@ Trüberbrook:
             store: steam
   steam:
     id: 757300
+Tsarevna. Age of Tales:
+  cloud:
+    steam: true
+  id:
+    lutris: tsarevna-age-of-tales
+  steam:
+    id: 3348640
 Tsioque:
   cloud:
     gog: true
