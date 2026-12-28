@@ -11398,8 +11398,11 @@ Always Sometimes Monsters:
   cloud:
     steam: true
   gog: 1207664583
+  lutris: always-sometimes-monsters
   pageId: 18232
   steam: 274310
+  steamSide:
+    - 303780
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\Game.ini}}"
     - "{{Game data/config|OS X|{{p|osxhome}}/My Games/ASM/}}"
@@ -31585,6 +31588,7 @@ BlowOut:
   cloud:
     gog: true
   gog: 1514251494
+  lutris: blowout
   pageId: 88650
   steam: 719070
   templates:
@@ -35484,6 +35488,7 @@ Brotherhood United:
   cloud:
     gog: true
   gog: 1796017250
+  lutris: brothers-in-arms-hells-highway
   pageId: 11204
   steam: 15390
   templates:
@@ -52780,10 +52785,13 @@ Creepy Tale 2:
 "Creepy Tale: Snow Child":
   cloud:
     steam: true
+    xbox: true
+  lutris: creepy-tale-snow-child
   pageId: 205479
   steam: 3529690
   steamSide:
     - 3542280
+    - 3542290
 "Creepy Tale: Some Other Place":
   cloud:
     steam: true
@@ -59403,8 +59411,15 @@ Dawn of the Monsters:
     gog: true
     steam: true
   gog: 2057536907
+  gogSide:
+    - 1505713539
+  lutris: dawn-of-the-monsters
   pageId: 176082
   steam: 1642170
+  steamSide:
+    - 2330620
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\13AM Games\\Dawn of the Monsters}}"
 Dawn of the Plow:
   cloud:
     steam: true
@@ -60449,8 +60464,6 @@ Dead Tropics:
   pageId: 91979
   steam: 842640
 Dead Watch:
-  cloud:
-    steam: true
   lutris: dead-watch
   pageId: 207116
   steam: 3464670
@@ -106058,8 +106071,47 @@ Guilty Gear Xrd -Revelator-:
 Guilty Gear Xrd -SIGN-:
   cloud:
     steam: true
+  lutris: guilty-gear-xrd-sign
   pageId: 30070
   steam: 376300
+  steamSide:
+    - 419470
+    - 419471
+    - 419472
+    - 419473
+    - 419474
+    - 419475
+    - 419476
+    - 419477
+    - 419478
+    - 419479
+    - 419930
+    - 419931
+    - 419932
+    - 419933
+    - 419934
+    - 419935
+    - 419936
+    - 419937
+    - 419938
+    - 419939
+    - 419940
+    - 419941
+    - 419942
+    - 419943
+    - 419944
+    - 419945
+    - 419946
+    - 419947
+    - 419948
+    - 419949
+    - 419960
+    - 419961
+    - 419962
+    - 419963
+    - 419964
+    - 419965
+    - 419966
   templates:
     - "{{Game data/config|Windows|{{p|game}}\\REDGame\\Config\\}}"
     - "{{Game data/saves|Windows|{{p|game}}\\SAVE\\}}"
@@ -106239,6 +106291,7 @@ Gun Metal:
     gog: true
     steam: true
   gog: 1719266458
+  lutris: gun-metal
   pageId: 25132
   steam: 267920
   templates:
@@ -116485,6 +116538,16 @@ Hot Wheels World Race:
   lutris: hot-wheels-infinite-rush
   pageId: 217320
   steam: 2821390
+  steamSide:
+    - 4715480
+    - 4715490
+    - 4715500
+    - 4715510
+    - 4715520
+    - 4715530
+    - 4715540
+    - 4715550
+    - 4795590
 "Hot Wheels: Jetz":
   pageId: 212170
 "Hot Wheels: Mechanix":
@@ -173043,6 +173106,12 @@ Outcome:
   lutris: outcore-desktop-adventure
   pageId: 184055
   steam: 1275670
+  steamSide:
+    - 1304570
+    - 2127090
+    - 2128470
+    - 2133260
+    - 2133270
   templates:
     - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\DoctorShinobi\\Outcore|{{P|hkcu}}\\Software\\DoctorShinobi\\Idle Game}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\DoctorShinobi\\Outcore|{{p|userprofile}}\\AppData\\LocalLow\\DoctorShinobi\\Idle Game}}"
@@ -289958,6 +290027,7 @@ Zefira:
   pageId: 217516
   steam: 1344990
   steamSide:
+    - 2004120
     - 3687840
     - 3688940
   templates:

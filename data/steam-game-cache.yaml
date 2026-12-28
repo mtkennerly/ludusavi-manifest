@@ -5120,6 +5120,7 @@
   launch:
     - executable: grid.exe
 12770:
+  state: outdated
   installDir: Rise of the Argonauts
   launch:
     - executable: "binaries\\RiseOfTheArgonauts.exe"
@@ -5461,6 +5462,7 @@
       description: Dark Messiah
       executable: "binDM\\H5_Game.exe"
 15390:
+  state: outdated
   installDir: Brothers in Arms Hells Highway
   launch:
     - executable: "Binaries\\biahh.exe"
@@ -6244,6 +6246,7 @@
   launch:
     - executable: "Binaries\\Win32\\AliceMadnessReturns.exe"
 19800:
+  state: outdated
   installDir: Brothers in Arms Earned in Blood
   launch:
     - executable: "system\\eib.exe"
@@ -10728,6 +10731,7 @@
   launch:
     - executable: Metro2033.exe
 43160:
+  state: outdated
   cloud:
     saves:
       - path: /4a games/Metro LL
@@ -36646,6 +36650,7 @@
     - description: Launch
       executable: moonbase.exe
 254900:
+  state: outdated
   installDir: Gunlok
   launch:
     - executable: gl.exe
@@ -42272,6 +42277,7 @@
       description: Configure Settings
       executable: config.exe
 267920:
+  state: outdated
   cloud:
     saves:
       - path: data/
@@ -45697,6 +45703,7 @@
       description: OSX Build
       executable: Gods Will Be Watching.app
 274310:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -109773,6 +109780,7 @@
       description: Launch
       executable: Trader.x86
 375480:
+  state: outdated
   cloud:
     saves:
       - path: Chronicon/save
@@ -110395,6 +110403,7 @@
       executable: GroundBreakers.app
       type: default
 376300:
+  state: outdated
   cloud:
     saves:
       - path: SAVE/ADVENT
@@ -298764,6 +298773,7 @@
       executable: Wasteland 3.x86_64
       type: none
 719070:
+  state: outdated
   installDir: BlowOut
   launch:
     - executable: Blowout.exe
@@ -348902,7 +348912,8 @@
         oslist: windows
       executable: Ginger.exe
       type: default
-817628: {}
+817628:
+  state: outdated
 817630:
   installDir: Island Tribe 3
   launch:
@@ -417697,6 +417708,7 @@
       executable: ClashOfChefsVR.exe
       type: vr
 960090:
+  state: outdated
   installDir: BloonsTD6
   launch:
     - config:
@@ -535042,6 +535054,7 @@
   nameLocalized:
     schinese: 骰子遗产
 1229490:
+  state: outdated
   cloud:
     saves:
       - path: Saves
@@ -535913,6 +535926,7 @@
   launch:
     - executable: "steam2ea://launchgame/1237970?platform=steam&theme=tf2"
 1237980:
+  state: outdated
   installDir: STAR WARS Battlefront
   launch:
     - executable: "steam2ea://launchgame/1237980?platform=steam&theme=swbf"
@@ -540207,6 +540221,7 @@
       type: none
       workingdir: Manuals
 1272030:
+  state: outdated
   installDir: Premier Manager 0506
   launch:
     - description: Play Premier Manager 05/06 in English
@@ -540244,6 +540259,7 @@
       executable: SP.pdf
       type: none
 1272040:
+  state: outdated
   installDir: Premier Manager 0405
   launch:
     - description: Play Premier Manager 04/05 in English
@@ -540837,6 +540853,7 @@
   nameLocalized:
     schinese: 极地觉醒
 1275670:
+  state: outdated
   cloud:
     saves:
       - path: DoctorShinobi/Outcore
@@ -549446,6 +549463,7 @@
       executable: AkerFern.sh
       type: none
 1344990:
+  state: outdated
   cloud:
     saves:
       - path: ""
@@ -576126,6 +576144,7 @@
       executable: Runo.exe
       type: default
 1642170:
+  state: outdated
   cloud:
     saves:
       - path: 13AM Games/Dawn of the Monsters
@@ -641358,6 +641377,7 @@
   nameLocalized:
     schinese: 颠覆回忆 - Subversive Memories
 2821390:
+  state: outdated
   cloud:
     saves:
       - path: Hotwheels3/Saved/SaveGames/
@@ -657221,7 +657241,8 @@
         oslist: windows
       executable: DreamsOfAether.exe
       type: default
-3464670: {}
+3464670:
+  state: outdated
 3465190:
   installDir: Aerial_Knights_DropShot
   launch:
@@ -658545,6 +658566,7 @@
       executable: Rudolph The Red Nosed Reindeer.exe
       type: default
 3529690:
+  state: outdated
   installDir: CreepyTaleSnowChild
   launch:
     - config:
@@ -660214,6 +660236,7 @@
 3617710: {}
 3617830: {}
 3618850:
+  state: outdated
   cloud:
     saves:
       - path: Pronoun Palace/saves
@@ -660845,6 +660868,7 @@
       executable: "This Isn't Just Tower Defense.exe"
       type: default
 3654560:
+  state: outdated
   cloud:
     saves:
       - path: PopCap Games/PvZ Replanted/
@@ -671138,7 +671162,8 @@
   installDir: Winx Club - Moonlight Quest
   launch:
     - executable: WCMQ.exe
-5195880: {}
+5195880:
+  state: outdated
 5197750:
   state: outdated
 5204830:

@@ -35372,6 +35372,10 @@ Always Sometimes Monsters:
         - os: mac
   gog:
     id: 1207664583
+  id:
+    lutris: always-sometimes-monsters
+    steamExtra:
+      - 303780
   installDir:
     Always Sometimes Monsters: {}
   launch:
@@ -96331,6 +96335,8 @@ BlowOut:
         - os: windows
   gog:
     id: 1514251494
+  id:
+    lutris: blowout
   installDir:
     BlowOut: {}
   launch:
@@ -108581,6 +108587,8 @@ Brotherhood United:
         - os: windows
   gog:
     id: 1796017250
+  id:
+    lutris: brothers-in-arms-hells-highway
   installDir:
     Brothers in Arms Hells Highway: {}
   launch:
@@ -162206,8 +162214,10 @@ Creepy Tale 2:
   cloud:
     steam: true
   id:
+    lutris: creepy-tale-snow-child
     steamExtra:
       - 3542280
+      - 3542290
   installDir:
     CreepyTaleSnowChild: {}
   launch:
@@ -182188,16 +182198,19 @@ Dawn of the Monsters:
     gog: true
     steam: true
   files:
-    "<home>/AppData/LocalLow/13AM Games/Dawn of the Monsters/DotmSave1":
+    "<home>/AppData/LocalLow/13AM Games/Dawn of the Monsters":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
-    "<home>/AppData/LocalLow/13AM Games/Dawn of the Monsters/DotmSaveGlobal":
-      when:
-        - os: windows
-          store: steam
   gog:
     id: 2057536907
+  id:
+    gogExtra:
+      - 1505713539
+    lutris: dawn-of-the-monsters
+    steamExtra:
+      - 2330620
   installDir:
     Dawn of the Monsters: {}
   launch:
@@ -185440,8 +185453,6 @@ Dead Tropics:
   steam:
     id: 842640
 Dead Watch:
-  cloud:
-    steam: true
   id:
     lutris: dead-watch
     steamExtra:
@@ -324081,6 +324092,46 @@ Guilty Gear Xrd -SIGN-:
         - save
       when:
         - os: windows
+  id:
+    lutris: guilty-gear-xrd-sign
+    steamExtra:
+      - 419470
+      - 419471
+      - 419472
+      - 419473
+      - 419474
+      - 419475
+      - 419476
+      - 419477
+      - 419478
+      - 419479
+      - 419930
+      - 419931
+      - 419932
+      - 419933
+      - 419934
+      - 419935
+      - 419936
+      - 419937
+      - 419938
+      - 419939
+      - 419940
+      - 419941
+      - 419942
+      - 419943
+      - 419944
+      - 419945
+      - 419946
+      - 419947
+      - 419948
+      - 419949
+      - 419960
+      - 419961
+      - 419962
+      - 419963
+      - 419964
+      - 419965
+      - 419966
   installDir:
     GUILTY GEAR Xrd -SIGN-: {}
   launch:
@@ -324615,6 +324666,8 @@ Gun Metal:
         - os: windows
   gog:
     id: 1719266458
+  id:
+    lutris: gun-metal
   installDir:
     Gun Metal: {}
   launch:
@@ -355852,6 +355905,16 @@ Hot Wheels World Race:
         - store: steam
   id:
     lutris: hot-wheels-infinite-rush
+    steamExtra:
+      - 4715480
+      - 4715490
+      - 4715500
+      - 4715510
+      - 4715520
+      - 4715530
+      - 4715540
+      - 4715550
+      - 4795590
   installDir:
     HOT WHEELS™ Infinite Rush: {}
   launch:
@@ -526929,6 +526992,12 @@ Outcome:
         - os: windows
   id:
     lutris: outcore-desktop-adventure
+    steamExtra:
+      - 1304570
+      - 2127090
+      - 2128470
+      - 2133260
+      - 2133270
   installDir:
     Outcore: {}
   launch:
@@ -879381,6 +879450,7 @@ Zefira:
   id:
     lutris: zefyr-a-thiefs-melody
     steamExtra:
+      - 2004120
       - 3687840
       - 3688940
   installDir:
