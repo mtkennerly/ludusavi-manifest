@@ -54859,6 +54859,9 @@ Cube Way 2:
   pageId: 78330
   steam: 769280
 Cube World:
+  cloud:
+    steam: true
+  lutris: cube-world
   pageId: 8543
   steam: 1128000
   templates:
@@ -76983,6 +76986,12 @@ Eden Star:
   lutris: edens-frontier
   pageId: 217095
   steam: 3397010
+"Eden's Guardian":
+  lutris: edens-guardian
+  pageId: 224499
+  steam: 2589980
+  steamSide:
+    - 2640060
 "Eden's Ritter: Paladins of Ecstasy":
   cloud:
     steam: true
@@ -253169,6 +253178,7 @@ The Room Two:
 "The Room VR: A Dark Matter":
   cloud:
     steam: true
+  lutris: the-room-vr-a-dark-matter
   pageId: 158738
   steam: 1104380
   templates:
@@ -276016,6 +276026,9 @@ Vital Shell:
   steamSide:
     - 3886220
     - 3928280
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\Vital Shell}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\Vital Shell}}"
 Vitamin Girl:
   pageId: 72832
   steam: 718910

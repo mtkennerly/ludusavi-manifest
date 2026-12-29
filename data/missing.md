@@ -8597,6 +8597,7 @@
 * [Eden - a 2D Survival Horror](https://www.pcgamingwiki.com/wiki/?curid=154426)
 * [Eden Falling](https://www.pcgamingwiki.com/wiki/?curid=73687)
 * [Eden's Frontier](https://www.pcgamingwiki.com/wiki/?curid=217095)
+* [Eden's Guardian](https://www.pcgamingwiki.com/wiki/?curid=224499)
 * [Edengrad](https://www.pcgamingwiki.com/wiki/?curid=39468)
 * [Edepth Angel: Pinocchio's Murder](https://www.pcgamingwiki.com/wiki/?curid=80847)
 * [Edgar](https://www.pcgamingwiki.com/wiki/?curid=43919)

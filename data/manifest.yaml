@@ -168628,6 +168628,8 @@ Cube Way 2:
   steam:
     id: 769280
 Cube World:
+  cloud:
+    steam: true
   files:
     "<base>/Save":
       tags:
@@ -168639,6 +168641,8 @@ Cube World:
         - config
       when:
         - os: windows
+  id:
+    lutris: cube-world
   installDir:
     Cube World: {}
   launch:
@@ -236079,6 +236083,13 @@ Eden Star:
     lutris: edens-frontier
   steam:
     id: 3397010
+"Eden's Guardian":
+  id:
+    lutris: edens-guardian
+    steamExtra:
+      - 2640060
+  steam:
+    id: 2589980
 "Eden's Ritter: Paladins of Ecstasy":
   cloud:
     steam: true
@@ -771538,6 +771549,8 @@ The Room Two:
         - save
       when:
         - os: windows
+  id:
+    lutris: the-room-vr-a-dark-matter
   installDir:
     The Room VR: {}
   registry:
@@ -837594,13 +837607,12 @@ Vital Shell:
   cloud:
     steam: true
   files:
-    "<winAppData>/Vital Shell/*.res":
+    "<winAppData>/Vital Shell":
+      tags:
+        - config
+        - save
       when:
-        - store: steam
-    "<xdgData>/Vital Shell/*.res":
-      when:
-        - os: linux
-          store: steam
+        - os: windows
   id:
     lutris: vital-shell
     steamExtra:

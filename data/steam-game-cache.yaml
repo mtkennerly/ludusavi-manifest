@@ -1072,6 +1072,7 @@
       executable: ddc.cmd
       type: none
 2100:
+  state: outdated
   installDir: Dark Messiah Might and Magic Single Player
   launch:
     - arguments: "-steam"
@@ -5348,6 +5349,7 @@
   launch:
     - executable: AssassinsCreed_Game.exe
 15120:
+  state: outdated
   installDir: Rainbow Six Vegas 2
   launch:
     - executable: "binaries\\R6Vegas2_Game.exe"
@@ -36937,6 +36939,7 @@
       description: Launch Entropy
       executable: EntropyOSX.app
 255520:
+  state: outdated
   cloud:
     saves:
       - path: Saves
@@ -46349,6 +46352,7 @@
       description: Launch Summoner
       executable: Summoner.exe
 275610:
+  state: outdated
   installDir: W40K Kill Team
   launch:
     - config:
@@ -82600,6 +82604,7 @@
       description: Launch
       executable: Dead Synchronicity.x86_64
 339200:
+  state: outdated
   cloud:
     saves:
       - path: SaveFiles
@@ -443280,6 +443285,7 @@
       executable: Gearshifters.exe
       type: default
 1017180:
+  state: outdated
   installDir: The Long Drive
   launch:
     - config:
@@ -484227,6 +484233,7 @@
     spanish: "Ponte a trabajar, Súcubo-Chan!"
     tchinese: 努力工作吧 夢魔醬！
 1104380:
+  state: outdated
   cloud:
     saves:
       - path: Fireproof Games/The Room VR
@@ -544433,6 +544440,7 @@
       executable: prince
       type: default
 1297900:
+  state: outdated
   cloud:
     saves:
       - path: G1R/Saved/SaveGames
@@ -551037,6 +551045,7 @@
       executable: flat-eye-osxu.app
       type: default
 1359090:
+  state: outdated
   cloud:
     saves:
       - path: "M7 production _ Attrito\\Zero Hour"
@@ -552835,6 +552844,7 @@
       description: "Play Black Geyser: Couriers of Darkness (skip launcher)"
       executable: BlackGeyser.exe
 1374970:
+  state: outdated
   installDir: Moonscars
   launch:
     - executable: Moonscars.exe
@@ -578992,6 +579002,7 @@
         oslist: macos
       executable: Company of Heroes 3.app
 1677310:
+  state: outdated
   cloud:
     saves:
       - path: www/save
@@ -633504,6 +633515,8 @@
 2587620: {}
 2588830:
   state: outdated
+2589980:
+  state: outdated
 2590150:
   installDir: FaaastPenguin
   launch:
@@ -636996,6 +637009,7 @@
         oslist: macos
       executable: mindovermagnet.app
 2686570:
+  state: outdated
   cloud:
     saves:
       - path: "Flyway Games/WaltzAndJam/Save/RELEASE/{64BitSteamID}"
@@ -649788,6 +649802,7 @@
     schinese: "魔法门之英雄无敌：上古纪元 Heroes of Might and Magic: Olden Era"
     tchinese: "魔法門之英雄無敵：上古紀元 Heroes of Might and Magic: Olden Era"
 3105890:
+  state: outdated
   installDir: PIONER
   launch:
     - config:
@@ -652648,6 +652663,7 @@
 3239670: {}
 3239830: {}
 3240220:
+  state: outdated
   installDir: Grand Theft Auto V Enhanced
   launch:
     - config:
@@ -659165,6 +659181,7 @@
       executable: BDS.exe
       type: option2
 3558670:
+  state: outdated
   nameLocalized:
     japanese: トゥームレイダー：レガシー・オブ・アトランティス
     koreana: "툼 레이더: 레거시 오브 아틀란티스"
@@ -662205,6 +662222,7 @@
       executable: retroracing_2.exe
       type: default
 3741860:
+  state: outdated
   cloud:
     saves:
       - path: Vital Shell
