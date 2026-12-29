@@ -27019,6 +27019,7 @@
 * [Teacup](https://www.pcgamingwiki.com/wiki/?curid=171681)
 * [Team A.R.G. Anthology](https://www.pcgamingwiki.com/wiki/?curid=102551)
 * [Team Buddies](https://www.pcgamingwiki.com/wiki/?curid=224295)
+* [Team Buddies Online](https://www.pcgamingwiki.com/wiki/?curid=224501)
 * [Team Fortress](https://www.pcgamingwiki.com/wiki/?curid=6576)
 * [Team Four Star RPG](https://www.pcgamingwiki.com/wiki/?curid=74960)
 * [Team Hot Wheels: Baja](https://www.pcgamingwiki.com/wiki/?curid=211390)

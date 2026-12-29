@@ -49613,8 +49613,6 @@ Arma Tactics:
         - save
       when:
         - os: linux
-  gog:
-    id: 1207658661
   id:
     lutris: arma-cold-war-assault
     steamExtra:
@@ -146601,6 +146599,8 @@ Colin McRae Rally (2014):
         - save
       when:
         - os: mac
+  id:
+    lutris: colin-mcrae-rally
   installDir:
     Colin McRae Rally: {}
   launch:
@@ -521736,6 +521736,8 @@ Operation Desert Road:
         - config
       when:
         - os: windows
+  id:
+    lutris: operation-flashpoint-red-river
   installDir:
     Operation Flashpoint Red River: {}
   launch:
@@ -704838,6 +704840,11 @@ Sulfur:
         - save
       when:
         - os: windows
+    "<home>/AppData/LocalLow/Perfect Random/Sulfur/*.sss":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: sulfur
     steamExtra:
@@ -776798,14 +776805,11 @@ The Survey:
   steam:
     id: 718530
 The Survivalists:
-  cloud:
-    steam: true
   files:
-    "<home>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists":
-      tags:
-        - save
+    "<home>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists/**/*.sav":
       when:
         - os: windows
+          store: steam
   installDir:
     The Survivalists: {}
   steam:

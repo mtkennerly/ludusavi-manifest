@@ -16049,7 +16049,6 @@ Arma Tactics:
 "Arma: Cold War Assault":
   cloud:
     gog: true
-  gog: 1207658661
   lutris: arma-cold-war-assault
   pageId: 5532
   steam: 65790
@@ -47679,6 +47678,7 @@ Colin McRae Rally:
 Colin McRae Rally (2014):
   cloud:
     steam: true
+  lutris: colin-mcrae-rally
   pageId: 18733
   steam: 287340
   templates:
@@ -171498,6 +171498,7 @@ Operation Desert Road:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\My Games\\OFDR\\hardwaresettings\\}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\My Games\\OFDR\\Profiles\\}}"
 "Operation Flashpoint: Red River":
+  lutris: operation-flashpoint-red-river
   pageId: 11846
   steam: 44340
   templates:
@@ -231518,7 +231519,7 @@ Sulfur:
     - 4268010
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Perfect Random\\Sulfur\\PlayerSetting_*}}"
-    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Perfect Random\\Sulfur\\*.es3}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Perfect Random\\Sulfur\\*.es3|{{p|userprofile\\appdata\\locallow}}\\Perfect Random\\Sulfur\\*.sss}}"
 Sullen:
   pageId: 55183
   steam: 547210
@@ -239218,6 +239219,8 @@ Team Buddies:
     steam: true
   pageId: 224295
   steam: 3521810
+Team Buddies Online:
+  pageId: 224501
 Team Fortress:
   lutris: team-fortress
   pageId: 6576
@@ -254965,12 +254968,9 @@ The Survey:
   pageId: 74465
   steam: 718530
 The Survivalists:
-  cloud:
-    steam: true
+  malformed: true
   pageId: 157229
   steam: 897450
-  templates:
-    - "{{Game data/saves|Windows|{{p|userprofile\\AppData\\LocalLow}}\\Team17 Digital Ltd_\\The Survivalists\\}}"
 The Survivor:
   pageId: 182485
   steam: 1139000

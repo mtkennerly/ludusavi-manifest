@@ -4507,6 +4507,7 @@
       description: Single Player
       executable: COD_MW2_SP.app
 10220:
+  state: outdated
   installDir: Postal III
   launch:
     - description: Launch Postal III
@@ -4535,14 +4536,17 @@
   launch:
     - executable: Game.exe
 10240:
+  state: outdated
   installDir: Stroke of Fate - Operation Valkyrie
   launch:
     - executable: game.exe
 10250:
+  state: outdated
   installDir: PT Boats Knights of the Sea
   launch:
     - executable: PT-Boats.exe
 10260:
+  state: outdated
   installDir: PT Boats South Gambit
   launch:
     - executable: PTBoatsSG.exe
@@ -4744,6 +4748,7 @@
     - executable: "bin\\jericho.exe"
       workingdir: Bin
 11440:
+  state: outdated
   installDir: DiRT
   launch:
     - executable: dirt.exe
@@ -5165,6 +5170,7 @@
       executable: "./overlord2-config"
       type: config
 12830:
+  state: outdated
   installDir: Operation Flashpoint Dragon Rising
   launch:
     - executable: OFDR.exe
@@ -8623,6 +8629,7 @@
       description: Elizabeth Find Season 2
       executable: Elizabeth Find Season 2.app
 33900:
+  state: outdated
   installDir: Arma 2
   launch:
     - executable: arma2.exe
@@ -10835,6 +10842,7 @@
   launch:
     - executable: dirt3.exe
 44340:
+  state: outdated
   installDir: Operation Flashpoint Red River
   launch:
     - executable: RedRiverLauncher.exe
@@ -13393,6 +13401,7 @@
   launch:
     - executable: carrier.exe
 65790:
+  state: outdated
   installDir: ARMA Cold War Assault
   launch:
     - config:
@@ -23330,6 +23339,7 @@
         oslist: windows
       executable: CutTheRopeApp.exe
 223330:
+  state: outdated
   cloud:
     saves:
       - path: SAVE
@@ -51629,6 +51639,7 @@
     schinese: 梦幻遥控车(Re-Volt)
     tchinese: 夢幻遙控車(Re-Volt)
 287340:
+  state: outdated
   cloud:
     saves:
       - path: /Cmr.app/Contents/Saves/
@@ -107849,11 +107860,13 @@
       description: Launch
       executable: Basaltic.exe
 372560:
+  state: outdated
   installDir: Tanita a plasticine dream
   launch:
     - description: Launch
       executable: Tanita.exe
 372570:
+  state: outdated
   installDir: A Stroke of Fate Operation Bunker
   launch:
     - description: Launch
@@ -119932,6 +119945,7 @@
       description: Launch
       executable: FarmFrenzyMegaPack.exe
 391030:
+  state: outdated
   installDir: Hard to Be a God
   launch:
     - description: Launch
@@ -133936,6 +133950,7 @@
       executable: TY
       type: none
 411970:
+  state: outdated
   installDir: TY the Tasmanian Tiger 2
   launch:
     - config:
@@ -173834,6 +173849,7 @@
       executable: hms.x86
       type: default
 488790:
+  state: outdated
   installDir: South Park The Fractured But Whole
   launch:
     - arguments: "-uplay_steam_mode"
@@ -181560,6 +181576,7 @@
     - executable: SierraLauncher.exe
       type: none
 501990:
+  state: outdated
   installDir: Phantasmagoria
   launch:
     - executable: SierraLauncher.exe
@@ -322379,6 +322396,7 @@
       executable: Alien Invaders from the Planet Plorth.exe
       type: none
 764670:
+  state: outdated
   installDir: Sea Dogs
   launch:
     - executable: ENGINE.exe
@@ -348840,6 +348858,7 @@
       executable: AngelShooter.exe
       type: none
 817460:
+  state: outdated
   installDir: Sea Dogs Caribbean Tales
   launch:
     - executable: ENGINE.exe
@@ -389264,6 +389283,7 @@
     schinese: 列维坦
     tchinese: 列維坦
 897450:
+  state: outdated
   cloud:
     saves:
       - path: Team17 Digital Ltd_/The Survivalists
@@ -492681,6 +492701,7 @@
       executable: WHOISAWESOME.exe
       type: default
 1123050:
+  state: outdated
   cloud:
     saves:
       - path: Clover Bite/GRIME/Save Files
@@ -573473,6 +573494,7 @@
   launch:
     - executable: Planet of Lana.exe
 1608290:
+  state: outdated
   installDir: GNOSIA
   launch:
     - executable: Gnosia.exe
@@ -610441,6 +610463,7 @@
     - executable: Hollowbody.exe
       type: default
 2124120:
+  state: outdated
   cloud:
     saves:
       - path: Perfect Random/Sulfur/
@@ -624628,6 +624651,7 @@
       executable: SteamWorld Heist 2.exe
       type: default
 2396980:
+  state: outdated
   cloud:
     saves:
       - path: "typemoon/fsn2/data/user/steam/{64BitSteamID}"
@@ -626105,6 +626129,7 @@
       executable: "Schrott-win-steam-EA\\Schrott.exe"
       type: default
 2427410:
+  state: outdated
   cloud:
     saves:
       - path: STALKER Shadow of Chornobyl - EE/STEAM/savedgames
@@ -626147,6 +626172,7 @@
     schinese: 《潜行者：晴空》增强版
     tchinese: 《浩劫殺陣：晴空染血》強化版
 2427430:
+  state: outdated
   cloud:
     saves:
       - path: STALKER Call of Prypiat - EE/STEAM/savedgames
@@ -631703,6 +631729,7 @@
       type: default
 2528410: {}
 2529790:
+  state: outdated
   cloud:
     saves:
       - path: "Clover Bite\\GRIME II\\Save Files"
@@ -647191,6 +647218,7 @@
     koreana: "데들리 데이즈: 로드트립"
     schinese: 死亡日：狂杀末路
 3026730:
+  state: outdated
   cloud:
     saves:
       - path: Tamer/Saved/SaveGames
@@ -648870,6 +648898,7 @@
     turkish: "Ultima™ VI: The False Prophet"
     ukrainian: "Ultima™ VI: The False Prophet"
 3067540:
+  state: outdated
   cloud:
     saves:
       - path: Ultima VII - The Black Gate
@@ -668619,6 +668648,7 @@
         oslist: macos
       executable: Greedy Greedy Gnomes.app
 4356430:
+  state: outdated
   installDir: NBA 2K27
   launch:
     - arguments: "-anticheat_settings=QASettings.json"

@@ -33,6 +33,7 @@
 * [Scooby Doo! & Looney Tunes Cartoon Universe: Adventure](https://www.pcgamingwiki.com/wiki/?curid=49919)
 * [Shift 2 Unleashed](https://www.pcgamingwiki.com/wiki/?curid=5949)
 * [Silent Hunter II](https://www.pcgamingwiki.com/wiki/?curid=21224)
+* [The Survivalists](https://www.pcgamingwiki.com/wiki/?curid=157229)
 * [Tom Clancy's Rainbow Six 3: Raven Shield](https://www.pcgamingwiki.com/wiki/?curid=6307)
 * [Toy Story 2: Buzz Lightyear to the Rescue](https://www.pcgamingwiki.com/wiki/?curid=8328)
 * [Valor MMO](https://www.pcgamingwiki.com/wiki/?curid=223863)
