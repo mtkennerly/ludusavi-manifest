@@ -161625,7 +161625,7 @@ Creature Lab:
     id: 356450
 Creature Shock:
   id:
-    lutris: "https://lutris.net/games/creature-shock-special-edition/"
+    lutris: creature-shock-special-edition
 Creature in the Well:
   cloud:
     epic: true
@@ -574681,6 +574681,8 @@ Quantum Break:
           store: steam
   id:
     lutris: quantum-break
+    steamExtra:
+      - 514800
   installDir:
     QuantumBreak: {}
   launch:
@@ -586600,7 +586602,13 @@ Ready or Not:
     steamExtra:
       - 840820
       - 888330
+      - 1844910
       - 3015760
+      - 3089910
+      - 3174120
+      - 4224910
+      - 5326990
+      - 5354180
   installDir:
     Ready Or Not: {}
   steam:
@@ -704457,6 +704465,8 @@ Sudoku by Nestor Yavorskyy:
   steam:
     id: 1031560
 Sudokuball Detective:
+  id:
+    lutris: sudokuball-detective
   installDir:
     Sudokuball Detective: {}
   launch:
@@ -803064,6 +803074,16 @@ Trail Out:
         - os: windows
   gog:
     id: 1550416794
+  id:
+    steamExtra:
+      - 1905650
+      - 2444780
+      - 2444781
+      - 2444782
+      - 2444783
+      - 2444784
+      - 2444785
+      - 2444786
   installDir:
     TRAIL OUT: {}
   steam:
@@ -830255,6 +830275,17 @@ Vampire Hunters:
 Vampire Party:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/DefaultCompany/WorkshopTools":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/poncle/Vampire Party":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     lutris: vampire-party
   steam:
@@ -839570,6 +839601,7 @@ Volvox:
   files:
     "<winLocalAppData>/Volvys_Adventure_6/default":
       tags:
+        - config
         - save
       when:
         - os: windows

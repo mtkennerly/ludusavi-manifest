@@ -4888,6 +4888,7 @@
     - executable: winenv/winenv.exe
       workingdir: winenv
 12200:
+  state: outdated
   installDir: Bully Scholarship Edition
   launch:
     - executable: Bully.exe
@@ -6522,6 +6523,7 @@
     - description: Rugby Challenge Settings Editor
       executable: "tools\\RugbyChallengeSettingsEditor.exe"
 20900:
+  state: outdated
   cloud:
     saves:
       - path: The Witcher/saves/
@@ -7399,6 +7401,7 @@
       executable: Overgrowth.bin.x86
       type: none
 25010:
+  state: outdated
   installDir: Lugaru HD
   launch:
     - config:
@@ -44989,6 +44992,7 @@
       description: Launch
       executable: subrosa.x64
 272270:
+  state: outdated
   cloud:
     saves:
       - path: InXile Entertainment/Torment/Saves
@@ -52444,6 +52448,7 @@
     japanese: オリオンの神話：力の書
     spanish: "Mitos de Orión: Libros del Poder"
 288690:
+  state: outdated
   installDir: Sudokuball Detective
   launch:
     - config:
@@ -65026,6 +65031,7 @@
       description: Launch
       executable: SpiritRun.exe
 311560:
+  state: outdated
   installDir: "Assassin's Creed Rogue"
   launch:
     - arguments: "-uplay_steam_mode"
@@ -74485,6 +74491,7 @@
       executable: "dosbox_linux\\launch_smcolonization_config.sh"
       workingdir: "dosbox_linux\\"
 327410:
+  state: outdated
   cloud:
     saves:
       - path: freebirdgames/abirdstory
@@ -81367,6 +81374,7 @@
       executable: PaintTheTownRed.app/Contents/MacOS/PaintTheTownRed
       type: default
 337340:
+  state: outdated
   cloud:
     saves:
       - path: freebirdgames/findingparadise
@@ -87535,6 +87543,7 @@
       description: Launch
       executable: TheGraveDigger.x86_64
 345350:
+  state: outdated
   installDir: LIGHTNING RETURNS FINAL FANTASY XIII
   launch:
     - config:
@@ -92460,6 +92469,7 @@
       executable: The Descendant.app
       type: default
 351970:
+  state: outdated
   installDir: Tales of Zestiria
   launch:
     - description: Launch
@@ -100049,6 +100059,7 @@
       description: Launch
       executable: sylvio_mac.app
 362890:
+  state: outdated
   cloud:
     saves:
       - path: /bms/save
@@ -146496,6 +146507,7 @@
       executable: bin64_macos/Aerofly FS 2.app
       type: default
 434050:
+  state: outdated
   installDir: Duke Nukem 3D Twentieth Anniversary World Tour
   launch:
     - config:
@@ -169322,6 +169334,7 @@
       executable: mahjonghuntress.x86
       type: config
 474960:
+  state: outdated
   cloud:
     saves:
       - path: "QuantumBreak/{Steam3AccountID}/savegames"
@@ -358551,6 +358564,7 @@
       executable: May.app
       type: none
 838350:
+  state: outdated
   installDir: The Scroll Of Taiwu
   launch:
     - config:
@@ -407592,6 +407606,7 @@
     - executable: game.exe
       type: none
 937940:
+  state: outdated
   installDir: Sea Dogs City of Abandoned Ships
   launch:
     - executable: START.exe
@@ -443076,6 +443091,7 @@
       executable: Arch Drift.exe
       type: default
 1016920:
+  state: outdated
   cloud:
     saves:
       - path: Daedalic Entertainment GmbH/Unrailed/GameState/AllPlayers/SaveGames
@@ -448876,6 +448892,7 @@
       executable: AmaranthineVoyage_TheOrbOfPurity_CE.exe
       type: default
 1030210:
+  state: outdated
   cloud:
     saves:
       - path: Frontiers/Saved/SaveGames
@@ -495159,6 +495176,7 @@
       executable: NASCARHeat4.exe
       type: none
 1128000:
+  state: outdated
   cloud:
     saves:
       - path: Save
@@ -502416,6 +502434,7 @@
       executable: Warhammer.app
       type: default
 1144200:
+  state: outdated
   cloud:
     saves:
       - path: ReadyOrNot/Saved/SaveGames
@@ -512008,6 +512027,7 @@
       executable: WarpDrive.app/Contents/MacOS/WarpDrive
       type: default
 1163550:
+  state: outdated
   cloud:
     saves:
       - path: "Captain Tsubasa Rise of New Champions/Savedata/{64BitSteamID}/"
@@ -549244,6 +549264,7 @@
     - executable: call_to_arms_pe.exe
       type: default
 1343240:
+  state: outdated
   cloud:
     saves:
       - path: "PlagueProject/Saved/SaveGames/{Steam3AccountID}/"
@@ -573502,6 +573523,7 @@
       executable: FireG.exe
       type: none
 1608640:
+  state: outdated
   cloud:
     saves:
       - path: OTXO_Release
@@ -577807,6 +577829,7 @@
         oslist: windows
       executable: Replaced.exe
 1664220:
+  state: outdated
   cloud:
     saves:
       - path: TrailOut/Saved/SaveGames
@@ -579267,6 +579290,7 @@
     - executable: Impact Point.exe
       type: default
 1680880:
+  state: outdated
   installDir: FORSPOKEN
   launch:
     - config:
@@ -587944,6 +587968,7 @@
         oslist: windows
       executable: Daydream_Mosaics_2.exe
 1799840:
+  state: outdated
   cloud:
     saves:
       - path: "QueensDomain/Saved/SaveGames/{64BitSteamID}"
@@ -625444,7 +625469,8 @@
 2411680:
   nameLocalized:
     schinese: " 喋血复仇2"
-2411790: {}
+2411790:
+  state: outdated
 2412960:
   cloud:
     saves:
@@ -640934,6 +640960,7 @@
   nameLocalized:
     schinese: 艾特尔：神祇之路
 2806050:
+  state: outdated
   installDir: Halo Campaign Evolved
   launch:
     - executable: Meteorite/Binaries/Win64/HaloCampaignEvolved.exe
@@ -647705,6 +647732,7 @@
       executable: Keeper.exe
       type: option1
 3043940:
+  state: outdated
   cloud:
     saves:
       - path: "CrocRemaster/SaveData/{64BitSteamID}"
@@ -660434,6 +660462,7 @@
     schinese: 自动售货机模拟器
     tchinese: 自動售貨機模擬器
 3622860:
+  state: outdated
   nameLocalized:
     japanese: ファントム・ラポール -Intermezzo-
     schinese: 幽航迷恋 -Intermezzo-
@@ -669449,6 +669478,7 @@
         oslist: linux
       executable: MyBeautifulFaraway.x86_64
 4523120:
+  state: outdated
   cloud:
     saves:
       - path: Volvys_Adventure_6/default

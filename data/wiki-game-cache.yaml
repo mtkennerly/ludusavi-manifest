@@ -52573,7 +52573,7 @@ Creature Lab:
     - "{{Game data/config|Linux|{{p|linuxhome}}/.config/unity3d/Sekai Project/Creature Romances ~Kokonoe Kokoro~/}}"
     - "{{Game data/saves|Windows|{{p|game}}\\save\\}}"
 Creature Shock:
-  lutris: "https://lutris.net/games/creature-shock-special-edition/"
+  lutris: creature-shock-special-edition
   pageId: 201407
 Creature in the Well:
   cloud:
@@ -188763,6 +188763,8 @@ Quantum Break:
   lutris: quantum-break
   pageId: 31276
   steam: 474960
+  steamSide:
+    - 514800
   templates:
     - "{{Game data/config|Microsoft Store|{{p|localappdata}}\\Packages\\Microsoft.QuantumBreak_8wekyb3d8bbwe\\LocalState\\renderer.ini}}"
     - "{{Game data/config|Steam|{{p|localappdata}}\\QuantumBreak\\renderer.ini}}"
@@ -192671,7 +192673,13 @@ Ready or Not:
   steamSide:
     - 840820
     - 888330
+    - 1844910
     - 3015760
+    - 3089910
+    - 3174120
+    - 4224910
+    - 5326990
+    - 5354180
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}\\ReadyOrNot\\Saved\\Config\\Windows}}"
     - "{{Game data/config|Microsoft Store|{{P|localappdata}}\\ReadyOrNot\\Saved\\Config\\WinGDK}}"
@@ -231360,6 +231368,7 @@ Sudoku by Nestor Yavorskyy:
   pageId: 129795
   steam: 1031560
 Sudokuball Detective:
+  lutris: sudokuball-detective
   pageId: 50278
   steam: 288690
 Sudokube:
@@ -263739,6 +263748,15 @@ Trail Out:
   renamedFrom:
     - TRAIL OUT
   steam: 1664220
+  steamSide:
+    - 1905650
+    - 2444780
+    - 2444781
+    - 2444782
+    - 2444783
+    - 2444784
+    - 2444785
+    - 2444786
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\TrailOut\\Saved\\Config\\WindowsNoEditor\\}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\TrailOut\\Saved\\SaveGames\\}}"
@@ -273523,6 +273541,9 @@ Vampire Party:
   lutris: vampire-party
   pageId: 224305
   steam: 5711280
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\poncle\\Vampire Party}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\DefaultCompany\\WorkshopTools}}"
 "Vampire Slave 1: A Yaoi Visual Novel":
   pageId: 179000
   steam: 1658830
@@ -274663,6 +274684,8 @@ Vertiginous Golf:
     - "{{Game data/config|OS X|{{p|osxhome}}/Library/Preferences/unity.Kinelco _ Lone Elk.Vertiginous Golf.plist}}"
     - "{{Game data/saves|Windows|{{p|hkcu}}\\SOFTWARE\\Kinelco & Lone Elk\\Vertiginous Golf}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Preferences/unity.Kinelco _ Lone Elk.Vertiginous Golf.plist}}"
+Vertigo (2009):
+  pageId: 224489
 Vertigo (2016):
   pageId: 37086
   steam: 465430
@@ -276605,6 +276628,7 @@ Volvox:
   pageId: 219823
   steam: 4523120
   templates:
+    - "{{Game data/config|Windows|{{P|localappdata}}\\Volvys_Adventure_6\\default\\}}"
     - "{{Game data/saves|Windows|{{P|localappdata}}\\Volvys_Adventure_6\\default\\}}"
 Vomitoreum:
   cloud:
