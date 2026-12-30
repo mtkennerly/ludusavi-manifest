@@ -2749,6 +2749,7 @@
   launch:
     - executable: "GameData\\System\\SWRepublicCommando.exe"
 6010:
+  state: outdated
   cloud:
     saves:
       - path: LucasArts/Indiana Jones and the Fate of Atlantis
@@ -3030,6 +3031,7 @@
       executable: "mod_tools\\mod_tools.exe"
       type: none
 6510:
+  state: outdated
   installDir: lost planet extreme condition
   launch:
     - executable: LostPlanetDX9.exe
@@ -4856,6 +4858,7 @@
         oslist: macos
       executable: Grand Theft Auto3.app
 12110:
+  state: outdated
   installDir: Grand Theft Auto Vice City
   launch:
     - executable: gta-vc.exe
@@ -14783,6 +14786,7 @@
   launch:
     - executable: DotP_D13.exe
 98100:
+  state: outdated
   installDir: TRAUMA
   launch:
     - config:
@@ -23522,6 +23526,7 @@
       description: Launch OS X
       executable: F1 2013.app
 223710:
+  state: outdated
   installDir: Cry of Fear
   launch:
     - description: Launch with Console
@@ -116418,6 +116423,7 @@
       description: Launch
       executable: sta2.exe
 385370:
+  state: outdated
   installDir: Radiator 2
   launch:
     - config:
@@ -146731,6 +146737,7 @@
       executable: FolliaDearFather.exe
       type: default
 434210:
+  state: outdated
   installDir: "It's Spring Again"
   launch:
     - config:
@@ -149815,6 +149822,7 @@
     - executable: game.exe
       type: none
 439260:
+  state: outdated
   installDir: BUTTS
   launch:
     - config:
@@ -156437,6 +156445,7 @@
       executable: AssaultOnArnhem.app
       type: none
 450390:
+  state: outdated
   installDir: The Lab
   launch:
     - arguments: "-popupwindow"
@@ -205143,6 +205152,7 @@
       executable: DriftWatch.exe
       type: vr
 544810:
+  state: outdated
   installDir: KARDS
   launch:
     - arguments: "-dx11"
@@ -424085,6 +424095,7 @@
       executable: Biluo.app
       type: default
 973580:
+  state: outdated
   installDir: Sniper Ghost Warrior Contracts
   launch:
     - executable: "win_x64\\SGWContracts.exe"
@@ -446553,6 +446564,7 @@
       executable: Fighters Legacy.exe
       type: none
 1024650:
+  state: outdated
   installDir: Port Royale 4
   launch:
     - config:
@@ -466797,6 +466809,7 @@
       executable: ThirdPersonArchery.exe
       type: default
 1066890:
+  state: outdated
   installDir: Automobilista 2
   launch:
     - arguments: "-novr"
@@ -502842,6 +502855,7 @@
       executable: Break Arcade Games Out.exe
       type: default
 1145030:
+  state: outdated
   cloud:
     saves:
       - path: minori/ef - the latter tale.(AA)
@@ -509521,6 +509535,7 @@
       executable: Voxel Scavenger.exe
       type: default
 1157920:
+  state: outdated
   installDir: Beach Body Bros
   launch:
     - config:
@@ -539003,6 +539018,7 @@
       type: default
 1260940: {}
 1261520:
+  state: outdated
   cloud:
     saves:
       - path: _Save
@@ -541599,6 +541615,7 @@
       executable: Interstate Drifter 2000.exe
       type: default
 1281040:
+  state: outdated
   cloud:
     saves:
       - path: "DefaultCompany/Babysteps/{64BitSteamID}/save/"
@@ -548673,6 +548690,7 @@
     koreana: 가디언 크로니클
     tchinese: 塔塔守護者
 1338770:
+  state: outdated
   installDir: Sniper Ghost Warrior Contracts 2
   launch:
     - executable: "win_x64\\SGWContracts2.exe"
@@ -550486,6 +550504,7 @@
     japanese: 小さな世界
     schinese: 3D找茬
 1355090:
+  state: outdated
   cloud:
     saves:
       - path: Railgrade/Saved/SaveGames
@@ -593578,6 +593597,7 @@
         oslist: windows
       executable: MalnaZidos.exe
 1887840:
+  state: outdated
   cloud:
     saves:
       - path: "Aggro Crab\\AnotherCrabsTreasure"
@@ -619477,6 +619497,7 @@
     schinese: "空战奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)"
     tchinese: "空戰奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)"
 2288350:
+  state: outdated
   cloud:
     saves:
       - path: "SEGA/Raidou TMOTSA/Steam/{Steam3AccountID}"
@@ -630570,6 +630591,7 @@
   launch:
     - executable: RaccoonCh1.exe
 2506100:
+  state: outdated
   cloud:
     saves:
       - path: Shadows of the Afterland_full
@@ -642250,6 +642272,7 @@
     tchinese: 破碎怪談：惡意關注
 2846770: {}
 2847780:
+  state: outdated
   cloud:
     saves:
       - path: "Sunnyside Games/Nocturnal 2/Steam/{64BitSteamID}/"
@@ -669299,6 +669322,7 @@
       executable: Idols Of Ash.app
       type: default
 4452700:
+  state: outdated
   cloud:
     saves:
       - path: RedOctane Games/Stage Tour/release/save
@@ -669321,6 +669345,8 @@
         osarch: "64"
         oslist: linux
       executable: StageTour
+4454130:
+  state: outdated
 4457050: {}
 4459850:
   cloud:

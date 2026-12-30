@@ -24988,6 +24988,8 @@ Beach Ball Valley:
 Beach Body Bros:
   pageId: 149478
   steam: 1157920
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Gentle Manhands\\Beach Body Bros\\}}"
 Beach Bounce:
   cloud:
     steam: true
@@ -37001,6 +37003,8 @@ Button Tales:
 "Butts: The VR Experience":
   pageId: 44694
   steam: 439260
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Tyler Hurd\\BUTTS\\}}"
 Buy Low Sell High:
   pageId: 112488
   steam: 934220
@@ -60797,7 +60801,7 @@ Deadlock:
   pageId: 197042
   steam: 1422450
   templates:
-    - "{{Game data/config|Steam|{{p|game}}\\game\\citadel\\cfg}}"
+    - "{{Game data/config|Steam|{{p|game}}\\game\\citadel\\cfg\\|{{p|Steam}}\\userdata\\{{p|uid}}\\1422450\\remote\\}}"
 Deadlock (2016):
   pageId: 41603
   renamedFrom:
@@ -123815,6 +123819,7 @@ Intrusion 2:
   steamSide:
     - 217470
   templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\intrusion2\\}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/intrusion2/}}"
     - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/214970/remote/}}"
 Intrusion Protocol:
@@ -125099,6 +125104,8 @@ It comes from hell:
   steam: 434210
   steamSide:
     - 434400
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\BabaYaga\\It's Spring Again\\}}"
 "It's Too Rainy Day":
   pageId: 130100
   steam: 1042470
@@ -129043,6 +129050,8 @@ Kardboard Kings:
 Kards:
   pageId: 134916
   steam: 544810
+  templates:
+    - "{{Game data/config|Windows|{{P|localappdata}}\\kards\\Saved\\Config\\Windows\\GameUserSettings.ini\n|{{P|localappdata}}\\kards\\Saved\\SaveGames\\}}"
 Kare wa Kanojo:
   pageId: 130219
   steam: 1024790
@@ -153669,7 +153678,7 @@ Minion Masters:
     - 1560570
     - 1645360
   templates:
-    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\BetaDwarf ApS\\Minion Masters\\}}"
+    - "{{Game data/config|Windows|{{P|hkcu}}\\Software\\BetaDwarf ApS\\Minion Masters\\\n|{{p|game}}\\muted.txt}}"
     - "{{Game data/config|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\usersetup_v1}}"
     - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\profile_v1|{{P|steam}}\\userdata\\{{P|uid}}\\489520\\remote\\deckSavings}}"
 Minions Battle:
@@ -183380,9 +183389,15 @@ Port Royale 4:
     steam: true
   gog: 1782765325
   gogSide:
+    - 1350128401
+    - 1729389276
     - 2106346549
+    - 2116299456
   pageId: 145481
   steam: 1024650
+  steamSide:
+    - 1287820
+    - 1521130
 "Port Royale: Gold, Power and Pirates":
   gog: 1207658791
   pageId: 21541
@@ -190572,6 +190587,11 @@ Radiation Island:
 Radiator 2:
   pageId: 33506
   steam: 385370
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Robert Yang\\Radiator 2: Anniversary Edition\\}}"
+Radiator Forever:
+  pageId: 224519
+  steam: 385370
 Radical Dungeon Sweeper:
   pageId: 81492
   steam: 761170
@@ -191063,6 +191083,7 @@ Railgrade:
     gog: true
     steam: true
   gog: 1561070414
+  lutris: railgrade
   pageId: 172531
   steam: 1355090
   templates:
@@ -235544,6 +235565,11 @@ Swollen to Bursting Until I Am Disappearing On Purpose:
 Swoon! Earth Escape:
   pageId: 187594
   steam: 1673460
+"Sword & Fairy: The Twin Blades":
+  cloud:
+    steam: true
+  pageId: 224518
+  steam: 4454130
 "Sword 'N' Board":
   pageId: 44766
   steam: 425230
@@ -248665,7 +248691,7 @@ The Lab:
   pageId: 37100
   steam: 450390
   templates:
-    - "{{Game data/config|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Valve\\TheLab\\PlayerData.txt}}"
+    - "{{Game data/config|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Valve\\TheLab\\PlayerData.txt\n|{{p|hkcu}}\\Software\\Valve\\TheLab\\\n|{{p|hkcu}}\\Software\\Valve\\Secret Shop\\}}"
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Valve\\TheLab\\PlayerData.txt}}"
 The Labyrinth:
   pageId: 63751

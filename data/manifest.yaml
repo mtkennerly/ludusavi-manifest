@@ -76418,6 +76418,10 @@ Beach Ball Valley:
 Beach Body Bros:
   installDir:
     Beach Body Bros: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Gentle Manhands/Beach Body Bros:
+      tags:
+        - config
   steam:
     id: 1157920
 Beach Bounce:
@@ -113157,6 +113161,10 @@ Button Tales:
 "Butts: The VR Experience":
   installDir:
     BUTTS: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Tyler Hurd/BUTTS:
+      tags:
+        - config
   steam:
     id: 439260
 Buy Low Sell High:
@@ -186454,6 +186462,11 @@ Deadlock:
     steam: true
   files:
     "<base>/game/citadel/cfg":
+      tags:
+        - config
+      when:
+        - store: steam
+    "<root>/userdata/<storeUserId>/1422450/remote":
       tags:
         - config
       when:
@@ -378343,6 +378356,11 @@ Intrusion 2:
         - save
       when:
         - store: steam
+    "<winDocuments>/intrusion2":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: intrusion-2
     steamExtra:
@@ -382373,6 +382391,10 @@ It comes from hell:
           - bit: 64
             os: linux
             store: steam
+  registry:
+    "HKEY_CURRENT_USER/Software/BabaYaga/It's Spring Again":
+      tags:
+        - config
   steam:
     id: 434210
 "It's Too Rainy Day":
@@ -393935,6 +393957,17 @@ Kardboard Kings:
   steam:
     id: 1298480
 Kards:
+  files:
+    "<winLocalAppData>/kards/Saved/Config/Windows/GameUserSettings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/kards/Saved/SaveGames":
+      tags:
+        - config
+      when:
+        - os: windows
   installDir:
     KARDS: {}
   launch:
@@ -468279,6 +468312,11 @@ Minion Masters:
   cloud:
     steam: true
   files:
+    "<base>/muted.txt":
+      tags:
+        - config
+      when:
+        - os: windows
     "<root>/userdata/<storeUserId>/489520/remote/deckSavings":
       tags:
         - save
@@ -557593,7 +557631,13 @@ Port Royale 4:
     id: 1782765325
   id:
     gogExtra:
+      - 1350128401
+      - 1729389276
       - 2106346549
+      - 2116299456
+    steamExtra:
+      - 1287820
+      - 1521130
   installDir:
     Port Royale 4: {}
   launch:
@@ -580353,6 +580397,29 @@ Radiator 2:
       - when:
           - os: windows
             store: steam
+  registry:
+    "HKEY_CURRENT_USER/Software/Robert Yang/Radiator 2: Anniversary Edition":
+      tags:
+        - config
+  steam:
+    id: 385370
+Radiator Forever:
+  installDir:
+    Radiator 2: {}
+  launch:
+    "<base>/radiator2_steam_linux.x64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/radiator2_steam_mac-osx.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/radiator2_steam_windows.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 385370
 Radical Dungeon Sweeper:
@@ -581855,6 +581922,8 @@ Railgrade:
         - os: windows
   gog:
     id: 1561070414
+  id:
+    lutris: railgrade
   installDir:
     Railgrade: {}
   launch:
@@ -717717,6 +717786,11 @@ Swoon! Earth Escape:
             store: steam
   steam:
     id: 1673460
+"Sword & Fairy: The Twin Blades":
+  cloud:
+    steam: true
+  steam:
+    id: 4454130
 "Sword 'N' Board":
   installDir:
     Sword N Board: {}
@@ -758017,6 +758091,13 @@ The Lab:
         - os: windows
   installDir:
     The Lab: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Secret Shop:
+      tags:
+        - config
+    HKEY_CURRENT_USER/Software/Valve/TheLab:
+      tags:
+        - config
   steam:
     id: 450390
 The Labyrinth:
