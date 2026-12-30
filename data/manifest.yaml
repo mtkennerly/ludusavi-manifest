@@ -38605,6 +38605,9 @@ Ananias Roguelike:
             store: steam
   steam:
     id: 372080
+Ananta:
+  steam:
+    id: 4814120
 Anarchy Arcade:
   cloud:
     steam: true
@@ -72313,15 +72316,6 @@ Batla:
       - 35020
       - 35060
       - 35140
-  installDir:
-    Batman Arkham Asylum: {}
-  launch:
-    "<base>/Binaries/BmLauncher.exe":
-      - when:
-          - store: steam
-        workingDir: "<base>/Binaries"
-  steam:
-    id: 35010
 "Batman: Arkham City":
   cloud:
     gog: true
@@ -154321,6 +154315,9 @@ Control:
     id: 2049187585
   id:
     lutris: control
+    steamExtra:
+      - 1538740
+      - 1538741
   installDir:
     Control: {}
   launch:
@@ -190409,12 +190406,30 @@ Deck Hunter:
     id: 905490
 Deck of Ashes:
   cloud:
+    gog: true
     steam: true
   files:
     "<home>/AppData/LocalLow/AYGames/Deck Of Ashes/<storeUserId>/**/*.sav":
       when:
         - os: windows
           store: steam
+  gog:
+    id: 2002194845
+  id:
+    gogExtra:
+      - 1578607546
+      - 1581686018
+      - 1698407297
+      - 1800709708
+      - 2116243002
+    steamExtra:
+      - 1066120
+      - 1066121
+      - 1066122
+      - 1155280
+      - 1337470
+      - 1337490
+      - 1684600
   installDir:
     Deck of Ashes: {}
   launch:
@@ -222107,6 +222122,15 @@ Drive Switch Evade:
           - store: steam
   steam:
     id: 881980
+"Drive UP: Together":
+  cloud:
+    steam: true
+  id:
+    steamExtra:
+      - 4749350
+      - 5565140
+  steam:
+    id: 4058120
 Drive for Your Life:
   installDir:
     Drive for Your Life: {}
@@ -679596,6 +679620,8 @@ Sphoxie:
   steam:
     id: 486430
 Spice & Wolf VR:
+  id:
+    lutris: spice-and-wolf-vr
   installDir:
     Spice_and_Wolf_VR: {}
   steam:
@@ -679603,6 +679629,8 @@ Spice & Wolf VR:
 Spice & Wolf VR 2:
   cloud:
     steam: true
+  id:
+    lutris: spice-and-wolf-vr-2
   installDir:
     Spice&Wolf VR2: {}
   steam:
@@ -729242,6 +729270,13 @@ Tea Party Simulator 2015:
 Teacup:
   cloud:
     epic: true
+  files:
+    "<home>/AppData/LocalLow/Smarto Club/Teacup":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   id:
     steamExtra:
       - 1527570
@@ -761348,6 +761383,18 @@ The Legend of Viccess:
         - os: linux
 "The Legend of Zelda: Ocarina of Time (Ship of Harkinian/unofficial PC port)":
   alias: "The Legend of Zelda: Ocarina of Time (Ship of Harkinian)"
+"The Legend of Zelda: Twilight Princess (Courage Reborn)":
+  files:
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/saves":
+      tags:
+        - save
+      when:
+        - os: windows
 "The Legend of Zelda: Twilight Princess (Dusk)":
   alias: "The Legend of Zelda: Twilight Princess (Dusklight)"
 "The Legend of Zelda: Twilight Princess (Dusklight)":
@@ -846139,6 +846186,8 @@ Warhalla:
   steam:
     id: 1253190
 "Warhammer 40,000: Dark Heresy":
+  cloud:
+    steam: true
   gog:
     id: 1591170775
   id:

@@ -2224,6 +2224,7 @@
     - description: "Launch Silverfall: Earth Awakening Setup"
       executable: GameSetup.exe
 4500:
+  state: outdated
   cloud:
     saves:
       - path: _appdata_
@@ -11437,6 +11438,7 @@
   launch:
     - executable: Game.exe
 46490:
+  state: outdated
   installDir: Still life 2
   launch:
     - executable: SL2.exe
@@ -30013,6 +30015,7 @@
       executable: start
       type: default
 241930:
+  state: outdated
   installDir: ShadowOfMordor
   launch:
     - config:
@@ -41106,6 +41109,7 @@
       description: Launch
       executable: "Unix\\runner"
 264710:
+  state: outdated
   cloud:
     saves:
       - path: SNAppData/SavedGames
@@ -54799,6 +54803,7 @@
       executable: "Dev\\NMRiH2\\Binaries\\Win64\\NMRiH2.exe"
       workingdir: Dev
 292030:
+  state: outdated
   cloud:
     saves:
       - path: /The Witcher 3/gamesaves/
@@ -111023,6 +111028,7 @@
     - description: With Resolution Dialog
       executable: TacticalGenius.exe
 377160:
+  state: outdated
   cloud:
     saves:
       - path: /My Games/Fallout4/Saves
@@ -218229,6 +218235,7 @@
       executable: Mable_PC
       type: none
 568090:
+  state: outdated
   cloud:
     saves:
       - path: Waygetter Electronics/Tattletail
@@ -228586,6 +228593,7 @@
       executable: PROTOThYPE_64.exe
       type: default
 587100:
+  state: outdated
   cloud:
     saves:
       - path: savedata
@@ -442965,6 +442973,7 @@
       executable: Save Koch
       type: default
 1016730:
+  state: outdated
   cloud:
     saves:
       - path: "AYGames/Deck Of Ashes/{64BitSteamID}"
@@ -466416,6 +466425,7 @@
       executable: "Werewolf Standalone\\Werewolf Standalone.exe"
       type: none
 1065970:
+  state: outdated
   installDir: Spice_and_Wolf_VR
   launch:
     - config:
@@ -549995,6 +550005,7 @@
     schinese: 精灵与橡木之歌 Oaken
     tchinese: 精灵与橡木之歌 Oaken
 1348700:
+  state: outdated
   installDir: Spice&Wolf VR2
   launch:
     - config:
@@ -559546,6 +559557,7 @@
       executable: BustyBiz.exe
       type: default
 1444300:
+  state: outdated
   installDir: Teacup
   launch:
     - executable: Teacup.exe
@@ -561552,6 +561564,7 @@
     schinese: 英雄传说 碧之轨迹：改
     tchinese: 英雄傳說 碧之軌跡：改
 1462040:
+  state: outdated
   cloud:
     saves:
       - path: "My Games/FINAL FANTASY VII REMAKE/Steam/{64BitSteamID}/"
@@ -570471,6 +570484,7 @@
       executable: Blairwitch.exe
       type: vr
 1577120:
+  state: outdated
   installDir: The Quarry
   launch:
     - config:
@@ -609889,6 +609903,7 @@
       executable: blockfortress2steam.app
 2107410: {}
 2107670:
+  state: outdated
   installDir: Warhaven
   launch:
     - arguments: "-PlatformProvider=TOY -steam -saveddirsuffix=GL"
@@ -661955,6 +661970,7 @@
   launch:
     - executable: Wrack.exe
 3710600:
+  state: outdated
   nameLocalized:
     schinese: "Warhammer 40,000: 黑暗异端"
 3710840:
@@ -664497,6 +664513,7 @@
     schinese: 禁止过分投入2：夏日大排档
     tchinese: 禁止過分投入2：夏日小酒館
 3917090:
+  state: outdated
   installDir: Assetto Corsa Rally
   launch:
     - config:
@@ -666371,6 +666388,8 @@
       executable: start.sh
       type: default
 4058000: {}
+4058120:
+  state: outdated
 4061090: {}
 4062420:
   state: outdated
@@ -670321,6 +670340,8 @@
   nameLocalized:
     schinese: 达巴 水痕之地
 4810650: {}
+4814120:
+  state: outdated
 4819620:
   installDir: Path Defenders
   launch:

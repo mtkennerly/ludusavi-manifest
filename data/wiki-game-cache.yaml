@@ -12494,6 +12494,9 @@ Anamorphine:
 Ananias Roguelike:
   pageId: 57663
   steam: 372080
+Ananta:
+  pageId: 224512
+  steam: 4814120
 Anarchy Arcade:
   cloud:
     steam: true
@@ -23461,7 +23464,6 @@ Batman Returns:
   gog: 1482504285
   lutris: batman-arkham-asylum-goty-edition
   pageId: 638
-  steam: 35010
   steamSide:
     - 35020
     - 35060
@@ -50138,6 +50140,9 @@ Control:
   lutris: control
   pageId: 97395
   steam: 870780
+  steamSide:
+    - 1538740
+    - 1538741
   templates:
     - "{{Game data/config|Epic Games Store|{{P|game}}\\renderer.ini|{{P|localappdata}}\\Remedy\\Control\\Default-Epic-User\\preferences\\}}"
     - "{{Game data/config|GOG.com|{{P|game}}\\renderer.ini|{{P|userprofile\\documents}}\\My Games\\Control\\Saves\\preferences_data}}"
@@ -62054,9 +62059,25 @@ Deck Hunter:
   steam: 905490
 Deck of Ashes:
   cloud:
+    gog: true
     steam: true
+  gog: 2002194845
+  gogSide:
+    - 1578607546
+    - 1581686018
+    - 1698407297
+    - 1800709708
+    - 2116243002
   pageId: 128511
   steam: 1016730
+  steamSide:
+    - 1066120
+    - 1066121
+    - 1066122
+    - 1155280
+    - 1337470
+    - 1337490
+    - 1684600
 Deck of Souls:
   gog: 1451930194
   lutris: deck-of-souls
@@ -72417,6 +72438,14 @@ Drive Rally:
 Drive Switch Evade:
   pageId: 98716
   steam: 881980
+"Drive UP: Together":
+  cloud:
+    steam: true
+  pageId: 224507
+  steam: 4058120
+  steamSide:
+    - 4749350
+    - 5565140
 Drive for Your Life:
   pageId: 132369
   steam: 1053650
@@ -223080,6 +223109,7 @@ Sphoxie:
 "Spica, Chinatsu and Haruka's Enchanting, Marvelous, and quite frankly Elaborate quest to save their (cute) girlfriend!!!":
   pageId: 210304
 Spice & Wolf VR:
+  lutris: spice-and-wolf-vr
   pageId: 135574
   renamedFrom:
     - 狼と香辛料VR/Spice&WolfVR
@@ -223087,6 +223117,7 @@ Spice & Wolf VR:
 Spice & Wolf VR 2:
   cloud:
     steam: true
+  lutris: spice-and-wolf-vr-2
   pageId: 164371
   steam: 1348700
 "Spice Pirates in Space: A Retro RPG":
@@ -239210,6 +239241,9 @@ Teacup:
   steam: 1444300
   steamSide:
     - 1527570
+  templates:
+    - "{{Game data/config|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Smarto Club\\Teacup}}"
+    - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\LocalLow\\Smarto Club\\Teacup}}"
 Teal:
   pageId: 64121
   steam: 658760
@@ -249827,6 +249861,11 @@ The Legend of Viccess:
     - "{{Game data/config|Linux|{{P|game}}/Save/global.sav|{{P|game}}/shipofharkinian.json|{{P|xdgdatahome}}/soh/Save/global.sav|{{P|xdgdatahome}}/soh/shipofharkinian.json}}"
     - "{{Game data/saves|Windows|{{P|game}}\\Save\\file*.sav}}"
     - "{{Game data/saves|Linux|{{P|game}}/Save/file*.sav|{{P|xdgdatahome}}/soh/Save/file*.sav}}"
+"The Legend of Zelda: Twilight Princess (Courage Reborn)":
+  pageId: 224508
+  templates:
+    - "{{Game data/config|Windows|{{P|game}}\\config.ini}}"
+    - "{{Game data/saves|Windows|{{P|game}}\\saves}}"
 "The Legend of Zelda: Twilight Princess (Dusklight)":
   pageId: 216508
   renamedFrom:
@@ -278905,6 +278944,9 @@ Warhalla:
     - "{{Game data/config|Windows|{{p|appdata}}/Local/DakkaGame/Saved/Config/WindowsNoEditor/}}"
     - "{{Game data/saves|Windows|{{p|appdata}}/Local/DakkaGame/Saved/SaveGames/}}"
 "Warhammer 40,000: Dark Heresy":
+  cloud:
+    steam: true
+    xbox: true
   gog: 1591170775
   lutris: warhammer-40000-dark-heresy
   pageId: 204773
