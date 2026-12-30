@@ -3226,6 +3226,7 @@
   launch:
     - executable: RogueTrooper.exe
 7060:
+  state: outdated
   installDir: Infernal
   launch:
     - executable: "game\\game.exe"
@@ -4858,6 +4859,7 @@
   launch:
     - executable: gta-vc.exe
 12120:
+  state: outdated
   installDir: Grand Theft Auto San Andreas
   launch:
     - executable: gta-sa.exe
@@ -4872,6 +4874,7 @@
   launch:
     - executable: maxpayne.exe
 12150:
+  state: outdated
   installDir: Max Payne 2 The Fall of Max Payne
   launch:
     - executable: maxpayne2.exe
@@ -15367,6 +15370,7 @@
       description: Alternate Launch (May work when default fails)
       executable: ProjectZomboid64.bat
 108700:
+  state: outdated
   installDir: DeathRally
   launch:
     - description: Death Rally Executable
@@ -24180,6 +24184,7 @@
       description: Launch NASCAR The Game 2013
       executable: bin/NTG2013.exe
 225260:
+  state: outdated
   cloud:
     saves:
       - path: "/Doublefine/BrutalLegend/{64BitSteamID}"
@@ -54843,6 +54848,7 @@
       description: Launch
       executable: Rube.x86_64
 292120:
+  state: outdated
   installDir: FINAL FANTASY XIII
   launch:
     - arguments: /boot
@@ -96935,6 +96941,7 @@
       executable: "Dosbox\\dosbox"
       workingdir: "Dosbox\\"
 358270:
+  state: outdated
   installDir: Death Rally
   launch:
     - config:
@@ -417800,6 +417807,7 @@
       executable: game.exe
       type: default
 960170:
+  state: outdated
   cloud:
     saves:
       - path: "Neowiz/DJMAX RESPECT V/{64BitSteamID}"
@@ -601525,6 +601533,7 @@
       executable: "WindowsNoEditor\\FPS_Prototype.exe"
       type: default
 1986840:
+  state: outdated
   installDir: POPGOES Arcade
   launch:
     - executable: POPGOES Arcade Premium.exe
@@ -615700,6 +615709,7 @@
       executable: The Jackbox Party Pack 10.exe
       type: default
 2217000:
+  state: outdated
   cloud:
     saves:
       - path: "Rivals2\\Saved\\SaveGames"
@@ -618589,6 +618599,7 @@
     schinese: 站点连连 Station to Station
     tchinese: 站點連連 Station to Station
 2272540:
+  state: outdated
   installDir: FBCFirebreak
   launch:
     - arguments: "-usesteamp2p -network=p2p -hideasserts"
@@ -632729,6 +632740,7 @@
     english: Midnight Prowl
     japanese: 深夜徘徊
 2556990:
+  state: outdated
   installDir: Beyond Good and Evil - 20th Anniversary Edition
   launch:
     - arguments: "-uplay_steam_mode /startedByUplay:PROD,8002"
@@ -653604,6 +653616,7 @@
     schinese: 地平线行者(Horizon Walker)
     tchinese: 地平線行者(Horizon Walker)
 3280350:
+  state: outdated
   cloud:
     saves:
       - path: "DEATH STRANDING 2 - ON THE BEACH/{64BitSteamID}/"
@@ -663572,6 +663585,7 @@
 3838790: {}
 3839180: {}
 3841510:
+  state: outdated
   cloud:
     saves:
       - path: KoeiTecmo/DW3CE_RE/Saved/SaveGames

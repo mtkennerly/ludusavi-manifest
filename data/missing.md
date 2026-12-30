@@ -17682,6 +17682,7 @@
 * [Monomino](https://www.pcgamingwiki.com/wiki/?curid=49572)
 * [Monophobia](https://www.pcgamingwiki.com/wiki/?curid=150816)
 * [Monopolist: Technological Revolution](https://www.pcgamingwiki.com/wiki/?curid=102821)
+* [Monopoly](https://www.pcgamingwiki.com/wiki/?curid=224504)
 * [Monopoly (1999)](https://www.pcgamingwiki.com/wiki/?curid=222557)
 * [Monopoly (2002)](https://www.pcgamingwiki.com/wiki/?curid=191452)
 * [Monopoly (2012)](https://www.pcgamingwiki.com/wiki/?curid=40679)
