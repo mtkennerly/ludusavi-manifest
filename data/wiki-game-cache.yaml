@@ -40690,6 +40690,11 @@ Castle of the Winds:
   templates:
     - "{{Game data/config|Windows|{{p|game}}}}"
     - "{{Game data/saves|Windows|{{p|game}}}}"
+Castle of the Winds (2026):
+  cloud:
+    steam: true
+  pageId: 224520
+  steam: 4313160
 Castle on the Coast:
   cloud:
     gog: true
@@ -72505,6 +72510,7 @@ Driver:
   cloud:
     uplay: true
   lutris: driver-san-francisco
+  malformed: true
   pageId: 2145
   steam: 33440
   templates:
@@ -79845,6 +79851,7 @@ Energy Shock:
   steamSide:
     - 334580
   templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\OdinGameStudio\\Enforcer\\DATA_Config\\pcconfig.xml}}"
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\OdinGameStudio\\Enforcer\\DATA_Saves\\PROFILE*.xml}}"
 Engare:
   lutris: engare
@@ -210360,12 +210367,16 @@ Shadowrun Returns:
     - 1234611193
     - 1439900139
     - 1440061546
+  lutris: shadowrun-hong-kong
   pageId: 27735
   steam: 346940
+  steamSide:
+    - 395260
   templates:
     - "{{Game data/config|Windows|{{p|hkcu}}\\SOFTWARE\\Harebrained Schemes\\SRHK}}"
     - "{{Game data/config|Linux|{{p|linuxhome}}/.config/unity3d/Harebrained Schemes/SRHK}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Harebrained Schemes/Shadowrun Hong Kong/Saves}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.config/Harebrained Schemes/Shadowrun Hong Kong/Saves}}"
     - "{{Game data/saves|Steam|{{p|steam}}/userdata/{{p|uid}}/346940/remote/saves}}"
 Shadows:

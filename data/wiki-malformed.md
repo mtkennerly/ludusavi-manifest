@@ -7,6 +7,7 @@
 * [Colin McRae Rally 2.0](https://www.pcgamingwiki.com/wiki/?curid=22766)
 * [Darkest Dungeon](https://www.pcgamingwiki.com/wiki/?curid=22744)
 * [Demolition Racer](https://www.pcgamingwiki.com/wiki/?curid=101761)
+* [Driver: San Francisco](https://www.pcgamingwiki.com/wiki/?curid=2145)
 * [Football Manager 2010](https://www.pcgamingwiki.com/wiki/?curid=92556)
 * [Frostpunk 2](https://www.pcgamingwiki.com/wiki/?curid=170738)
 * [G String](https://www.pcgamingwiki.com/wiki/?curid=164417)

@@ -5031,6 +5031,7 @@
   launch:
     - executable: BCKings.exe
 12470:
+  state: outdated
   installDir: Port Royale 2
   launch:
     - executable: PR2.exe
@@ -8437,6 +8438,7 @@
       description: "Call of Juarez: The Cartel - DirectX 11"
       executable: CoJ_TheCartel.exe
 33440:
+  state: outdated
   installDir: Driver San Francisco
   launch:
     - arguments: "-uplay_steam_mode"
@@ -16962,6 +16964,7 @@
         oslist: macos
       executable: showdown.app
 204100:
+  state: outdated
   installDir: Max Payne 3
   launch:
     - config:
@@ -26125,6 +26128,7 @@
       description: Launch
       executable: Larry-Linux.x86
 231990:
+  state: outdated
   installDir: Spider-Man (TM) SD
   launch:
     - description: Launch
@@ -69546,6 +69550,7 @@
       executable: run.sh
       type: none
 318220:
+  state: outdated
   installDir: Enforcer
   launch:
     - config:
@@ -87514,6 +87519,7 @@
     schinese: 全面战争：幕府将军 - 合集
     tchinese: 全軍破敵：幕府將軍－系列合集
 345260:
+  state: outdated
   installDir: Total War Medieval 1 Gold
   launch:
     - description: Launch
@@ -88894,6 +88900,7 @@
       executable: Deadhold.app
       type: option1
 346940:
+  state: outdated
   installDir: Shadowrun Hong Kong
   launch:
     - config:
@@ -644697,6 +644704,7 @@
       executable: Project-I.exe
       type: default
 2933080:
+  state: outdated
   cloud:
     saves:
       - path: CrimeBoss/Saved/SaveGames
@@ -668443,6 +668451,8 @@
   nameLocalized:
     schinese: 破壳行动 (CRACK)
     tchinese: 破殼行動 (CRACK)
+4313160:
+  state: outdated
 4315530:
   installDir: Rayman Origins Enhanced Edition
   launch:

@@ -4567,6 +4567,7 @@
 * [Castle Of Pixel Skulls](https://www.pcgamingwiki.com/wiki/?curid=134847)
 * [Castle of Shikigami](https://www.pcgamingwiki.com/wiki/?curid=62821)
 * [Castle of the Winds](https://www.pcgamingwiki.com/wiki/?curid=265)
+* [Castle of the Winds (2026)](https://www.pcgamingwiki.com/wiki/?curid=224520)
 * [Castle of Venia](https://www.pcgamingwiki.com/wiki/?curid=108340)
 * [Castle Rencounter](https://www.pcgamingwiki.com/wiki/?curid=120796)
 * [Castle Secrets: Between Day and Night](https://www.pcgamingwiki.com/wiki/?curid=87141)
