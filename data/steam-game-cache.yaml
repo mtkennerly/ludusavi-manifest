@@ -33382,6 +33382,7 @@
       description: Launch
       executable: Blockland.app
 250380:
+  state: outdated
   installDir: Knock-knock
   launch:
     - config:
@@ -45007,6 +45008,7 @@
       description: Launch
       executable: dagon.64
 272230:
+  state: outdated
   installDir: Sub Rosa
   launch:
     - config:
@@ -48348,6 +48350,7 @@
     - description: Launch
       executable: orb.exe
 281410:
+  state: outdated
   installDir: Ubersoldier II
   launch:
     - description: Launch
@@ -228981,6 +228984,7 @@
       type: vr
 587590: {}
 587620:
+  state: outdated
   installDir: Okami
   launch:
     - config:
@@ -391074,7 +391078,8 @@
       type: default
 901147: {}
 901399: {}
-901660: {}
+901660:
+  state: outdated
 901663: {}
 903040:
   installDir: Castles of Burgundy
@@ -436920,6 +436925,7 @@
       executable: Sky of Destruction.exe
       type: none
 1003890:
+  state: outdated
   cloud:
     saves:
       - path: SavesDir
@@ -583458,6 +583464,7 @@
     schinese: 魔眼凝望EXTRA
     tchinese: 魔眼凝望EXTRA
 1733020:
+  state: outdated
   installDir: Climber Girl
   launch:
     - config:
@@ -637343,6 +637350,7 @@
     schinese: 射戮骑士
     tchinese: 殺戮騎士
 2694490:
+  state: outdated
   installDir: Path of Exile 2
   launch:
     - arguments: "--nopatch"
@@ -643883,6 +643891,7 @@
   nameLocalized:
     polish: Auto Fuszerka
 2905090:
+  state: outdated
   installDir: Ubersoldier
   launch:
     - config:
@@ -648374,6 +648383,7 @@
     schinese: 人中之龙８外传 Pirates in Hawaii
     tchinese: 人中之龍８外傳 Pirates in Hawaii
 3061900:
+  state: outdated
   installDir: Revenge of the Boxer  Moscow Criminality
   launch:
     - config:
@@ -648389,6 +648399,7 @@
   nameLocalized:
     russian: "Месть боксёра: Московский криминалитет"
 3061910:
+  state: outdated
   installDir: Pirate Hunter
   launch:
     - executable: "bin\\PH.exe"
@@ -648396,6 +648407,7 @@
   nameLocalized:
     russian: "Pirate Hunter: Сомалийский капкан"
 3061920:
+  state: outdated
   installDir: Instinct
   launch:
     - config:
@@ -654209,6 +654221,7 @@
     schinese: 昏迷
     tchinese: 昏迷
 3302500:
+  state: outdated
   installDir: Liquidator
   launch:
     - config:
@@ -654217,6 +654230,7 @@
   nameLocalized:
     russian: Ликвидатор
 3302510:
+  state: outdated
   installDir: Liquidator 2
   launch:
     - config:
@@ -655144,6 +655158,7 @@
         oslist: linux
       executable: UltraMaze.sh
 3341420:
+  state: outdated
   installDir: "They're Alive"
   launch:
     - config:
@@ -655152,6 +655167,7 @@
   nameLocalized:
     russian: Патриот
 3341440:
+  state: outdated
   installDir: Utopia City
   launch:
     - executable: "Bin\\UtopiaLauncher.exe"
@@ -655159,6 +655175,7 @@
   nameLocalized:
     russian: Утопия-Сити
 3341450:
+  state: outdated
   installDir: Rat Hunter
   launch:
     - executable: "bin\\RatHunter.exe"
@@ -658000,12 +658017,14 @@
   nameLocalized:
     schinese: "星际弹球 "
 3498980:
+  state: outdated
   installDir: MIA Mission in Asia
   launch:
     - executable: xtend.exe
   nameLocalized:
     russian: Миротворец
 3499000:
+  state: outdated
   installDir: Partisan
   launch:
     - config:
@@ -663942,6 +663961,7 @@
   nameLocalized:
     russian: "Metal Combat: Восстание машин"
 3863620:
+  state: outdated
   installDir: "No Man's Land"
   launch:
     - config:
@@ -668760,6 +668780,7 @@
   nameLocalized:
     schinese: 守墓人2
 4359170:
+  state: outdated
   installDir: Bratki
   launch:
     - config:
@@ -669734,6 +669755,7 @@
       type: default
 4566700: {}
 4566780:
+  state: outdated
   installDir: ALFA Antiterror
   launch:
     - config:
@@ -670297,6 +670319,7 @@
 4752390: {}
 4757750: {}
 4760480:
+  state: outdated
   cloud:
     saves:
       - path: My Games/YaE_Absolute/savegames
@@ -670610,6 +670633,7 @@
 4894750:
   state: outdated
 4899790:
+  state: outdated
   installDir: Neuro Hunter
   launch:
     - config:
@@ -671108,6 +671132,7 @@
       executable: click-bait.app/Contents/MacOS/click-bait
       type: default
 5074790:
+  state: outdated
   installDir: Starcalibur
   launch:
     - config:

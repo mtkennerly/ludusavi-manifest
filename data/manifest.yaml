@@ -43028,6 +43028,7 @@ Another Brick in the Mall:
     id: 521150
 "Another Crab's Treasure":
   cloud:
+    epic: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Aggro Crab/AnotherCrabsTreasure/*.userSettings":
