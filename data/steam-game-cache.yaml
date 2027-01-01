@@ -13671,6 +13671,7 @@
       description: Launch
       executable: VVVVVV
 70400:
+  state: outdated
   installDir: Recettear
   launch:
     - executable: recettear.exe
@@ -36284,6 +36285,7 @@
       executable: RunGame
       type: default
 253980:
+  state: outdated
   cloud:
     saves:
       - path: "."
@@ -507474,6 +507476,7 @@
 1153340: {}
 1153390: {}
 1153410:
+  state: outdated
   cloud:
     saves:
       - path: JDM/Saved/SaveGames
@@ -587908,6 +587911,7 @@
   nameLocalized:
     english: Peculiar Tales of Mid-Lake Pavilion
 1796220:
+  state: outdated
   cloud:
     saves:
       - path: Brainwash Gang/Laika_ Aged through Blood/saves
@@ -593367,7 +593371,8 @@
         oslist: windows
       executable: AFTERLIFE.exe
       type: default
-1879940: {}
+1879940:
+  state: outdated
 1880230:
   installDir: Trigger Witch
   launch:
@@ -598071,6 +598076,8 @@
     - executable: MoonMystery.exe
   nameLocalized:
     schinese: 月球之谜 - Moon Mystery
+1934180:
+  state: outdated
 1934570:
   cloud:
     saves:
@@ -618932,6 +618939,7 @@
         oslist: linux
       executable: NSFWSolitaire_Linux/NSFWSolitaire.x86_64
 2274620:
+  state: outdated
   cloud:
     saves:
       - path: "Crinkle Cut Games\\Discounty"
@@ -626514,6 +626522,7 @@
     schinese: Amerzone -  探險家的記憶傳承
     tchinese: Amerzone -  探險家的記憶傳承
 2429240:
+  state: outdated
   cloud:
     saves:
       - path: Soulslinger/Saved/SaveGames/
@@ -631097,6 +631106,7 @@
       executable: MondayMeltdown.x86_64
       type: default
 2512560:
+  state: outdated
   cloud:
     saves:
       - path: saves
@@ -641572,6 +641582,8 @@
     koreana: "자인언트 슬레이어: 저승의 물결"
     schinese: 巨人杀手：暗黑之潮
     tchinese: 巨人殺手：暗黑之潮
+2820940:
+  state: outdated
 2821110:
   cloud:
     saves:
@@ -649661,6 +649673,7 @@
     tchinese: Truckful / 鄉野奇運
 3091260: {}
 3092530:
+  state: outdated
   nameLocalized:
     english: Fate Trigger
     japanese: 運命のトリガー
@@ -664653,6 +664666,8 @@
       executable: fates.exe
       type: default
 3918930: {}
+3919360:
+  state: outdated
 3919810: {}
 3920160:
   installDir: SEXNATURAL MILFs Must Be Filled 😈💦

@@ -16093,7 +16093,7 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
   files:
     "<home>/AppData/LocalLow/Dejobaan Games/Aaaaa!/Aaaaa! Remastered Save.es3":
       tags:
-        - config
+        - save
       when:
         - os: windows
   registry:
@@ -112991,10 +112991,28 @@ Butcher:
   steam:
     id: 474210
 "Butcher's Creek":
+  cloud:
+    steam: true
   files:
-    "<base>/saves/*.*":
+    "<base>/saves":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+    "<base>/settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 2034344835
+  id:
+    gogExtra:
+      - 2095120106
+    lutris: butchers-creek
+    steamExtra:
+      - 3144590
+      - 3437740
   installDir:
     "Butcher's Creek": {}
   launch:
@@ -202915,6 +202933,17 @@ Dig Dog:
             store: steam
   steam:
     id: 655380
+Dig Island:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/GraveLayer/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 3919360
 Dig It! - A Digger Simulator:
   installDir:
     DIG IT! - A Digger Simulator: {}
@@ -205617,39 +205646,12 @@ Discounty:
   cloud:
     steam: true
   files:
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save0.json":
+    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty":
+      tags:
+        - config
+        - save
       when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save1.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save2.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4SaveState.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save0.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save1.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save2.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData0.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData1.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData2.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/synched.json":
-      when:
-        - store: steam
+        - os: windows
   gog:
     id: 1078493913
   installDir:
@@ -356708,6 +356710,19 @@ Hotshot Racing:
             store: steam
   steam:
     id: 609920
+Hot“Sento Girls”and love:
+  cloud:
+    steam: true
+  files:
+    "<base>/savedata":
+      tags:
+        - save
+      when:
+        - os: windows
+  gog:
+    id: 1597557981
+  steam:
+    id: 1934180
 Houdini Redux:
   installDir:
     Houdini Redux: {}
@@ -409420,20 +409435,24 @@ Laika 2.0:
             store: steam
   steam:
     id: 675140
-"Laika: Aged through Blood":
+"Laika: Aged Through Blood":
   cloud:
     gog: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Brainwash Gang/Laika_ Aged through Blood/saves/*.lk":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
   gog:
     id: 1111605612
   id:
     gogExtra:
       - 1508160371
+    lutris: laika-aged-through-blood
+    steamExtra:
+      - 2478170
   installDir:
     Laika - Aged Through Blood: {}
   launch:
@@ -465952,6 +465971,19 @@ Minako:
           - store: steam
   steam:
     id: 861010
+"Minako: Beloved Wife in the Countryside":
+  files:
+    "<base>/Save*.rvdata2":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/Enterbrain/RGSS3:
+      tags:
+        - config
+  steam:
+    id: 2820940
 Minami Lane:
   cloud:
     steam: true

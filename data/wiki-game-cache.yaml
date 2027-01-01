@@ -5054,8 +5054,8 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
   pageId: 224226
   steam: 1372460
   templates:
-    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Dejobaan Games\\Aaaaa!\\Aaaaa! Remastered Save.es3|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
-    - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Dejobaan Games\\Aaaaa!\\Aaaaa! Remastered Save.es3|{{p|hkcu}}\\Software\\Dejobaan Games\\Aaaaa!\\}}"
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
   pageId: 9654
   steam: 15560
@@ -15575,6 +15575,8 @@ Ardennes Offensive:
 Ardent Seas:
   pageId: 175702
   steam: 1355680
+Are We There Yet?:
+  pageId: 224560
 "Are You Afraid of the Dark? The Tale of Orpheo's Curse":
   pageId: 203499
 Are You Alone?:
@@ -36953,8 +36955,20 @@ Butcher:
     - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\THD\\Butcher}}"
     - "{{Game data/saves|Linux|{{p|xdgconfighome}}/unity3d/THD/Butcher}}"
 "Butcher's Creek":
+  cloud:
+    steam: true
+  gog: 2034344835
+  gogSide:
+    - 2095120106
+  lutris: butchers-creek
   pageId: 192749
   steam: 2512560
+  steamSide:
+    - 3144590
+    - 3437740
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\settings.ini}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\saves\\}}"
 ButcherBoy:
   pageId: 91214
   steam: 826160
@@ -66026,6 +66040,13 @@ Dig Dog:
     - "{{Game data/saves|Windows|{{P|userprofile}}\\AppData\\Local\\DigDog\\}}"
 Dig Dug Deeper:
   pageId: 171123
+Dig Island:
+  cloud:
+    steam: true
+  pageId: 224562
+  steam: 3919360
+  templates:
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\GraveLayer\\Saved\\SaveGames\\}}"
 Dig It! - A Digger Simulator:
   pageId: 49510
   steam: 311910
@@ -67000,6 +67021,9 @@ Discounty:
   gog: 1078493913
   pageId: 217398
   steam: 2274620
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Crinkle Cut Games\\Discounty\\}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Crinkle Cut Games\\Discounty\\}}"
 Discouraged Workers:
   cloud:
     steam: true
@@ -116878,6 +116902,14 @@ Hotshot Racing:
   templates:
     - "{{Game data/config|Windows|{{p|localappdata}}\\Sumo Digital Ltd\\{{P|uid}}\\Summit\\Config}}"
     - "{{Game data/saves|Windows|{{p|localappdata}}\\Sumo Digital Ltd\\{{P|uid}}\\Summit\\Profiles}}"
+Hot“Sento Girls”and love:
+  cloud:
+    steam: true
+  gog: 1597557981
+  pageId: 224563
+  steam: 1934180
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\savedata\\{{note|Verified for the Steam version. Contains .dat and .png files.}}}}"
 Houdini Redux:
   pageId: 136873
   steam: 1086900
@@ -134210,17 +134242,23 @@ Laika 2.0:
     steam: true
   pageId: 69970
   steam: 675140
-"Laika: Aged through Blood":
+"Laika: Aged Through Blood":
   cloud:
     gog: true
     steam: true
   gog: 1111605612
   gogSide:
     - 1508160371
+  lutris: laika-aged-through-blood
   pageId: 197260
   renamedFrom:
     - "Laika: Aged Through Blood"
+    - "Laika: Aged through Blood"
   steam: 1796220
+  steamSide:
+    - 2478170
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Brainwash Gang\\Laika_ Aged through Blood\\saves\\*.lk}}"
 Lair Land Story:
   pageId: 139266
   steam: 1054170
@@ -152951,6 +152989,12 @@ Minabo:
 Minako:
   pageId: 95307
   steam: 861010
+"Minako: Beloved Wife in the Countryside":
+  pageId: 224561
+  steam: 2820940
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\SOFTWARE\\Enterbrain\\RGSS3\\}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Save*.rvdata2}}"
 Minami Lane:
   cloud:
     steam: true
