@@ -479,6 +479,7 @@
         oslist: linux
       executable: hl2.sh
 440:
+  state: outdated
   installDir: Team Fortress 2
   launch:
     - arguments: "-steam"
@@ -6687,6 +6688,7 @@
     - description: Bionic Commando
       executable: bionic_commando.exe
 21680:
+  state: outdated
   installDir: Bionic Commando Rearmed
   launch:
     - executable: bcr.exe
@@ -8661,6 +8663,7 @@
     - executable: ALTERNATIVA.exe
 34009: {}
 34010:
+  state: outdated
   installDir: Alpha Protocol
   launch:
     - executable: APLauncher.exe
@@ -9753,6 +9756,7 @@
       description: FINAL FANTASY VII Launcher
       executable: FF7_Launcher.exe
 39150:
+  state: outdated
   installDir: FINAL FANTASY VIII
   launch:
     - config:
@@ -10423,6 +10427,7 @@
       executable: Altitude.app
       type: none
 41400:
+  state: outdated
   installDir: Doom Rails
   launch:
     - executable: Doom Rails.exe
@@ -20328,6 +20333,7 @@
       description: Launch
       executable: GearUp.app
 214490:
+  state: outdated
   installDir: Alien Isolation
   launch:
     - config:
@@ -42577,6 +42583,7 @@
       description: Launch
       executable: Launcher.exe
 268500:
+  state: outdated
   cloud:
     saves:
       - path: my games/XCOM2/XComGame/SaveData
@@ -50728,6 +50735,7 @@
       description: Launch
       executable: EnemyMind.app
 285900:
+  state: outdated
   installDir: Gang Beasts
   launch:
     - config:
@@ -53305,6 +53313,7 @@
     - description: Launch
       executable: collapse.exe
 289650:
+  state: outdated
   installDir: "Assassin's Creed Unity"
   launch:
     - arguments: "-uplay_steam_mode"
@@ -81505,6 +81514,7 @@
       executable: runner
       type: none
 337360:
+  state: outdated
   installDir: Dead Island Retro Revenge
   launch:
     - config:
@@ -153611,6 +153621,7 @@
   nameLocalized:
     japanese: スーパープルプルパーティ～ソファエディション～
 446530:
+  state: outdated
   cloud:
     saves:
       - path: RenPy/OneLastCrane-beta
@@ -183956,6 +183967,7 @@
       executable: ShaneWarneKingOfSpin.exe
       type: vr
 505230:
+  state: outdated
   cloud:
     saves:
       - path: Ice-Pick Lodge/Pathologic 2/Saves
@@ -188980,6 +188992,7 @@
       executable: eaw.exe
       type: default
 514140:
+  state: outdated
   installDir: Elite Warriors Vietnam
   launch:
     - config:
@@ -219037,6 +219050,7 @@
       executable: VRQB.exe
       type: vr
 569430:
+  state: outdated
   installDir: "A Demon's Game - Episode 1"
   launch:
     - executable: ADG.exe
@@ -222532,6 +222546,7 @@
       executable: "Let's Draw.exe"
       type: none
 575510:
+  state: outdated
   installDir: Sakura Agent
   launch:
     - config:
@@ -225960,6 +225975,7 @@
       type: option1
 581470: {}
 581520:
+  state: outdated
   installDir: Sakura Magical Girls
   launch:
     - config:
@@ -233539,6 +233555,7 @@
 596150: {}
 596170: {}
 596200:
+  state: outdated
   cloud:
     saves:
       - path: BnB_Saves
@@ -237684,6 +237701,7 @@
     - executable: Grizzland.exe
       type: none
 603120:
+  state: outdated
   installDir: Happy Campers
   launch:
     - config:
@@ -250295,6 +250313,7 @@
       executable: txm.x86_64
       type: none
 628920:
+  state: outdated
   cloud:
     saves:
       - path: game/saves/
@@ -259608,6 +259627,7 @@
       executable: Flagsplosion-gd3.x64
       type: option1
 652360:
+  state: outdated
   installDir: BFF or Die
   launch:
     - config:
@@ -280536,6 +280556,7 @@
   nameLocalized:
     russian: Помни...
 685680:
+  state: outdated
   installDir: Sakura Gamer
   launch:
     - config:
@@ -306133,6 +306154,7 @@
       executable: YOUFIGHT.app
       type: none
 733740:
+  state: outdated
   installDir: Sakura Cupid
   launch:
     - config:
@@ -338035,6 +338057,7 @@
       executable: Roanoke.exe
       type: default
 795160:
+  state: outdated
   installDir: TsundereIdol
   launch:
     - config:
@@ -346845,6 +346868,7 @@
 813670: {}
 813680: {}
 813700:
+  state: outdated
   installDir: Sakura Sadist
   launch:
     - config:
@@ -352195,6 +352219,7 @@
       executable: Ellen.exe
       type: default
 822930:
+  state: outdated
   installDir: Wolf Tails
   launch:
     - config:
@@ -381217,6 +381242,7 @@
       type: default
 880910: {}
 880940:
+  state: outdated
   cloud:
     saves:
       - path: Rebuilt Games/Pummel Party
@@ -382589,6 +382615,7 @@
     - executable: game.exe
       type: none
 883360:
+  state: outdated
   cloud:
     saves:
       - path: "E-Line Media/Beyond Blue/Saves/{64BitSteamID}"
@@ -394883,6 +394910,7 @@
       type: default
 911380: {}
 911400:
+  state: outdated
   installDir: "Assassin's Creed III Remastered"
   launch:
     - arguments: "-uplay_steam_mode"
@@ -400994,6 +401022,7 @@
       type: none
 923800: {}
 923810:
+  state: outdated
   installDir: IF MY HEART HAD WINGS FLIGHT DIARY
   launch:
     - config:
@@ -410855,6 +410884,7 @@
       executable: RavvaLNX.x86_64
       type: none
 945360:
+  state: outdated
   installDir: Among Us
   launch:
     - config:
@@ -420251,6 +420281,7 @@
       executable: Data/base/bin/S6MapEditorR.exe
       type: editor
 965320:
+  state: outdated
   installDir: The Settlers 7 - History Edition
   launch:
     - arguments: "-uplay_steam_mode"
@@ -430465,6 +430496,7 @@
       type: vr
 987310: {}
 987330:
+  state: outdated
   cloud:
     saves:
       - path: SavesDir
@@ -442429,6 +442461,7 @@
   nameLocalized:
     japanese: セフィロティックストーリーズ
 1015550:
+  state: outdated
   installDir: Asdivine Dios
   launch:
     - config:
@@ -447592,6 +447625,7 @@
       executable: Wampee Helicopters.exe
       type: default
 1027620:
+  state: outdated
   installDir: The Language of Love
   launch:
     - config:
@@ -449599,6 +449633,7 @@
       executable: Game.exe
       type: none
 1031270:
+  state: outdated
   cloud:
     saves:
       - path: PyramidGames/Farming Life
@@ -478387,6 +478422,7 @@
       executable: HelloNeighborReborn.exe
       type: default
 1092720:
+  state: outdated
   installDir: Hello Neighbor Alpha 2
   launch:
     - config:
@@ -498352,6 +498388,7 @@
 1134640: {}
 1134650: {}
 1134700:
+  state: outdated
   installDir: Wild Terra 2
   launch:
     - executable: Wild-Terra-2.exe
@@ -511224,6 +511261,7 @@
   nameLocalized:
     schinese: 拳击俱乐部2：快进未来
 1161650:
+  state: outdated
   installDir: Sakura Gamer 2
   launch:
     - config:
@@ -528246,6 +528284,7 @@
       executable: zombieslayers.exe
       type: default
 1203620:
+  state: outdated
   installDir: Enshrouded
   launch:
     - config:
@@ -536108,6 +536147,7 @@
       executable: terraLander2.exe
       type: default
 1238680:
+  state: outdated
   cloud:
     saves:
       - path: UserData
@@ -540418,6 +540458,7 @@
       executable: INSTRUCTIONS.pdf
       type: none
 1272080:
+  state: outdated
   installDir: PAYDAY3
   launch:
     - config:
@@ -546047,7 +546088,8 @@
   launch:
     - executable: Desecrators.exe
       type: default
-1312660: {}
+1312660:
+  state: outdated
 1312960:
   cloud:
     saves:
@@ -549488,6 +549530,7 @@
       executable: bin/osx/RuneScape.app
       type: default
 1344070:
+  state: outdated
   cloud:
     saves:
       - path: Wayforward/Trollhunters/_savedata
@@ -560806,6 +560849,7 @@
     schinese: 主播女孩重度依赖
     tchinese: 主播女孩重度依賴
 1451950:
+  state: outdated
   cloud:
     saves:
       - path: StreetOutlaws/Saved/SaveGames
@@ -566534,6 +566578,7 @@
     - executable: Launcher.exe
       type: default
 1530470:
+  state: outdated
   cloud:
     saves:
       - path: Ogre/Saved/SaveGames
@@ -574272,6 +574317,7 @@
     italian: "Operazione: Pinkeye"
     russian: "Операция: Розовый глаз"
 1620030:
+  state: outdated
   cloud:
     saves:
       - path: "Ala\\Saved\\SaveGames"
@@ -588552,6 +588598,8 @@
     swedish: "Snusmumriken: Mumindalens melodi"
     tchinese: 《史力奇奇遇記：姆明山谷之歌》
     turkish: "Mumrik: Mumi Vadisi'nin Melodisi"
+1808780:
+  state: outdated
 1808800:
   cloud:
     saves:
@@ -593217,6 +593265,7 @@
         oslist: windows
       executable: I Am Your Beast.exe
 1876890:
+  state: outdated
   cloud:
     saves:
       - path: "Wandering_Sword/Saved/{64BitSteamID}/SaveGames"
@@ -598458,6 +598507,7 @@
       executable: Booty Farm.exe
       type: default
 1941110:
+  state: outdated
   cloud:
     saves:
       - path: MangaGamer/Higurashi When They Cry Rei
@@ -599455,6 +599505,7 @@
       executable: "LinuxNoEditor\\GardenIn.sh"
       type: default
 1954200:
+  state: outdated
   cloud:
     saves:
       - path: Kena/Saved/SaveGames
@@ -600743,6 +600794,8 @@
     japanese: 東方妖精武踏会
     schinese: 东方妖精武踏会
     tchinese: 東方妖精武踏會
+1970030:
+  state: outdated
 1970580:
   cloud:
     saves:
@@ -604967,6 +605020,7 @@
       executable: Disney Illusion Island.exe
       type: default
 2054970:
+  state: outdated
   installDir: Dragons Dogma 2
   launch:
     - executable: DD2.exe
@@ -606866,6 +606920,7 @@
         oslist: macos
       executable: Bossgame.app
 2075240:
+  state: outdated
   installDir: Baby Shark
   launch:
     - config:
@@ -623946,6 +624001,7 @@
   launch:
     - executable: Neo Junk City.exe
 2378620:
+  state: outdated
   cloud:
     saves:
       - path: Phew Phew Games/Anomaly Agent
@@ -628520,6 +628576,7 @@
     schinese: 机动战队VS
     tchinese: 機動戰隊VS
 2463980:
+  state: outdated
   cloud:
     saves:
       - path: Different Tales/Purgatory/Saves
@@ -646429,7 +646486,8 @@
     vietnamese: "Trở Về Từ Thế Giới Khác, Tôi Đã Bỏ Lỡ Tình Yêu"
 2999120:
   state: outdated
-2999670: {}
+2999670:
+  state: outdated
 3001200:
   cloud:
     saves:
@@ -648996,6 +649054,7 @@
   nameLocalized:
     tchinese: 創世紀 VII：完整版
 3067550:
+  state: outdated
   cloud:
     saves:
       - path: ENGLISH/SAVEGAME
@@ -649799,6 +649858,7 @@
   nameLocalized:
     japanese: DRAPLINE
 3104410:
+  state: outdated
   installDir: Project Rogueteers
   launch:
     - arguments: "-UserDir=RS_S4_User"
@@ -650843,6 +650903,8 @@
   nameLocalized:
     english: CalorieMate LIQUID FOR GAME CREATORS
     japanese: CalorieMate LIQUID FOR GAME CREATORS
+3156330:
+  state: outdated
 3156770:
   cloud:
     saves:
@@ -651953,7 +652015,8 @@
         oslist: windows
       executable: ss.exe
       type: default
-3205170: {}
+3205170:
+  state: outdated
 3206220:
   nameLocalized:
     schinese: 脑弹
@@ -653639,6 +653702,7 @@
   nameLocalized:
     tchinese: NEURO 極地先鋒
 3278750:
+  state: outdated
   installDir: FSKN
   launch:
     - config:
@@ -658369,7 +658433,8 @@
     - config:
         oslist: linux
       executable: Gambonanza.x86_64
-3510530: {}
+3510530:
+  state: outdated
 3511620:
   installDir: Super Spy Violet
   launch:
@@ -661214,7 +661279,8 @@
     schinese: 塞伯利亚之谜 - 重制版 (Syberia - Remastered)
     tchinese: Syberia 重製版
 3660710: {}
-3668300: {}
+3668300:
+  state: outdated
 3668370:
   cloud:
     saves:
@@ -663348,7 +663414,8 @@
       type: default
   nameLocalized:
     japanese: 蒼き雷霆（アームドブルー） ガンヴォルト トライアングル エディション
-3813870: {}
+3813870:
+  state: outdated
 3816700:
   cloud:
     saves:
@@ -664982,6 +665049,8 @@
       description: with telemetry enabled
       executable: Backyard Baseball.app/Contents/MacOS/Backyard Baseball
       type: option1
+3935530:
+  state: outdated
 3936520:
   cloud:
     saves:
@@ -665641,6 +665710,7 @@
   launch:
     - executable: "The Witch's Warehouse Management.exe"
 3983000:
+  state: outdated
   nameLocalized:
     japanese: パラサイト・ミュータント
     schinese: 寄生种
@@ -666013,6 +666083,7 @@
       executable: BoardFall.exe
       type: default
 4026250:
+  state: outdated
   cloud:
     saves:
       - path: "Godot\\app_userdata\\Project P.I.T.T"
@@ -669288,7 +669359,8 @@
 4432150: {}
 4434610: {}
 4435490: {}
-4436520: {}
+4436520:
+  state: outdated
 4436840: {}
 4440650: {}
 4441710: {}
@@ -670083,7 +670155,8 @@
         oslist: windows
       executable: "WindowsNoEditor\\TrainSimWorld.exe"
       type: default
-4681820: {}
+4681820:
+  state: outdated
 4683260: {}
 4686060: {}
 4687500:

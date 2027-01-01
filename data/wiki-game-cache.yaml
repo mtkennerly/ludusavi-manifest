@@ -2893,6 +2893,7 @@ A Game About:
   steam: 927990
 A Game About Digging A Hole:
   cloud:
+    steam: true
     xbox: true
   pageId: 201639
   steam: 3244220
@@ -11439,7 +11440,6 @@ Am I Nima:
 Amairo Chocolate:
   cloud:
     gog: true
-    steam: true
   gog: 1437926538
   pageId: 170771
   steam: 1238680
@@ -12230,7 +12230,7 @@ Among Us:
   pageId: 121898
   steam: 945360
   templates:
-    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Innersloth\\Among Us\\|{{p|hkcu}}\\Software\\InnerSloth\\Among Us\\}}"
+    - "{{Game data/config|Windows|{{P|userprofile\\appdata\\locallow}}\\Innersloth\\Among Us\\*.amogus\n|{{P|userprofile\\appdata\\locallow}}\\Innersloth\\Among Us\\twitch\n|{{p|hkcu}}\\Software\\InnerSloth\\Among Us\\}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\Innersloth\\Among Us\\playerStats3}}"
     - "{{Game data/saves|Microsoft Store|{{p|localappdata}}\\Packages\\Innersloth.AmongUs_fw5x688tam7rm\\SystemAppData\\wgs}}"
 Among Us 3D:
@@ -13819,6 +13819,11 @@ Anomaly Korea:
     - "{{Game data/config|Linux|{{p|linuxhome}}/.Anomaly Korea/}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\Anomaly Korea\\}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.Anomaly Korea/}}"
+Anomaly President:
+  cloud:
+    steam: true
+  pageId: 224536
+  steam: 3156330
 Anomaly Warzone Earth:
   cloud:
     steam: true
@@ -17514,7 +17519,8 @@ Assassin 2015:
   steam: 911400
   templates:
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\Assassin's Creed III Remaster\\}}"
-    - "{{Game data/saves|Windows|{{p|uplay}}\\savegames\\{{p|uid}}\\5183\\|{{p|uplay}}\\savegames\\{{p|uid}}\\5184\\}}"
+    - "{{Game data/saves|Windows|{{p|uplay}}\\savegames\\{{p|uid}}\\5183\\}}"
+    - "{{Game data/saves|Steam|{{p|uplay}}\\savegames\\{{p|uid}}\\5184\\}}"
 "Assassin's Creed III: Liberation Remastered":
   pageId: 143155
   steam: 911400
@@ -28091,6 +28097,7 @@ Bionic Commando (2009):
     - "{{Game data/saves|Windows|{{p|localappdata}}\\BC\\saves\\}}"
     - "{{Game data/saves|Steam|{{p|Steam}}\\userdata\\{{p|uid}}\\21670\\}}"
 Bionic Commando Rearmed:
+  lutris: bionic-commando-rearmed
   pageId: 20618
   steam: 21680
   templates:
@@ -30779,6 +30786,8 @@ Blood & Magic:
     - "{{Game data/config|DOS|{{p|game}}}}"
     - "{{Game data/saves|DOS|{{p|game}}}}"
 "Blood 'n Bikinis":
+  cloud:
+    steam: true
   pageId: 68358
   steam: 596200
 "Blood Alloy: Reborn":
@@ -60112,6 +60121,8 @@ Dead Island 2:
     - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Deep Silver\\Dead Island: Epidemic}}"
     - "{{Game data/saves|Windows|{{p|steam}}\\userdata\\{{p|uid}}\\222900\\remote\\}}"
 "Dead Island: Retro Revenge":
+  cloud:
+    steam: true
   lutris: dead-island-retro-revenge
   pageId: 33271
   steam: 337360
@@ -60807,7 +60818,8 @@ Deadlock:
   pageId: 197042
   steam: 1422450
   templates:
-    - "{{Game data/config|Steam|{{p|game}}\\game\\citadel\\cfg\\|{{p|Steam}}\\userdata\\{{p|uid}}\\1422450\\remote\\}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Valve\\Citadel\\}}"
+    - "{{Game data/config|Steam|{{p|game}}\\game\\citadel\\cfg\\\n|{{p|Steam}}\\userdata\\{{p|uid}}\\1422450\\remote\\\n}}"
 Deadlock (2016):
   pageId: 41603
   renamedFrom:
@@ -71101,6 +71113,8 @@ Dragon of Legends:
   renamedFrom:
     - "Dragon's Dogma II"
   steam: 2054970
+  steamSide:
+    - 2593290
   templates:
     - "{{Game data/config|Windows|{{P|game}}\\config.ini}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\2054970\\remote\\}}"
@@ -78331,6 +78345,8 @@ Elite Escape:
   lutris: elite-warriors-vietnam
   pageId: 57417
   steam: 514140
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\Saves}}"
 Elite vs. Freedom:
   cloud:
     steam: true
@@ -79986,6 +80002,8 @@ Enshrouded:
     steam: true
   pageId: 192570
   steam: 1203620
+  steamSide:
+    - 4951850
   templates:
     - "{{Game data/config|Steam|{{p|userprofile}}\\Saved Games\\keen games\\Enshrouded\\|{{P|steam}}\\userdata\\{{p|uid}}\\1203620\\remote\\*.json}}"
     - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\1203620\\remote\\*.ksd{{note|Save games are stored in the {{P|userprofile}}\\Saved Games\\Enshrouded folder, if Steam Cloud is '''disabled'''. }}}}"
@@ -95884,6 +95902,11 @@ Frustrate-a-ball:
 Frutakia 2:
   pageId: 76959
   steam: 755220
+Frutiger Home:
+  cloud:
+    steam: true
+  pageId: 224524
+  steam: 3935530
 Fuck Putin:
   cloud:
     steam: true
@@ -98246,6 +98269,7 @@ Ganbatte:
   steam: 691680
 Gang Beasts:
   cloud:
+    steam: true
     xbox: true
   pageId: 19643
   steam: 285900
@@ -114348,6 +114372,7 @@ Higurashi When They Cry Hou - Ch.8 Matsuribayashi:
 Higurashi When They Cry Hou - Rei:
   cloud:
     gog: true
+    steam: true
   gog: 2077016765
   pageId: 178079
   steam: 1941110
@@ -186240,6 +186265,8 @@ Project OutFox:
     - "{{Game data/config|Windows|{{p|game}}\\Save (in portable mode)}}"
     - "{{Game data/saves|Windows|{{p|game}}\\Save (in portable mode)}}"
 Project P.I.T.T.:
+  cloud:
+    steam: true
   lutris: project-pitt
   pageId: 219040
   steam: 4026250
@@ -187251,6 +187278,8 @@ Pulut Adventure:
   pageId: 47327
   steam: 385220
 Pummel Party:
+  cloud:
+    steam: true
   pageId: 100570
   steam: 880940
   templates:
@@ -190600,6 +190629,8 @@ Radiator 2:
 Radiator Forever:
   pageId: 224519
   steam: 385370
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\RobertYang\\RadiatorForever\\}}"
 Radical Dungeon Sweeper:
   pageId: 81492
   steam: 761170
@@ -239307,7 +239338,9 @@ Team Fortress 2:
   pageId: 23
   steam: 440
   templates:
-    - "{{Game data/config|Steam|{{p|game}}\\tf\\cfg\\}}"
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\Valve\\Source\\tf\\Settings\\}}"
+    - "{{Game data/config|Steam|{{p|game}}\\tf\\cfg\\\n|{{p|game}}\\tf\\*config.vdf\n|{{p|Steam}}\\userdata\\{{p|uid}}\\440\\remote}}"
+    - "{{Game data/saves|Steam|{{p|game}}\\tf\\trainingprogress.txt\n|{{p|game}}\\tf\\replay\\\n|{{p|game}}\\tf\\*.dem ''(Demos recorded with the '''''''record''''''' command)''\n|{{p|game}}\\tf\\demos\\ ''(Default folder for demos recorded with the '''''''ds_record''''''' command)''}}"
 Team Fortress 2 Classified:
   cloud:
     steam: true
@@ -261295,6 +261328,8 @@ Tombo Breaker VR:
   pageId: 87111
   steam: 778270
 Tomboys Need Love Too!:
+  cloud:
+    steam: true
   pageId: 61854
   steam: 628920
 Tombstone 1882:
@@ -262579,6 +262614,19 @@ Touhou Blooming Chaos 2:
   templates:
     - "{{Game data/config|Windows| {{p|userprofile\\appdata\\locallow}}\\Epicomic\\Touhou Blooming Chaos2\\CirnosMemory\\}}"
     - "{{Game data/saves|Windows| {{p|userprofile\\appdata\\locallow}}\\Epicomic\\Touhou Blooming Chaos2\\CirnosMemory\\}}"
+Touhou Blooming Soul:
+  cloud:
+    steam: true
+  lutris: touhou-blooming-soul
+  pageId: 224551
+  steam: 1970030
+  steamSide:
+    - 4261310
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\appdata\\locallow}}\\Epicomic\\Touhou Blooming Soul\\SaveData\\*.json|{{p|userprofile\\appdata\\locallow}}\\Epicomic\\Touhou Blooming Soul\\SaveData\\SettingData\\}}"
+    - "{{Game data/config|OS X| }}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\Epicomic\\Touhou Blooming Soul\\SaveData\\*.fow|{{p|userprofile\\appdata\\locallow}}\\Epicomic\\Touhou Blooming Soul\\SaveData\\*.save}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.fow|{{p|osxhome}}/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.save}}"
 Touhou Chaos of Black Loong:
   lutris: touhou-chaos-of-black-loong
   pageId: 144081
@@ -267731,6 +267779,8 @@ Tsun-Tsun VR:
 Tsunami 2265:
   pageId: 219162
 Tsundere Idol:
+  cloud:
+    steam: true
   pageId: 94370
   steam: 795160
 "Tsuro: The Game of The Path - VR Edition":
@@ -281669,9 +281719,19 @@ Werewolf Voice - Party Game:
     gog: true
     steam: true
   gog: 1235178901
+  gogSide:
+    - 1144409819
+    - 1270634266
+    - 1376044607
   lutris: werewolf-the-apocalypse-purgatory
   pageId: 213376
   steam: 2463980
+  steamSide:
+    - 2821430
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Different Tales\\Purgatory\\Saves}}"
+    - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/Different Tales/Purgatory/Saves}}"
+    - "{{Game data/saves|Linux|~/.config/unity3d/Different Tales/Purgatory/Saves}}"
 "Werewolf: The Apocalypse - Rageborn":
   pageId: 216424
   steam: 3746290
@@ -291818,6 +291878,12 @@ Zuma:
   steam: 3330
   templates:
     - "{{Game data/saves|Windows|{{p|programdata}}\\Steam\\Zuma\\userdata\\|{{p|game}}\\userdata\\}}"
+Zuma Girls:
+  pageId: 224553
+  steam: 1808780
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\ZuMaGirl_Data\\Config.sav}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\ZuMaGirl_Data\\File_UserSaveData*.sav}}"
 Zuma Legend VR:
   pageId: 123665
   steam: 935960

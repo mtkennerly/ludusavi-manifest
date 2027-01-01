@@ -9235,6 +9235,8 @@ A Game About:
   steam:
     id: 927990
 A Game About Digging A Hole:
+  cloud:
+    steam: true
   files:
     "<base>/DiggingGame/Saved/Config/Windows":
       tags:
@@ -35462,7 +35464,6 @@ Am I Nima:
 Amairo Chocolate:
   cloud:
     gog: true
-    steam: true
   files:
     "<base>/UserData/*.*":
       when:
@@ -37653,7 +37654,7 @@ Among Trees:
     id: 897730
 Among Us:
   files:
-    "<home>/AppData/LocalLow/Innersloth/Among Us":
+    "<home>/AppData/LocalLow/Innersloth/Among Us/*.amogus":
       tags:
         - config
       when:
@@ -37661,6 +37662,11 @@ Among Us:
     "<home>/AppData/LocalLow/Innersloth/Among Us/playerStats3":
       tags:
         - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Innersloth/Among Us/twitch":
+      tags:
+        - config
       when:
         - os: windows
     "<winLocalAppData>/Packages/Innersloth.AmongUs_fw5x688tam7rm/SystemAppData/wgs":
@@ -42784,6 +42790,11 @@ Anomaly Korea:
             store: steam
   steam:
     id: 251530
+Anomaly President:
+  cloud:
+    steam: true
+  steam:
+    id: 3156330
 Anomaly Warzone Earth:
   cloud:
     steam: true
@@ -54069,8 +54080,8 @@ Asphyxia:
       tags:
         - save
       when:
-        - os: windows
-          store: uplay
+        - store: steam
+        - store: uplay
     "<winDocuments>/Assassin's Creed III Remaster":
       tags:
         - config
@@ -85744,6 +85755,8 @@ Bionic Commando Rearmed:
         - save
       when:
         - os: windows
+  id:
+    lutris: bionic-commando-rearmed
   installDir:
     Bionic Commando Rearmed: {}
   launch:
@@ -93888,6 +93901,8 @@ Blood:
   steam:
     id: 413710
 "Blood 'n Bikinis":
+  cloud:
+    steam: true
   files:
     "<winAppData>/BnB_Saves/*.*":
       when:
@@ -184371,6 +184386,8 @@ Dead Island 2:
   steam:
     id: 222900
 "Dead Island: Retro Revenge":
+  cloud:
+    steam: true
   id:
     lutris: dead-island-retro-revenge
   installDir:
@@ -186479,6 +186496,10 @@ Deadlock:
         - store: steam
   id:
     lutris: deadlock--2
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Citadel:
+      tags:
+        - config
   steam:
     id: 1422450
 Deadlock (2016):
@@ -217810,6 +217831,9 @@ Dragon of Legends:
         - save
       when:
         - store: steam
+  id:
+    steamExtra:
+      - 2593290
   installDir:
     Dragons Dogma 2: {}
   launch:
@@ -240055,6 +240079,12 @@ Elite Escape:
 "Elite Warriors: Vietnam":
   cloud:
     gog: true
+  files:
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
   gog:
     id: 1663498890
   id:
@@ -245345,6 +245375,9 @@ Enshrouded:
         - save
       when:
         - store: steam
+  id:
+    steamExtra:
+      - 4951850
   installDir:
     Enshrouded: {}
   launch:
@@ -293064,6 +293097,11 @@ Frutakia 2:
             store: steam
   steam:
     id: 755220
+Frutiger Home:
+  cloud:
+    steam: true
+  steam:
+    id: 3935530
 Fuck Putin:
   cloud:
     steam: true
@@ -300402,6 +300440,8 @@ Ganbatte:
   steam:
     id: 691680
 Gang Beasts:
+  cloud:
+    steam: true
   files:
     "<home>/.config/unity3d/Boneloaf/Gang Beasts":
       tags:
@@ -349261,6 +349301,7 @@ Higurashi When They Cry Hou - Ch.8 Matsuribayashi:
 Higurashi When They Cry Hou - Rei:
   cloud:
     gog: true
+    steam: true
   files:
     "<home>/AppData/LocalLow/MangaGamer/Higurashi When They Cry Rei/*.*":
       when:
@@ -566480,6 +566521,8 @@ Project OutFox:
   steam:
     id: 1751820
 Project P.I.T.T.:
+  cloud:
+    steam: true
   files:
     "<home>/.local/share/godot/app_userdata/Project P.I.T.T":
       tags:
@@ -569680,6 +569723,8 @@ Pulut Adventure:
   steam:
     id: 385220
 Pummel Party:
+  cloud:
+    steam: true
   files:
     "<home>/AppData/LocalLow/Rebuilt Games/Pummel Party":
       tags:
@@ -580431,6 +580476,10 @@ Radiator Forever:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/RobertYang/RadiatorForever:
+      tags:
+        - config
   steam:
     id: 385370
 Radical Dungeon Sweeper:
@@ -729434,7 +729483,37 @@ Team Fortress 2:
   cloud:
     steam: true
   files:
+    "<base>/tf/*.dem":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<base>/tf/*config.vdf":
+      tags:
+        - config
+      when:
+        - store: steam
     "<base>/tf/cfg":
+      tags:
+        - config
+      when:
+        - store: steam
+    "<base>/tf/demos":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<base>/tf/replay":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<base>/tf/trainingprogress.txt":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<root>/userdata/<storeUserId>/440/remote":
       tags:
         - config
       when:
@@ -729472,6 +729551,10 @@ Team Fortress 2:
           - bit: 64
             os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Source/tf/Settings:
+      tags:
+        - config
   steam:
     id: 440
 Team Fortress 2 Classic:
@@ -795832,6 +795915,8 @@ Tombo Breaker VR:
   steam:
     id: 778270
 Tomboys Need Love Too!:
+  cloud:
+    steam: true
   files:
     "<base>/game/saves":
       when:
@@ -799388,6 +799473,46 @@ Touhou Blooming Chaos 2:
             store: steam
   steam:
     id: 1260810
+Touhou Blooming Soul:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.fow":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.json":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/SettingData":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.fow":
+      tags:
+        - save
+      when:
+        - os: mac
+    "<home>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.save":
+      tags:
+        - save
+      when:
+        - os: mac
+  id:
+    lutris: touhou-blooming-soul
+    steamExtra:
+      - 4261310
+  steam:
+    id: 1970030
 Touhou Chaos of Black Loong:
   files:
     "<winAppData>/lonhong/DFLYT":
@@ -812937,6 +813062,8 @@ Tsun-Tsun VR:
   steam:
     id: 867090
 Tsundere Idol:
+  cloud:
+    steam: true
   installDir:
     TsundereIdol: {}
   launch:
@@ -854250,21 +854377,30 @@ Werewolf Voice - Party Game:
     gog: true
     steam: true
   files:
-    "<home>/.config/unity3d/Different Tales/Purgatory/Saves/*.json":
+    "<home>/.config/unity3d/Different Tales/Purgatory/Saves":
+      tags:
+        - save
       when:
         - os: linux
-          store: steam
-    "<home>/AppData/LocalLow/Different Tales/Purgatory/Saves/*.json":
+    "<home>/AppData/LocalLow/Different Tales/Purgatory/Saves":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
-    "<home>/Library/Application Support/Different Tales/Purgatory/Saves/*.json":
+    "<home>/Library/Application Support/Different Tales/Purgatory/Saves":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: mac
   gog:
     id: 1235178901
   id:
+    gogExtra:
+      - 1144409819
+      - 1376044607
     lutris: werewolf-the-apocalypse-purgatory
+    steamExtra:
+      - 2821430
   installDir:
     Purgatory: {}
   launch:
@@ -884805,6 +884941,20 @@ Zuma:
             store: steam
   steam:
     id: 3330
+Zuma Girls:
+  files:
+    "<base>/ZuMaGirl_Data/Config.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/ZuMaGirl_Data/File_UserSaveData*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1808780
 Zuma Legend VR:
   installDir:
     Zuma Legend VR: {}
