@@ -5092,6 +5092,7 @@
   launch:
     - executable: daisy.exe
 12590:
+  state: outdated
   installDir: Sprint Cars 2007
   launch:
     - executable: sc2007.exe
@@ -5448,6 +5449,7 @@
   nameLocalized:
     schinese: 幽灵行动
 15310:
+  state: outdated
   installDir: The Settlers Heritage of Kings
   launch:
     - executable: "bin\\SettlersHoK.exe"
@@ -6940,6 +6942,7 @@
   launch:
     - executable: FalloutNVLauncher.exe
 22450:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Hunted/DFGame/SaveData
@@ -8372,6 +8375,7 @@
   launch:
     - executable: AlienShooter.exe
 33110:
+  state: outdated
   installDir: Alien Shooter - Revisited
   launch:
     - executable: AlienShooter.exe
@@ -17710,6 +17714,7 @@
       executable: "./saintsrow4"
       type: default
 206440:
+  state: outdated
   cloud:
     saves:
       - path: To the Moon - Freebird Games
@@ -23657,6 +23662,7 @@
       description: Launch
       executable: Launcher.exe
 224060:
+  state: outdated
   installDir: Deadpool
   launch:
     - executable: "Binaries\\DP.exe"
@@ -34263,6 +34269,7 @@
       description: Launch
       executable: Legend of Grimrock 2.app
 251770:
+  state: outdated
   cloud:
     saves:
       - path: saves/
@@ -66025,6 +66032,7 @@
       description: Launch
       executable: rampage.app
 312920:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Rugby League Live 3
@@ -153428,6 +153436,7 @@
       executable: BunkerPunks.app
       type: default
 446150:
+  state: outdated
   installDir: GUNS UP
   launch:
     - config:
@@ -194538,6 +194547,7 @@
       executable: QoT.sh
       type: none
 524220:
+  state: outdated
   cloud:
     saves:
       - path: My Games/NieR_Automata/
@@ -212266,6 +212276,7 @@
       executable: ViciousCircle.exe
       type: default
 556480:
+  state: outdated
   cloud:
     saves:
       - path: My Games/Rugby League Live 4
@@ -332166,6 +332177,7 @@
 785140: {}
 785240: {}
 785260:
+  state: outdated
   cloud:
     saves:
       - path: "Sumo Digital Ltd/{64BitSteamID}/TSR/Profiles"
@@ -352922,6 +352934,7 @@
       executable: FPSAimTrainer.exe
       type: default
 824280:
+  state: outdated
   cloud:
     saves:
       - path: MJST/Saved/SaveGames
@@ -376898,6 +376911,7 @@
       executable: Project VR Wild Hunt.exe
       type: vr
 872670:
+  state: outdated
   cloud:
     saves:
       - path: Pandemic/Saved/SaveGames
@@ -386182,6 +386196,7 @@
       executable: Ilhumia.app/Contents/MacOS/Ilhumia
       type: default
 890880:
+  state: outdated
   installDir: FROSTBITE Deadly Climate
   launch:
     - config:
@@ -483304,6 +483319,7 @@
       executable: Milk.exe
       type: default
 1102130:
+  state: outdated
   installDir: Florence
   launch:
     - config:
@@ -488067,6 +488083,7 @@
       executable: The Stranger.app
       type: default
 1113120:
+  state: outdated
   cloud:
     saves:
       - path: BulwarkStudios/Ixion/Saves
@@ -504827,6 +504844,8 @@
       executable: The Powder Toy.app/Contents/MacOS/powder
       type: default
       workingdir: userdata
+1148360:
+  state: outdated
 1148390:
   installDir: Alien Earth
   launch:
@@ -528929,6 +528948,7 @@
       executable: Turnip Boy Commits Tax Evasion.x86_64
       type: none
 1205480:
+  state: outdated
   cloud:
     saves:
       - path: MJST2/Saved/SaveGames
@@ -532855,6 +532875,8 @@
   launch:
     - executable: Gorilla Town.exe
       type: default
+1217570:
+  state: outdated
 1217580:
   installDir: Green Elephant Epilogue
   launch:
@@ -541071,6 +541093,7 @@
       executable: btdb2_game.app
       type: default
 1276760:
+  state: outdated
   cloud:
     saves:
       - path: "BANDAI NAMCO Entertainment\\DRAGON BALL THE BREAKERS\\Saved\\SaveGames\\{Steam3AccountID}"
@@ -547378,6 +547401,7 @@
       executable: Quantum.exe
       type: default
 1328660:
+  state: outdated
   installDir: Need For Speed Hot Pursuit Remastered
   launch:
     - executable: "steam2ea://launchgame/1328660?platform=steam&theme=NFSHP"
@@ -556266,6 +556290,7 @@
       executable: Power to the People Demo.exe
       type: option1
 1413480:
+  state: outdated
   cloud:
     saves:
       - path: "Sega/smt3hd/{Steam3AccountID}"
@@ -566183,6 +566208,8 @@
       config:
         oslist: linux
       executable: SinsOfTheSires
+1524650:
+  state: outdated
 1525330:
   cloud:
     saves:
@@ -568062,6 +568089,8 @@
         oslist: windows
       executable: Retro Classix Express Raider.exe
       type: none
+1549160:
+  state: outdated
 1549180:
   installDir: Propnight
   launch:
@@ -568416,6 +568445,7 @@
     schinese: 叛道武士
     tchinese: 叛道武士
 1551980:
+  state: outdated
   cloud:
     saves:
       - path: Hellraiser/Saved/
@@ -570541,6 +570571,8 @@
       description: Play Twisted Tower
       executable: Twisted Tower.exe
       type: default
+1576130:
+  state: outdated
 1576240:
   installDir: The Shadow of Yidhra
   launch:
@@ -575411,6 +575443,8 @@
   installDir: Slime Girl Smoothies
   launch:
     - executable: SlimegirlMixer.exe
+1630490:
+  state: outdated
 1630740:
   installDir: Silent Night - A Christmas Delivery
   launch:
@@ -578050,6 +578084,8 @@
     - config:
         oslist: linux
       executable: MonsterRoadtrip.x86_64
+1665210:
+  state: outdated
 1665260:
   cloud:
     saves:
@@ -579306,6 +579342,8 @@
         oslist: windows
       executable: Ultimo Soccer UDC.exe
       type: default
+1678960:
+  state: outdated
 1679210:
   cloud:
     saves:
@@ -583995,6 +584033,7 @@
       executable: Death of the Reprobate.app
       type: default
 1740150:
+  state: outdated
   installDir: AWOL
   launch:
     - config:
@@ -591187,6 +591226,7 @@
       executable: RPG_001.exe
       type: default
 1845910:
+  state: outdated
   cloud:
     saves:
       - path: BioWare/Dragon Age The Veilguard Character Creator/save games
@@ -594107,6 +594147,7 @@
     schinese: 无限神速斩　勇者斗恶龙 达伊的大冒险
     tchinese: 無限神速斬　勇者鬥惡龍 達伊的大冒險
 1895880:
+  state: outdated
   cloud:
     saves:
       - path: "Ratchet & Clank - Rift Apart/{64BitSteamID}/"
@@ -600711,6 +600752,7 @@
         oslist: macos
       executable: LEGO Party.app
 1969440:
+  state: outdated
   installDir: Sunday Gold
   launch:
     - config:
@@ -603978,6 +604020,8 @@
   installDir: Nickelodeon All-Star Brawl 2
   launch:
     - executable: Nickelodeon All-Star Brawl 2.exe
+2017640:
+  state: outdated
 2018490:
   installDir: Veggie Menace
   launch:
@@ -604284,6 +604328,8 @@
     - config:
         oslist: windows
       executable: Bakso Simulator.exe
+2022290:
+  state: outdated
 2022360:
   cloud:
     saves:
@@ -607643,6 +607689,8 @@
   installDir: VIVIDLOPE
   launch:
     - executable: VIVIDLOPE.exe
+2078780:
+  state: outdated
 2079080:
   state: outdated
   cloud:
@@ -608883,6 +608931,8 @@
   nameLocalized:
     schinese: 叠叠高城 Pile Up!
     tchinese: 疊疊高城 Pile Up!
+2095300:
+  state: outdated
 2095340:
   cloud:
     saves:
@@ -633411,6 +633461,7 @@
   launch:
     - executable: supercross7.exe
 2581410:
+  state: outdated
   cloud:
     saves:
       - path: Stygian/Saved/SaveGames
@@ -647953,7 +648004,8 @@
     koreana: "귀무자2 (Onimusha 2: Samurai's Destiny)"
     schinese: "鬼武者2 (Onimusha 2: Samurai's Destiny)"
     tchinese: "鬼武者2 (Onimusha 2: Samurai's Destiny)"
-3046610: {}
+3046610:
+  state: outdated
 3047070:
   installDir: X-Out Resurfaced
   launch:

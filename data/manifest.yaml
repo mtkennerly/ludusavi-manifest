@@ -13472,6 +13472,8 @@ A.W.O.L.:
       when:
         - os: windows
         - os: linux
+  id:
+    lutris: awol
   installDir:
     AWOL: {}
   launch:
@@ -32871,6 +32873,20 @@ Alisa:
         - config
   steam:
     id: 1335530
+Alisa Quest:
+  files:
+    "<base>/www/save/file*.rpgsave":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/www/save/global.rpgsave":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1148360
 "Alisa: The Parting":
   steam:
     id: 3547910
@@ -35479,6 +35495,9 @@ Amairo Chocolate:
             store: steam
   steam:
     id: 1238680
+Amairo Chocolate 2:
+  steam:
+    id: 2022290
 Amalgam:
   files:
     "<base>/amalgam/cfg/config.cfg":
@@ -105329,6 +105348,25 @@ Breakout (2000):
     HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Atari/Breakout/Setup:
       tags:
         - config
+Breakout 13:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/2095300/remote/plot.sav":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<root>/userdata/<storeUserId>/2095300/remote/setting.sav":
+      tags:
+        - config
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 2099930
+  steam:
+    id: 2095300
 Breakout Beyond:
   cloud:
     epic: true
@@ -124330,6 +124368,12 @@ Castle of no Escape 2:
 Castle of the Winds (2026):
   cloud:
     steam: true
+  files:
+    "<base>/Saves/*.cwg":
+      tags:
+        - save
+      when:
+        - os: windows
   steam:
     id: 4313160
 Castle on the Coast:
@@ -132989,6 +133033,9 @@ Child of the Wind:
     Child of the Wind: {}
   steam:
     id: 490040
+Childhood Friends:
+  steam:
+    id: 1549160
 Children of Apollo:
   installDir:
     Children of Apollo: {}
@@ -274654,6 +274701,51 @@ Finding Paradise:
             store: steam
   steam:
     id: 337340
+"Finding Paradise (16:9 remaster)":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Serenity Forge/Finding Paradise/Savegame?.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Serenity Forge/Finding Paradise/UserSettings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 770780
+      - 1028530
+  installDir:
+    Finding Paradise: {}
+  launch:
+    "<base>/Finding Paradise/Finding Paradise.exe":
+      - when:
+          - os: windows
+            store: steam
+        workingDir: "<base>/Finding Paradise"
+    "<base>/FindingParadise.app/Contents/MacOS/steamshim_parent":
+      - arguments: FindingParadise.app/Contents/MacOS/mkxp
+        when:
+          - os: mac
+            store: steam
+    "<base>/steamshim/parent.amd64":
+      - arguments: "./FindingParadise.amd64"
+        when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/steamshim/parent.x86":
+      - arguments: "./FindingParadise.x86"
+        when:
+          - bit: 32
+            os: linux
+            store: steam
+  steam:
+    id: 337340
 Finding Teddy:
   installDir:
     FindingTeddy: {}
@@ -292392,6 +292484,8 @@ Frostage:
         - save
       when:
         - os: windows
+  id:
+    lutris: frostbite-deadly-climate
   installDir:
     FROSTBITE Deadly Climate: {}
   launch:
@@ -365993,6 +366087,7 @@ IXION:
   gog:
     id: 2014295976
   id:
+    lutris: ixion--1
     steamExtra:
       - 1869380
       - 2115940
@@ -367472,6 +367567,32 @@ Idol Showdown:
         - config
   steam:
     id: 1742020
+IdolDays:
+  files:
+    "<base>/savedata/save*.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/savedata/save*.png":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/savedata/saveg.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/savedata/system.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1527570882
+  steam:
+    id: 1576130
 Idols of Ash:
   installDir:
     IdolsOfAsh: {}
@@ -418945,6 +419066,22 @@ Lessaria:
 Lessons learned:
   steam:
     id: 918030
+Lessons with Chii-chan:
+  files:
+    "<winDocuments>/orcsoft/lessons with chii-chan":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/orcsoft/lessons with chii-chan/datasc.ksd":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1424863008
+  steam:
+    id: 1217570
 Let Hawaii Happen VR:
   installDir:
     Let Hawaii Happen VR: {}
@@ -433835,6 +433972,22 @@ Lovecraft Tales:
 Loveless cat:
   steam:
     id: 946190
+Lovelorn SanatoriumⅠ:
+  files:
+    "<home>/AppData/LocalLow/DSGame/Lovelorn Sanatorium Ⅰ/SaveData":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 2126820
+  registry:
+    HKEY_CURRENT_USER/Software/DSGame/Lovelorn Sanatorium Ⅰ:
+      tags:
+        - config
+  steam:
+    id: 2078780
 Lovely Crush:
   installDir:
     Lovely Crush: {}
@@ -502359,6 +502512,13 @@ NieR Replicant:
       - 583993
       - 583994
       - 1017430
+      - 3514130
+      - 3514210
+      - 3514270
+      - 3514280
+      - 3514300
+      - 3518710
+      - 4267420
   installDir:
     NieRAutomata: {}
   launch:
@@ -515487,6 +515647,14 @@ Office lovers:
             store: steam
   steam:
     id: 649730
+Officescape:
+  registry:
+    HKEY_CURRENT_USER/Software/b3boys/OFFICESCAPE:
+      tags:
+        - config
+        - save
+  steam:
+    id: 1678960
 Offroad Mania:
   installDir:
     Offroad Mania: {}
@@ -614582,6 +614750,7 @@ Rugby League Live 3:
         - os: windows
           store: steam
   id:
+    lutris: rugby-league-live-3
     steamExtra:
       - 312930
   installDir:
@@ -614601,6 +614770,8 @@ Rugby League Live 4:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: rugby-league-live-4
   installDir:
     Rugby League Live 4: {}
   launch:
@@ -623141,6 +623312,106 @@ Sakura Fantasy Chapter 1:
             store: steam
   steam:
     id: 375200
+Sakura Forest Girls:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1524650
+Sakura Forest Girls 2:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+    "<home>/.renpy/SakuraForestGirls2-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/SakuraForestGirls2-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+    "<winAppData>/RenPy/SakuraForestGirls2-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls2-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1630490
+Sakura Forest Girls 3:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+    "<home>/.renpy/SakuraForestGirls3-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/SakuraForestGirls3-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+    "<winAppData>/RenPy/SakuraForestGirls3-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls3-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1665210
 Sakura Fox Adventure:
   installDir:
     Sakura Fox Adventure: {}
@@ -623210,6 +623481,45 @@ Sakura Gozen:
           - store: steam
   steam:
     id: 3800850
+Sakura Gym Girls:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+        - os: linux
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+        - os: linux
+    "<home>/.renpy/SakuraGymGirls-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/SakuraGymGirls-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+    "<winAppData>/RenPy/SakuraGymGirls-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraGymGirls-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2017640
 Sakura Knight:
   installDir:
     SakuraKnight: {}
@@ -750234,22 +750544,12 @@ The Final Take:
     id: 400510
 The Finals:
   files:
-    "<winLocalAppData>/Discovery/Saved/Config/WindowsClient":
+    "<winLocalAppData>/Discovery/Saved":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Discovery/Saved/SaveGames":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Discovery_Entrophy/Saved/Config/WindowsClient":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Discovery_Entrophy/Saved/SaveGames":
+    "<winLocalAppData>/Discovery_Entrophy/Saved":
       tags:
         - config
       when:
@@ -766571,6 +766871,20 @@ The Neverhood:
     HKEY_LOCAL_MACHINE/SOFTWARE/DreamWorks Interactive/Neverhood/Saved Games:
       tags:
         - save
+The New Adventures of Zak McKracken:
+  files:
+    "<base>/acsetup.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/agssave.*":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: the-new-adventures-of-zak-mckracken
 The New Adventures of the Time Machine:
   files:
     "<base>/Save":

@@ -4147,6 +4147,7 @@ A.V.I.S:
   pageId: 156153
   steam: 1145480
 A.W.O.L.:
+  lutris: awol
   pageId: 173988
   steam: 1740150
   templates:
@@ -10563,6 +10564,11 @@ Alisa:
     - "{{Game data/config|Linux|{{p|linuxhome}}/.config/unity3d/CasperCroes/Alisa}}"
     - "{{Game data/saves|Windows|{{p|userprofile\\AppData\\LocalLow}}\\CasperCroes\\Alisa\\}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.config/unity3d/CasperCroes/Alisa}}"
+Alisa Quest:
+  pageId: 224571
+  steam: 1148360
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\www\\save\\file*.rpgsave|{{p|game}}\\www\\save\\global.rpgsave}}"
 "Alisa: The Parting":
   pageId: 211669
   steam: 3547910
@@ -11443,6 +11449,10 @@ Amairo Chocolate:
   gog: 1437926538
   pageId: 170771
   steam: 1238680
+Amairo Chocolate 2:
+  malformed: true
+  pageId: 224574
+  steam: 2022290
 Amalgam:
   pageId: 179553
   steam: 1389950
@@ -34409,6 +34419,16 @@ Breakout (2000):
   pageId: 209428
   templates:
     - "{{Game data/config|Windows|{{p|HKLM}}\\SOFTWARE\\{{p|wow64}}\\Atari\\Breakout\\Setup}}"
+Breakout 13:
+  cloud:
+    steam: true
+  pageId: 224597
+  steam: 2095300
+  steamSide:
+    - 2099930
+  templates:
+    - "{{Game data/config|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\2095300\\remote\\setting.sav}}"
+    - "{{Game data/saves|Steam|{{p|steam}}\\userdata\\{{p|uid}}\\2095300\\remote\\plot.sav}}"
 Breakout Beyond:
   cloud:
     epic: true
@@ -40719,6 +40739,8 @@ Castle of the Winds (2026):
     steam: true
   pageId: 224520
   steam: 4313160
+  templates:
+    - "{{Game data/saves|Windows|{{p|game}}\\Saves\\*.cwg}}"
 Castle on the Coast:
   cloud:
     gog: true
@@ -43443,6 +43465,10 @@ Child of Light:
 Child of the Wind:
   pageId: 61662
   steam: 490040
+Childhood Friends:
+  malformed: true
+  pageId: 224576
+  steam: 1549160
 Children of Apollo:
   pageId: 68196
   steam: 652040
@@ -90090,6 +90116,17 @@ Finding Paradise:
     - "{{Game data/saves|Windows|{{p|appdata}}\\Finding Paradise - Freebird Games\\}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/Application Support/freebirdgames/findingparadise}}"
     - "{{Game data/saves|Linux|{{P|xdgdatahome}}/freebirdgames/findingparadise/}}"
+"Finding Paradise (16:9 remaster)":
+  cloud:
+    steam: true
+  pageId: 224603
+  steam: 337340
+  steamSide:
+    - 770780
+    - 1028530
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Serenity Forge\\Finding Paradise\\UserSettings.dat}}"
+    - "{{Game data/saves|Windows|{{p|userprofile}}\\AppData\\LocalLow\\Serenity Forge\\Finding Paradise\\Savegame?.dat}}"
 Finding Teddy:
   pageId: 28514
   steam: 259600
@@ -95669,6 +95706,7 @@ Frostage:
   pageId: 132032
   steam: 920860
 "Frostbite: Deadly Climate":
+  lutris: frostbite-deadly-climate
   pageId: 100286
   steam: 890880
   templates:
@@ -119909,6 +119947,7 @@ IXION:
     gog: true
     steam: true
   gog: 2014295976
+  lutris: ixion--1
   pageId: 175435
   steam: 1113120
   steamSide:
@@ -120353,6 +120392,13 @@ Idol Showdown:
     - "{{Game data/config|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\1742020\\}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\appdata\\locallow}}\\BestoGameStudios\\Idol Showdown\\Saves}}"
     - "{{Game data/saves|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\1742020\\}}"
+IdolDays:
+  gog: 1527570882
+  pageId: 224577
+  steam: 1576130
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\savedata\\system.dat|{{p|game}}\\savedata\\saveg.dat}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\savedata\\save*.dat|{{p|game}}\\savedata\\save*.png}}"
 Idols of Ash:
   pageId: 217944
   steam: 4450800
@@ -137455,6 +137501,13 @@ Lessaria:
 Lessons learned:
   pageId: 108286
   steam: 918030
+Lessons with Chii-chan:
+  gog: 1424863008
+  pageId: 224564
+  steam: 1217570
+  templates:
+    - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\orcsoft\\lessons with chii-chan\\datasc.ksd}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\Documents}}\\orcsoft\\lessons with chii-chan\\}}"
 Let Hawaii Happen VR:
   pageId: 52205
   steam: 534460
@@ -142263,6 +142316,14 @@ Lovecraft Tales:
 Loveless cat:
   pageId: 121192
   steam: 946190
+Lovelorn SanatoriumⅠ:
+  pageId: 224590
+  steam: 2078780
+  steamSide:
+    - 2126820
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\DSGame\\Lovelorn Sanatorium Ⅰ}}"
+    - "{{Game data/saves|Windows|{{p|userprofile\\appdata\\locallow}}\\DSGame\\Lovelorn Sanatorium Ⅰ\\SaveData\\}}"
 Lovely Crush:
   pageId: 218653
   steam: 2248580
@@ -165092,6 +165153,13 @@ NieR Replicant:
     - 583993
     - 583994
     - 1017430
+    - 3514130
+    - 3514210
+    - 3514270
+    - 3514280
+    - 3514300
+    - 3518710
+    - 4267420
   templates:
     - "{{Game data/config|Microsoft Store|{{p|userprofile\\Documents}}\\My Games\\NieR_Automata_PC\\}}"
     - "{{Game data/config|Steam|{{p|userprofile\\Documents}}\\My Games\\NieR_Automata\\}}"
@@ -169485,6 +169553,12 @@ Office lovers:
 "OfficeBots: Reality Bytes VR":
   pageId: 66997
   steam: 649730
+Officescape:
+  pageId: 224579
+  steam: 1678960
+  templates:
+    - "{{Game data/config|Windows|{{p|hkcu}}\\Software\\b3boys\\OFFICESCAPE}}"
+    - "{{Game data/saves|Windows|{{p|hkcu}}\\Software\\b3boys\\OFFICESCAPE}}"
 Official Formula 1 Racing:
   pageId: 24655
 Offroad Mania:
@@ -179018,6 +179092,8 @@ Pharaoh Rebirth+:
     - "{{Game data/saves|Windows|{{p|game}}\\data\\config\\}}"
 "Pharaoh's Ascent":
   pageId: 215619
+"Pharaoh's Revenge":
+  pageId: 224568
 "Pharaoh's Tomb":
   pageId: 30447
   steam: 358330
@@ -202111,6 +202187,7 @@ Rugby League Live:
 Rugby League Live 3:
   cloud:
     steam: true
+  lutris: rugby-league-live-3
   pageId: 46240
   steam: 312920
   steamSide:
@@ -202118,6 +202195,7 @@ Rugby League Live 3:
 Rugby League Live 4:
   cloud:
     steam: true
+  lutris: rugby-league-live-4
   pageId: 64908
   steam: 556480
 Rugby League Team Manager 2015:
@@ -204934,6 +205012,28 @@ Sakura Fantasy Chapter 1:
     - "{{Game data/saves|Windows|{{P|game}}\\game\\saves\\*.save|{{P|appdata}}\\RenPy\\Sakura_Fantasy1499\\*.save}}"
     - "{{Game data/saves|OS X|{{p|osxhome}}/Library/RenPy/Sakura_Fantasy1499/*.save}}"
     - "{{Game data/saves|Linux|{{p|linuxhome}}/.renpy/Sakura_Fantasy1499/*.save}}"
+Sakura Forest Girls:
+  pageId: 224583
+  steam: 1524650
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\RenPy\\SakuraForestGirls-1564659446\\persistent|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\RenPy\\SakuraForestGirls-1564659446\\*.save|{{p|appdata}}\\RenPy\\SakuraForestGirls-1564659446\\persistent|{{p|game}}\\game\\saves\\*.save|{{p|game}}\\game\\saves\\persistent}}"
+Sakura Forest Girls 2:
+  pageId: 224584
+  steam: 1630490
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\RenPy\\SakuraForestGirls2-1564659446\\persistent|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/config|Linux|{{p|linuxhome}}/.renpy/SakuraForestGirls2-1564659446/persistent}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\RenPy\\SakuraForestGirls2-1564659446\\*.save|{{p|appdata}}\\RenPy\\SakuraForestGirls2-1564659446\\persistent|{{p|game}}\\game\\saves\\*.save|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/saves|Linux|{{p|linuxhome}}/.renpy/SakuraForestGirls2-1564659446/*.save|{{p|linuxhome}}/.renpy/SakuraForestGirls2-1564659446/persistent}}"
+Sakura Forest Girls 3:
+  pageId: 224585
+  steam: 1665210
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\RenPy\\SakuraForestGirls3-1564659446\\persistent|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/config|Linux|{{p|linuxhome}}/.renpy/SakuraForestGirls3-1564659446/persistent}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\RenPy\\SakuraForestGirls3-1564659446\\*.save|{{p|appdata}}\\RenPy\\SakuraForestGirls3-1564659446\\persistent|{{p|game}}\\game\\saves\\*.save|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/saves|Linux|{{p|linuxhome}}/.renpy/SakuraForestGirls3-1564659446/*.save|{{p|linuxhome}}/.renpy/SakuraForestGirls3-1564659446/persistent}}"
 Sakura Fox Adventure:
   pageId: 148447
   steam: 1157640
@@ -204948,6 +205048,14 @@ Sakura Gozen:
     steam: true
   pageId: 213968
   steam: 3800850
+Sakura Gym Girls:
+  pageId: 224589
+  steam: 2017640
+  templates:
+    - "{{Game data/config|Windows|{{p|appdata}}\\RenPy\\SakuraGymGirls-1564659446\\persistent|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/config|Linux|{{p|linuxhome}}/.renpy/SakuraGymGirls-1564659446/persistent|{{p|game}}/game/saves/persistent}}"
+    - "{{Game data/saves|Windows|{{p|appdata}}\\RenPy\\SakuraGymGirls-1564659446\\*.save|{{p|appdata}}\\RenPy\\SakuraGymGirls-1564659446\\persistent|{{p|game}}\\game\\saves\\*.save|{{p|game}}\\game\\saves\\persistent}}"
+    - "{{Game data/saves|Linux|{{p|linuxhome}}/.renpy/SakuraGymGirls-1564659446/*.save|{{p|linuxhome}}/.renpy/SakuraGymGirls-1564659446/persistent|{{p|game}}/game/saves/*.save|{{p|game}}/game/saves/persistent}}"
 Sakura Knight:
   pageId: 156574
   steam: 1209330
@@ -246160,7 +246268,7 @@ The Finals:
   pageId: 181915
   steam: 2073850
   templates:
-    - "{{Game data/config|Windows|{{p|localappdata}}\\Discovery\\Saved\\Config\\WindowsClient\\|{{p|localappdata}}\\Discovery\\Saved\\SaveGames\\|{{p|localappdata}}\\Discovery_Entrophy\\Saved\\Config\\WindowsClient\\|{{p|localappdata}}\\Discovery_Entrophy\\Saved\\SaveGames\\}}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\Discovery\\Saved\\|{{p|localappdata}}\\Discovery_Entrophy\\Saved\\}}"
 The Finnish Virtual Art Gallery:
   pageId: 121521
   steam: 745450
@@ -251583,6 +251691,12 @@ The Neverhood:
   templates:
     - "{{Game data/config|Windows|{{p|hklm}}\\SOFTWARE\\DreamWorks Interactive\\Neverhood\\MusicOn}}"
     - "{{Game data/saves|Windows|{{p|hklm}}\\SOFTWARE\\DreamWorks Interactive\\Neverhood\\Saved Games\\}}"
+The New Adventures of Zak McKracken:
+  lutris: the-new-adventures-of-zak-mckracken
+  pageId: 224573
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\acsetup.cfg}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\agssave.*}}"
 The New Adventures of the Time Machine:
   pageId: 163952
   templates:
@@ -255513,6 +255627,8 @@ The Thing With Mistletoes:
 "The Thing: Space X":
   pageId: 70174
   steam: 709700
+The Third Courier:
+  pageId: 224566
 The Third Pig:
   pageId: 204021
   steam: 3316090
@@ -263103,6 +263219,8 @@ Tour de France 2026:
   templates:
     - "{{Game data/config|Windows|{{P|localappdata}}\\Tour de France 2026\\Saved\\Config\\Windows}}"
     - "{{Game data/saves|Windows|{{P|appdata}}/Tour de France 2026/}}"
+Touring Car Champions:
+  pageId: 224588
 Touring Karts:
   cloud:
     steam: true
