@@ -1672,6 +1672,7 @@
   launch:
     - executable: SteamRun.exe
 2910:
+  state: outdated
   installDir: Fleet Command
   launch:
     - executable: SteamRun.exe
@@ -2959,6 +2960,7 @@
   launch:
     - executable: Ducati.exe
 6290:
+  state: outdated
   installDir: Alien Shooter Vengeance
   launch:
     - executable: AlienShooter.exe
@@ -4744,6 +4746,7 @@
   launch:
     - executable: Nikopol.exe
 11390:
+  state: outdated
   installDir: Crash Time II
   launch:
     - executable: BurningWheels.exe
@@ -6828,6 +6831,7 @@
       description: "Penumbra: Black Plague"
       executable: blackplague
 22130:
+  state: outdated
   installDir: Hearts of Iron 2 Complete Pack
   launch:
     - executable: hoi2.exe
@@ -7059,6 +7063,7 @@
   launch:
     - executable: Imperium Romanum.exe
 23420:
+  state: outdated
   installDir: Europa Universalis Rome
   launch:
     - executable: RomeGame.exe
@@ -7068,6 +7073,7 @@
   launch:
     - executable: Rome.exe
 23460:
+  state: outdated
   installDir: Ceville
   launch:
     - executable: Ceville.exe
@@ -7137,6 +7143,7 @@
     - arguments: "Updates:enable=0 Updates:PatchSelf=1 campaignID=1063044 promoID=132 launchArgs=-STEAM_ENABLED launchPoint=steam"
       executable: LaunchPad.exe
 24240:
+  state: outdated
   installDir: PAYDAY The Heist
   launch:
     - config:
@@ -7472,6 +7479,7 @@
         oslist: macos
       executable: BaboInvasion.app
 25800:
+  state: outdated
   installDir: Europa Universalis III - Complete
   launch:
     - config:
@@ -7514,6 +7522,7 @@
     - executable: "bin\\Game.exe"
       workingdir: bin
 25890:
+  state: outdated
   installDir: Hearts of Iron 3
   launch:
     - config:
@@ -8366,6 +8375,7 @@
   launch:
     - executable: re2.exe
 33100:
+  state: outdated
   cloud:
     saves:
       - path: saves/
@@ -8380,14 +8390,17 @@
   launch:
     - executable: AlienShooter.exe
 33120:
+  state: outdated
   installDir: Alien Shooter 2 - Reloaded
   launch:
     - executable: AlienShooter.exe
 33130:
+  state: outdated
   installDir: Zombie Shooter
   launch:
     - executable: ZombieShooter.exe
 33180:
+  state: outdated
   installDir: Zombie Shooter 2
   launch:
     - config:
@@ -8489,6 +8502,7 @@
   launch:
     - executable: Patrician3.exe
 33580:
+  state: outdated
   installDir: The Great Art Race
   launch:
     - executable: TGAR.exe
@@ -8568,6 +8582,7 @@
     italian: Broken Sword 3 - Il Sonno Del Drago (2003)
     spanish: Broken Sword 3 - El Sueño del Dragón (2003)
 33620:
+  state: outdated
   installDir: Crash Time III
   launch:
     - executable: HighwayNights.exe
@@ -10666,14 +10681,17 @@
   launch:
     - executable: bond.exe
 42810:
+  state: outdated
   installDir: For The Glory
   launch:
     - executable: FTG.exe
 42830:
+  state: outdated
   installDir: Achtung Panzer - Kharkov 1943
   launch:
     - executable: starter.exe
 42850:
+  state: outdated
   installDir: Arsenal of Democracy
   launch:
     - executable: aodgame.exe
@@ -10708,10 +10726,12 @@
     - description: "Lionheart - King's Crusade Multiplayer"
       executable: LionHeartMulti.exe
 42960:
+  state: outdated
   installDir: Victoria 2
   launch:
     - executable: victoria2.exe
 42980:
+  state: outdated
   installDir: Victoria Revolutions
   launch:
     - executable: Victoria.exe
@@ -10810,6 +10830,7 @@
   launch:
     - executable: Binaries/Win32/HauntedGame.exe
 43500:
+  state: outdated
   installDir: M.U.D. TV
   launch:
     - executable: MudTV.exe
@@ -12338,6 +12359,7 @@
       description: Run Settings Launcher
       executable: Launcher.bin.x86_64
 57400:
+  state: outdated
   installDir: Batman2
   launch:
     - executable: "Binaries\\Win32\\BatmanAC.exe"
@@ -13964,6 +13986,7 @@
   launch:
     - executable: DOA.exe
 73170:
+  state: outdated
   installDir: Darkest Hour A HOI Game
   launch:
     - executable: Darkest Hour Launcher.exe
@@ -17351,6 +17374,7 @@
     - executable: StardockLauncher.exe
       type: default
 204940:
+  state: outdated
   installDir: Crusader Kings
   launch:
     - executable: Crusaders.exe
@@ -17883,6 +17907,7 @@
     - description: Editor
       executable: "Bin\\RecurringEvilEditor.exe"
 207000:
+  state: outdated
   installDir: Alien Spidy
   launch:
     - config:
@@ -18210,6 +18235,7 @@
         oslist: windows
       executable: bumbledore.exe
 207730:
+  state: outdated
   installDir: Arena Wars 2
   launch:
     - executable: ArenaWars.exe
@@ -19352,6 +19378,7 @@
     - description: Stage Editor
       executable: CTStageEditor.exe
 211010:
+  state: outdated
   installDir: Alien Shooter 2 Conscription
   launch:
     - config:
@@ -21134,6 +21161,7 @@
       description: Launch
       executable: Gateways
 216390:
+  state: outdated
   installDir: Elemental Fallen Enchantress
   launch:
     - description: Launch game
@@ -25086,6 +25114,7 @@
       description: Launch H&G
       executable: hngsteamlauncher.exe
 228260:
+  state: outdated
   cloud:
     saves:
       - path: My Games/LegendaryHeroes/Saves
@@ -27575,6 +27604,7 @@
       description: Launch
       executable: Super Sanctum TD.app
 235320:
+  state: outdated
   cloud:
     saves:
       - path: UserProfiles/
@@ -30057,6 +30087,7 @@
       description: Launch
       executable: Middle Earth Shadow of Mordor.app
 241990:
+  state: outdated
   cloud:
     saves:
       - path: "My Games\\SorcererKing\\Saves"
@@ -37932,6 +37963,7 @@
       description: Launch
       executable: Talisman.exe
 258220:
+  state: outdated
   installDir: Blood Knights
   launch:
     - config:
@@ -56695,6 +56727,7 @@
       executable: "ScummVM_Linux\\launch_freddiwaterworries.sh"
       workingdir: "ScummVM_Linux\\"
 294590:
+  state: outdated
   installDir: Wars and Warriors - Joan of Arc
   launch:
     - config:
@@ -64541,6 +64574,7 @@
       executable: "Grand Ages Medieval.app\\Contents\\MacOS\\Grand Ages Medieval"
       type: none
 310490:
+  state: outdated
   installDir: Crookz
   launch:
     - config:
@@ -66567,6 +66601,7 @@
       executable: hl2.exe
       type: none
 313330:
+  state: outdated
   installDir: 4x4 Dream Race
   launch:
     - config:
@@ -89193,6 +89228,7 @@
       description: Launch
       executable: Cosmos.exe
 347230:
+  state: outdated
   installDir: 1942 - The Pacific Air War
   launch:
     - arguments: "-conf dosbox_1942_TPAW.conf -conf dosbox_1942_TPAW_launch_windows.conf -noconsole"
@@ -92921,6 +92957,7 @@
       executable: PoppyKart.exe
       type: none
 352550:
+  state: outdated
   cloud:
     saves:
       - path: REBORN/Urban Empire/Save
@@ -104099,6 +104136,7 @@
       description: Launch
       executable: polybridge.x86_64
 367500:
+  state: outdated
   installDir: DDDA
   launch:
     - description: Launch
@@ -129074,6 +129112,7 @@
       executable: relive.app
       type: default
 404590:
+  state: outdated
   cloud:
     saves:
       - path: Games Farm s_r_o_/Vikings_ Wolves of Midgard/saves
@@ -132979,6 +133018,7 @@
       executable: epic.app/Contents/MacOS/epic
       type: default
 410540:
+  state: outdated
   installDir: Starlord
   launch:
     - arguments: "-conf dosbox_starlord.conf -conf dosbox_starlord_launch_windows.conf -noconsole"
@@ -133564,6 +133604,7 @@
       executable: "SYSTEM\\MenofValor.exe"
       type: none
 411370:
+  state: outdated
   cloud:
     saves:
       - path: System
@@ -145961,6 +146002,7 @@
       executable: Rhino.exe
       type: none
 433280:
+  state: outdated
   installDir: Warlords Battlecry III
   launch:
     - config:
@@ -178792,6 +178834,7 @@
       executable: Adventures_On_The_Polluted_Islands.exe
       type: none
 496730:
+  state: outdated
   cloud:
     saves:
       - path: My Games/SorcererKingRivals/Saves
@@ -203257,6 +203300,7 @@
       executable: ColdWaters.app
       type: none
 541230:
+  state: outdated
   installDir: AlienShooterTD
   launch:
     - config:
@@ -207699,6 +207743,7 @@
       executable: bin/client-32.exe
       type: default
 549080:
+  state: outdated
   cloud:
     saves:
       - path: users/profiles/cloud
@@ -253942,6 +253987,7 @@
     japanese: 限界凸記 モエロクロニクル
     tchinese: 極限凸記　萌萌編年史
 638200:
+  state: outdated
   installDir: Capitalism 2
   launch:
     - config:
@@ -369705,6 +369751,7 @@
       executable: Secret Neighbour.exe
       type: default
 859580:
+  state: outdated
   installDir: ImperatorRome
   launch:
     - arguments: "-nakama"
@@ -438467,6 +438514,7 @@
     schinese: 泠：落日孤行
     tchinese: 泠：落日孤行
 1007400:
+  state: outdated
   installDir: Alien Shooter 2 - The Legend
   launch:
     - config:
@@ -499440,6 +499488,7 @@
     - executable: DREAMO.exe
       type: none
 1137350:
+  state: outdated
   cloud:
     saves:
       - path: Filament/Saved/SaveGames
@@ -550371,6 +550420,7 @@
   nameLocalized:
     tchinese: Kreed / 異界戰士
 1351450:
+  state: outdated
   installDir: Steel Fury Kharkov 1942
   launch:
     - config:
@@ -554197,6 +554247,7 @@
     schinese: 爱，死亡和小猪
     tchinese: 愛，死和小豬
 1386780:
+  state: outdated
   cloud:
     saves:
       - path: SomaSim/City of Gangsters/saves
@@ -573240,6 +573291,7 @@
       executable: sumosteam.exe
       type: default
 1604250:
+  state: outdated
   installDir: Tortuga
   launch:
     - config:
@@ -580063,6 +580115,7 @@
       executable: LastCloudia.exe
       type: default
 1687700:
+  state: outdated
   cloud:
     saves:
       - path: "Synetic/CrashTime5/SavedGame/STORE00000001/{64BitSteamID}"
@@ -627073,7 +627126,8 @@
         oslist: windows
       executable: CursedCafe.exe
       type: default
-2439280: {}
+2439280:
+  state: outdated
 2439770: {}
 2439780:
   cloud:
@@ -663171,6 +663225,7 @@
         oslist: windows
       executable: Front Mission 3 Remake.exe
 3796960:
+  state: outdated
   cloud:
     saves:
       - path: my games/ElementalReforged/Saves

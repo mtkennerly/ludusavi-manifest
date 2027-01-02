@@ -159727,6 +159727,8 @@ Crash Time 2:
         - save
       when:
         - os: windows
+  id:
+    lutris: crash-time-ii
   installDir:
     Crash Time II: {}
   launch:
@@ -239327,6 +239329,8 @@ Elemental War 2:
   id:
     gogExtra:
       - 1448987168
+    steamExtra:
+      - 225700
   installDir:
     Elemental Fallen Enchantress: {}
   launch:
@@ -239336,13 +239340,23 @@ Elemental War 2:
   steam:
     id: 216390
 "Elemental: Reforged":
+  cloud:
+    steam: true
   files:
-    "<winDocuments>/my games/ElementalReforged/Saves/**/*.EleSav":
+    "<winDocuments>/My Games/ElementalReforged/Saves/*.EleSav":
+      tags:
+        - save
       when:
-        - store: steam
-    "<winDocuments>/my games/ElementalReforged/Saves/Campaign/*.EleSav":
+        - os: windows
+    "<winDocuments>/My Games/ElementalReforged/Saves/Campaign/*.EleSav":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+  id:
+    steamExtra:
+      - 4561820
+      - 5781360
   installDir:
     Elemental Reforged: {}
   launch:
@@ -877762,6 +877776,8 @@ Ys Seven:
         - os: windows
   gog:
     id: 1344324173
+  id:
+    lutris: ys-seven
   installDir:
     Ys SEVEN: {}
   launch:
@@ -884440,6 +884456,20 @@ Zone 22:
             store: steam
   steam:
     id: 321390
+Zone 66:
+  files:
+    "<base>/HIGHS.Z66":
+      tags:
+        - save
+      when:
+        - os: dos
+    "<base>/PREFS.Z66":
+      tags:
+        - config
+      when:
+        - os: dos
+  id:
+    lutris: zone-66
 Zone Anomaly:
   steam:
     id: 979830

@@ -51956,6 +51956,7 @@ Crash Time:
     - "{{Game data/config|Windows|{{p|game}}\\Config.ini|{{p|game}}\\CtrlMappings.ini}}"
     - "{{Game data/saves|Windows|{{p|game}}\\C11-Saves\\}}"
 Crash Time 2:
+  lutris: crash-time-ii
   pageId: 32995
   steam: 11390
   templates:
@@ -78125,12 +78126,21 @@ Elemental War 2:
     - 1448987168
   pageId: 36410
   steam: 216390
+  steamSide:
+    - 225700
   templates:
     - "{{Game data/config|Windows|{{P|userprofile\\Documents}}\\My Games\\FallenEnchantress\\Prefs.ini}}"
     - "{{Game data/saves|Windows|{{P|userprofile\\Documents}}\\My Games\\FallenEnchantress\\Saves\\}}"
 "Elemental: Reforged":
+  cloud:
+    steam: true
   pageId: 210091
   steam: 3796960
+  steamSide:
+    - 4561820
+    - 5781360
+  templates:
+    - "{{Game data/saves|Windows|{{p|userprofile\\documents}}\\My Games\\ElementalReforged\\Saves\\*.EleSav|{{p|userprofile\\documents}}\\My Games\\ElementalReforged\\Saves\\Campaign\\*.EleSav}}"
 Elementallis:
   cloud:
     steam: true
@@ -289542,6 +289552,7 @@ Ys Seven:
     gog: true
     steam: true
   gog: 1344324173
+  lutris: ys-seven
   pageId: 67627
   steam: 587100
   templates:
@@ -291737,6 +291748,12 @@ Zone 10:
 Zone 22:
   pageId: 47029
   steam: 321390
+Zone 66:
+  lutris: zone-66
+  pageId: 224606
+  templates:
+    - "{{Game data/config|DOS|{{p|game}}\\PREFS.Z66<ref>Binary file holding the options menu settings and game speed. It is only written when leaving through \"Exit to DOS\" in the main menu. Verified on the European CD-ROM version, January 1, 2027.</ref>}}"
+    - "{{Game data/saves|DOS|{{p|game}}\\HIGHS.Z66<ref>High scores only. Verified on the European CD-ROM version, January 1, 2027.</ref>}}"
 Zone Anomaly:
   pageId: 132905
   steam: 979830
