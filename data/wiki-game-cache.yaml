@@ -30272,11 +30272,15 @@ Blighted:
   pageId: 205209
   steam: 2974160
 Blighten:
+  lutris: blighten
   pageId: 220369
   steam: 4462580
   steamSide:
     - 4587240
     - 4905910
+  templates:
+    - "{{Game data/config|Windows|{{p|game}}\\config.ini}}"
+    - "{{Game data/saves|Windows|{{p|game}}\\Saves\\}}"
 Blightmare:
   cloud:
     steam: true
@@ -34524,8 +34528,8 @@ Breed:
   pageId: 148753
   steam: 1161770
   templates:
-    - "{{Game data/config|Windows|{{p|localappdata}}\\OBF\\Saved\\Config\\WindowsNoEditor\\}}"
-    - "{{Game data/saves|Windows|{{p|localappdata}}\\OBF\\Saved\\SaveGames\\}}"
+    - "{{Game data/config|Windows|{{p|localappdata}}\\BOTN\\Saved\\Config\\WindowsNoEditor\\}}"
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\BOTN\\Saved\\SaveGames\\}}"
 Breeding Village:
   pageId: 205223
   steam: 1061490
@@ -55508,8 +55512,13 @@ Curse of the Crescent Isle DX:
     - "{{Game data/config|Windows|{{p|game}}\\CurseDXSettings.sav}}"
     - "{{Game data/saves|Windows|{{p|game}}\\SaveFile.sav}}"
 Curse of the Crimson Stag:
+  cloud:
+    steam: true
+  lutris: curse-of-the-crimson-stag
   pageId: 216432
   steam: 4669670
+  steamSide:
+    - 4669700
 Curse of the Dead Gods:
   cloud:
     gog: true
@@ -74967,6 +74976,20 @@ Dying Light 2 Stay Human:
   lutris: dying-light-the-beast
   pageId: 197178
   steam: 3008130
+  steamSide:
+    - 3061860
+    - 3592040
+    - 3707620
+    - 3707630
+    - 3707640
+    - 3707650
+    - 3707710
+    - 4355450
+    - 4355460
+    - 4355470
+    - 4355480
+    - 4537200
+    - 5202030
   templates:
     - "{{Game data/config|Steam|{{P|steam}}\\userdata\\{{P|uid}}\\3008130\\remote\\out\\profiles}}"
     - "{{Game data/config|Windows|{{p|userprofile\\Documents}}\\dying light the beast\\out}}"
@@ -135346,6 +135369,9 @@ Late at night:
 "Late'O'Clock":
   pageId: 120792
   steam: 964180
+"Latent: Fragment 01":
+  pageId: 224609
+  steam: 5623160
 Later:
   pageId: 155815
   steam: 1184720
@@ -144783,6 +144809,13 @@ Maelstrom:
   templates:
     - "{{Game data/config|Windows|{{P|game}}/Game.ini}}"
     - "{{Game data/saves|Windows|{{P|game}}/Resource/Saves}}"
+"Maelstrom: The Battle for Earth Begins Enhanced":
+  cloud:
+    steam: true
+  pageId: 224614
+  steam: 3666300
+  templates:
+    - "{{Game data/saves|Windows|{{p|localappdata}}\\Maelstrom\\}}"
 Maestro:
   pageId: 198897
   steam: 2701700
@@ -151472,6 +151505,9 @@ Metro 2039:
   lutris: metro-2039
   pageId: 215675
   steam: 2590240
+  steamSide:
+    - 4177190
+    - 5332130
 Metro Awakening:
   cloud:
     steam: true
@@ -176528,6 +176564,8 @@ Parked In The Dark:
 "Parker & Lane: Twisted Minds":
   pageId: 125464
   steam: 739170
+Parker Brothers Classic Card Games:
+  pageId: 224611
 Parking 3D:
   cloud:
     steam: true

@@ -1079,6 +1079,7 @@
     - arguments: "-steam"
       executable: mm.exe
 2200:
+  state: outdated
   cloud:
     saves:
       - path: baseq3
@@ -2206,6 +2207,7 @@
   launch:
     - executable: "Bin\\StarTrekDAC.exe"
 4420:
+  state: outdated
   installDir: Silverfall
   launch:
     - executable: Silverfall.exe
@@ -2220,6 +2222,7 @@
   launch:
     - executable: "BIN\\cld.exe"
 4470:
+  state: outdated
   installDir: Silverfall
   launch:
     - executable: silverfall.exe
@@ -3244,6 +3247,7 @@
     - description: Launch Jade Empire Configuration
       executable: JadeEmpireConfig.exe
 7200:
+  state: outdated
   installDir: TrackMania United
   launch:
     - executable: TmForever.exe
@@ -3475,6 +3479,7 @@
       executable: StubbsTheZombie.exe
       type: none
 7810:
+  state: outdated
   installDir: Top Spin 2
   launch:
     - executable: "Data\\Top Spin 2.exe"
@@ -4341,6 +4346,7 @@
   launch:
     - executable: TycoonCity.exe
 9740:
+  state: outdated
   installDir: Indigo Prophecy
   launch:
     - executable: Indigo Prophecy.exe
@@ -4428,6 +4434,7 @@
   launch:
     - executable: Launcher.exe
 9970:
+  state: outdated
   installDir: Star Raiders
   launch:
     - executable: StarRaiders.exe
@@ -4648,6 +4655,7 @@
   launch:
     - executable: Speedball2.exe
 11020:
+  state: outdated
   installDir: TrackMania Nations Forever
   launch:
     - executable: TmForever.exe
@@ -4830,6 +4838,7 @@
   launch:
     - executable: secondsight.exe
 11560:
+  state: outdated
   installDir: Maelstrom
   launch:
     - executable: Maelstrom.exe
@@ -10292,6 +10301,7 @@
       executable: FFLauncher.exe
       type: default
 40970:
+  state: outdated
   cloud:
     saves:
       - path: Stronghold Crusader/Saves
@@ -10872,6 +10882,7 @@
       executable: bin/sdlapp
       workingdir: bin
 44310:
+  state: outdated
   installDir: F1 2010
   launch:
     - executable: f1_2010.exe
@@ -10897,6 +10908,7 @@
       description: Launch
       executable: Grid 2.app
 44360:
+  state: outdated
   installDir: F1 2011
   launch:
     - executable: F1_2011.exe
@@ -16836,6 +16848,7 @@
     - description: Configure
       executable: Launcher.exe
 203680:
+  state: outdated
   installDir: f1 race stars
   launch:
     - executable: f1racestars.exe
@@ -17929,6 +17942,7 @@
       description: Bang Bang Racing (Safe Mode)
       executable: BangBangRacing.exe
 207040:
+  state: outdated
   installDir: Sine Mora
   launch:
     - config:
@@ -18655,6 +18669,7 @@
       description: "Launch Assassin's Creed III"
       executable: AC3SP.exe
 208500:
+  state: outdated
   installDir: F1 2012
   launch:
     - executable: F1_2012.exe
@@ -20227,6 +20242,7 @@
   launch:
     - executable: FGUY.exe
 214250:
+  state: outdated
   installDir: I am Alive
   launch:
     - arguments: "-console"
@@ -23558,6 +23574,7 @@
       description: Launch
       executable: Launcher.exe
 223670:
+  state: outdated
   installDir: f12013
   launch:
     - config:
@@ -24520,6 +24537,7 @@
     - arguments: "-bundle-dir bundle"
       executable: EscapeDeadIsland.exe
 226580:
+  state: outdated
   installDir: F1 2014
   launch:
     - config:
@@ -25274,6 +25292,7 @@
       executable: Binaries/Win32/TMNT-OotS.exe
       workingdir: Binaries/Win32
 228760:
+  state: outdated
   installDir: ManiaPlanet_TMCanyon
   launch:
     - arguments: /silent //startuptitle=TMCanyon
@@ -26384,6 +26403,7 @@
       executable: "bin\\win32_release\\Crusader2.exe"
       workingdir: "bin\\win32_release"
 232910:
+  state: outdated
   installDir: ManiaPlanet_TMStadium
   launch:
     - arguments: /silent //startuptitle=TMStadium
@@ -29146,6 +29166,7 @@
       description: Launch
       executable: FF3_Launcher.exe
 239140:
+  state: outdated
   installDir: Dying Light
   launch:
     - config:
@@ -30674,6 +30695,7 @@
       executable: Binaries/Win32/RekoilShop.exe
       workingdir: Binaries/Win32
 243360:
+  state: outdated
   installDir: ManiaPlanet_TMValley
   launch:
     - arguments: /silent //startuptitle=TMValley
@@ -51395,6 +51417,7 @@
       description: Launch
       executable: Nearwood_CE.exe
 286570:
+  state: outdated
   installDir: F1 2015
   launch:
     - config:
@@ -70732,6 +70755,7 @@
       description: Launch
       executable: Deadlings.x86
 320240:
+  state: outdated
   cloud:
     saves:
       - path: My Games/We Happy Few/SaveGames/Settings
@@ -72223,6 +72247,7 @@
     - description: Launch
       executable: SeaLegends_PhantasmalLight_CE.exe
 323320:
+  state: outdated
   cloud:
     saves:
       - path: GrowHome
@@ -76808,6 +76833,7 @@
       description: Launch
       executable: Shark Attack Deathmatch 2.exe
 330590:
+  state: outdated
   installDir: Independence War Deluxe
   launch:
     - config:
@@ -97845,6 +97871,7 @@
       description: Launch
       executable: HeroesOfLoot
 359290:
+  state: outdated
   installDir: Crazy Cars - Hit the Road
   launch:
     - config:
@@ -98183,6 +98210,7 @@
       type: none
       workingdir: Dosbox
 359630:
+  state: outdated
   installDir: Independence War 2 - Edge of Chaos
   launch:
     - arguments: "-ac iwar2.icGame -dl 3"
@@ -110333,6 +110361,7 @@
       description: Launch
       executable: slide_win32.exe
 375900:
+  state: outdated
   installDir: Trackmania Turbo
   launch:
     - arguments: "-upc_steam_required_product_id 3239 -uplay_steam_mode /steam_vr=0"
@@ -120038,6 +120067,7 @@
     - description: Launch
       executable: AWE.exe
 391040:
+  state: outdated
   installDir: F1 2016
   launch:
     - config:
@@ -141772,6 +141802,7 @@
       executable: game_loader_ex.exe
       type: default
 426790:
+  state: outdated
   installDir: Grow Up
   launch:
     - config:
@@ -189848,6 +189879,7 @@
       executable: Cliff_Hanger.exe
       type: none
 515220:
+  state: outdated
   installDir: F1 2017
   launch:
     - config:
@@ -198964,6 +198996,7 @@
       executable: "SuperBloodHockey.app\\Contents\\MacOS\\SuperBloodHockey"
       type: none
 532210:
+  state: outdated
   cloud:
     saves:
       - path: /lis2/Saved/SaveGames
@@ -200028,6 +200061,7 @@
       executable: PureFarming.exe
       type: option1
 534380:
+  state: outdated
   installDir: Dying Light 2
   launch:
     - config:
@@ -236257,6 +236291,7 @@
       executable: TROID BLASTER PC SPECIAL UPDATE 4.exe
       type: default
 600720:
+  state: outdated
   installDir: ManiaPlanet_TMLagoon
   launch:
     - arguments: /silent //startuptitle=TMLagoon@nadeo
@@ -239662,6 +239697,7 @@
       executable: Cosmic Kites.exe
       type: default
 606730:
+  state: outdated
   installDir: Sine Mora EX
   launch:
     - config:
@@ -307970,6 +308006,7 @@
       type: default
 737750: {}
 737800:
+  state: outdated
   installDir: F1 2018
   launch:
     - config:
@@ -323512,6 +323549,7 @@
       executable: conferenceinvr.exe
       type: vr
 766370:
+  state: outdated
   installDir: Dying Light Bad Blood
   launch:
     - config:
@@ -330757,6 +330795,7 @@
       type: none
 781200: {}
 781220:
+  state: outdated
   installDir: Drakkhen
   launch:
     - config:
@@ -330764,6 +330803,7 @@
       executable: dosbox.exe
       type: default
 781230:
+  state: outdated
   installDir: Bubble GhostBubble +
   launch:
     - config:
@@ -332015,6 +332055,7 @@
 783980: {}
 784000: {}
 784010:
+  state: outdated
   installDir: Dragon View
   launch:
     - config:
@@ -347436,6 +347477,7 @@
       executable: dosbox.exe
       type: default
 814580:
+  state: outdated
   installDir: Where Time Stood Still
   launch:
     - config:
@@ -347470,6 +347512,7 @@
       executable: runTunnelB1.sh
       type: default
 814610:
+  state: outdated
   installDir: Last Rites
   launch:
     - config:
@@ -362609,6 +362652,7 @@
       type: none
 845060: {}
 845070:
+  state: outdated
   cloud:
     saves:
       - path: "Dontnod/{64BitSteamID}/CaptainSpirit/Saved/SaveGames"
@@ -403339,6 +403383,7 @@
       executable: Eve Story of HT_1.13.exe
       type: none
 928600:
+  state: outdated
   installDir: F1 2019
   launch:
     - config:
@@ -438142,6 +438187,7 @@
       executable: "HecticHighways\\HecticHighways.exe"
       type: default
 1006440:
+  state: outdated
   installDir: The Dame Was Loaded
   launch:
     - config:
@@ -473033,6 +473079,7 @@
       executable: "dlc2\\Taiko.exe"
       type: none
 1080110:
+  state: outdated
   installDir: F1 2020
   launch:
     - config:
@@ -498427,6 +498474,7 @@
       type: vr
 1134550: {}
 1134570:
+  state: outdated
   installDir: F1 2021
   launch:
     - config:
@@ -511353,6 +511401,7 @@
     - executable: bb2.exe
       type: none
 1161770:
+  state: outdated
   installDir: Breeders of the Nephelym
   launch:
     - config:
@@ -550985,6 +551034,7 @@
       type: option1
       workingdir: "DOSBox\\Configuration"
 1357580:
+  state: outdated
   installDir: XF5700 Mantis Experimental Fighter
   launch:
     - arguments: "-conf dosbox_w_1280x800.conf -conf dosbox_auto_launch.conf -noconsole -exit"
@@ -551804,6 +551854,7 @@
     schinese: 机动战士高达 激战任务２
     tchinese: 機動戰士鋼彈 激戰任務２
 1367160:
+  state: outdated
   installDir: Wetlands
   launch:
     - arguments: "-conf dosbox_fs.conf -noconsole -exit"
@@ -557423,6 +557474,7 @@
 1422450:
   state: outdated
 1423010:
+  state: outdated
   installDir: Zephyr
   launch:
     - arguments: "-conf dosbox_fs.conf -noconsole -exit"
@@ -577478,6 +577530,7 @@
     schinese: "Eiyuden Chronicle: Rising 百英雄传：崛起"
     tchinese: "《百英雄傳: 崛起》Eiyuden Chronicle: Rising"
 1658740:
+  state: outdated
   installDir: Zyconix
   launch:
     - arguments: "-noconsole -conf fullscreen.conf -conf dosbox.conf -conf launch.conf -exit"
@@ -589707,6 +589760,7 @@
         oslist: linux
       executable: zodiacats.x86_64
 1817070:
+  state: outdated
   cloud:
     saves:
       - path: "Marvel's Spider-Man Remastered/{64BitSteamID}/"
@@ -589745,6 +589799,7 @@
       description: Launch Release
       executable: i20_steam_Release.exe
 1817190:
+  state: outdated
   cloud:
     saves:
       - path: "Marvel's Spider-Man Miles Morales/{64BitSteamID}/"
@@ -602683,6 +602738,7 @@
         oslist: windows
       executable: ConsoleLauncher.exe
 2000770:
+  state: outdated
   installDir: Ballance
   launch:
     - config:
@@ -633791,6 +633847,7 @@
     schinese: 一鹅当先 / Faaast Penguin
     tchinese: 一鵝當先 / Faaast Penguin
 2590240:
+  state: outdated
   nameLocalized:
     japanese: メトロ2039
     koreana: 메트로 2039
@@ -635833,6 +635890,7 @@
       executable: "MitsugaseroJoonchan\\MitsugaseroJoonchan.exe"
       type: default
 2651280:
+  state: outdated
   cloud:
     saves:
       - path: "Marvel's Spider-Man 2/{64BitSteamID}/"
@@ -640105,6 +640163,7 @@
       executable: "StarTrek Steam\\Star Trek.exe"
       type: default
 2766060:
+  state: outdated
   installDir: Atari Zapper
   launch:
     - config:
@@ -640115,6 +640174,7 @@
   launch:
     - executable: Launcher/ConsoleLauncher.exe
 2766080:
+  state: outdated
   installDir: HardBall! + HardBall II
   launch:
     - executable: Launcher/ConsoleLauncher.exe
@@ -646694,6 +646754,7 @@
       executable: FREEDOM WARS Remastered Digital Art Book.exe
 3005860: {}
 3008130:
+  state: outdated
   installDir: Dying Light The Beast
   launch:
     - config:
@@ -653732,6 +653793,7 @@
       executable: Awaria.exe
       type: default
 3274580:
+  state: outdated
   installDir: Anno 117 - Pax Romana
   launch:
     - arguments: "-uplay_steam_mode"
@@ -661398,6 +661460,8 @@
     schinese: 塞伯利亚之谜 - 重制版 (Syberia - Remastered)
     tchinese: Syberia 重製版
 3660710: {}
+3666300:
+  state: outdated
 3668300:
   state: outdated
 3668370:
@@ -667986,6 +668050,7 @@
     schinese: "ROCKMAN: Dual Override"
     tchinese: "ROCKMAN: Dual Override"
 4225980:
+  state: outdated
   cloud:
     saves:
       - path: Falcom/Trails in the Sky 2nd Chapter/savedata
@@ -669612,7 +669677,8 @@
       executable: LEAVES 3.app
       type: default
 4461560: {}
-4462580: {}
+4462580:
+  state: outdated
 4465790:
   state: outdated
   nameLocalized:
@@ -670240,6 +670306,7 @@
     tchinese: "異形 : 孤立 2"
 4665880: {}
 4669670:
+  state: outdated
   nameLocalized:
     schinese: 血色鹿影
     tchinese: 血色鹿影
@@ -671831,6 +671898,8 @@
 5527800: {}
 5528520: {}
 5582480: {}
+5623160:
+  state: outdated
 5636180:
   state: outdated
 5660540:

@@ -92116,7 +92116,19 @@ Blighted:
   steam:
     id: 2974160
 Blighten:
+  files:
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
+    lutris: blighten
     steamExtra:
       - 4587240
       - 4905910
@@ -105614,12 +105626,12 @@ Breed:
         - os: windows
 "Breeders of the Nephelym: Alpha":
   files:
-    "<winLocalAppData>/OBF/Saved/Config/WindowsNoEditor":
+    "<winLocalAppData>/BOTN/Saved/Config/WindowsNoEditor":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/OBF/Saved/SaveGames":
+    "<winLocalAppData>/BOTN/Saved/SaveGames":
       tags:
         - save
       when:
@@ -170517,6 +170529,12 @@ Curse of the Crescent Isle DX:
   steam:
     id: 365120
 Curse of the Crimson Stag:
+  cloud:
+    steam: true
+  id:
+    lutris: curse-of-the-crimson-stag
+    steamExtra:
+      - 4669700
   steam:
     id: 4669670
 Curse of the Dead Gods:
@@ -230209,6 +230227,20 @@ Dying Light 2 Stay Human:
         - os: windows
   id:
     lutris: dying-light-the-beast
+    steamExtra:
+      - 3061860
+      - 3592040
+      - 3707620
+      - 3707630
+      - 3707640
+      - 3707650
+      - 3707710
+      - 4355450
+      - 4355460
+      - 4355470
+      - 4355480
+      - 4537200
+      - 5202030
   installDir:
     Dying Light The Beast: {}
   launch:
@@ -412666,6 +412698,9 @@ Late at night:
             store: steam
   steam:
     id: 964180
+"Latent: Fragment 01":
+  steam:
+    id: 5623160
 Later:
   installDir:
     Later: {}
@@ -441709,6 +441744,17 @@ Maelstrom:
           - store: steam
   steam:
     id: 11560
+"Maelstrom: The Battle for Earth Begins Enhanced":
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/Maelstrom":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 3666300
 Maestro:
   files:
     "<winLocalAppData>/Maestro/Saved/SaveGames/**/*.sav":
@@ -461726,6 +461772,9 @@ Metro 2039:
     steam: true
   id:
     lutris: metro-2039
+    steamExtra:
+      - 4177190
+      - 5332130
   steam:
     id: 2590240
 Metro Awakening:
